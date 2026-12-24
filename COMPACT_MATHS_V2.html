@@ -69,8 +69,19 @@ footer{margin-top:40px;padding:16px;text-align:center;color:var(--muet);font-siz
   footer{display:none}
 }
 </style>
+<style>
+nav.fiches-nav{position:sticky;top:0;z-index:100;display:flex;gap:10px;justify-content:center;align-items:center;padding:8px;background:#fff;border-bottom:1px solid #e2e8f0}
+nav.fiches-nav a{text-decoration:none;font:600 .8rem "Segoe UI",system-ui,sans-serif;padding:5px 12px;border-radius:999px}
+nav.fiches-nav a.fiches-index{background:#1d4ed8;color:#fff}
+nav.fiches-nav a.fiches-index:hover{background:#1e3a8a}
+nav.fiches-nav a.fiches-swap{background:#0f766e;color:#fff}
+nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
+@media print{nav.fiches-nav{display:none}}
+</style>
 </head>
 <body>
+<nav class="fiches-nav"><a class="fiches-index" href="index.html">← Index</a><a class="fiches-swap" href="revisions_maths_complet.1.html">Fiche complète →</a></nav>
+
 <div class="page">
 <h1>📚 Mathématiques Fondamentales</h1>
 <p class="sous-titre">Fiche compacte — Séries entières, intégrales généralisées, intégrales à paramètre</p>
