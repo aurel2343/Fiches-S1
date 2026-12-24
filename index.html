@@ -4,6 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fiches de Révision — Index</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1d4ed8">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Fiches S1">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <style>
 :root{
   --bleu:#1d4ed8; --bleu-fonce:#1e3a8a; --bleu-clair:#eff6ff;
@@ -187,12 +195,23 @@ footer{margin-top:40px;padding:16px;text-align:center;color:var(--muet);font-siz
 <li><strong>Test actif</strong> : cacher la colonne de droite des tableaux et deviner la formule</li>
 <li><strong>Dernière minute</strong> : relire uniquement les sections « Pièges — Réflexes » et « Formulaire Mémo » des fiches compactes</li>
 <li><strong>Impression</strong> : Ctrl+P — format A4 optimisé (boutons masqués)</li>
+<li><strong>Hors-ligne / installation</strong> : après une première visite en ligne, toutes les fiches sont mises en cache — consultables sans réseau et installables comme application (navigateur PC/Android : « Installer l'application » ou « Ajouter à l'écran d'accueil » ; iPhone : Safari → Partager → « Sur l'écran d'accueil »)</li>
 </ol>
 
 <h2>📚 Sources</h2>
 <p class="sect-desc">Les fiches compactes V2 sont des condensés des fiches complètes (synthèse des cours, TD et annales de chaque matière), listées ci-dessus.</p>
 
-<footer>Fiches HTML autonomes (MathML natif, zéro JavaScript) — consultation mobile, impression A4 ou travail hors-ligne</footer>
+<footer>Fiches HTML autonomes (MathML natif, zéro JavaScript dans les 16 fiches) — l'index ajoute un service worker pour le cache hors-ligne — consultation mobile, impression A4</footer>
 </div>
+<script>
+(function () {
+  if (!('serviceWorker' in navigator)) return;
+  var h = location.hostname;
+  if (location.protocol !== 'https:' && h !== 'localhost' && h !== '127.0.0.1') return;
+  addEventListener('load', function () {
+    navigator.serviceWorker.register('sw.js').catch(function () {});
+  });
+})();
+</script>
 </body>
 </html>

@@ -1,0 +1,15 @@
+{
+  "name": "Fiches de Révision — S1",
+  "short_name": "Fiches S1",
+  "description": "16 fiches de révision (compactes et complètes) consultables et installables hors ligne.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1d4ed8",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
