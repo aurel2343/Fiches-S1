@@ -1,4 +1,4 @@
-const CACHE = 'fiches-s1-v1';
+const CACHE = 'fiches-s1-v2';
 const ASSETS = [
   'index.html',
   'COMPACT_AA2_V2.html',
@@ -26,7 +26,7 @@ const ASSETS = [
 self.addEventListener('install', (e) => {
   e.waitUntil(
     caches.open(CACHE)
-      .then((c) => c.addAll(ASSETS))
+      .then((c) => c.addAll(ASSETS.map((u) => new Request(new URL(u, self.location.href).href, { cache: 'reload' }))))
       .then(() => self.skipWaiting())
   );
 });
