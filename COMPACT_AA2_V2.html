@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Algorithmique Avancée (AA2) — Fiche Compacte</title>
+<style>
+:root{
+  --bleu:#1d4ed8; --bleu-fonce:#1e3a8a; --bleu-clair:#eff6ff;
+  --gris:#475569; --gris-bord:#94a3b8; --gris-clair:#f8fafc;
+  --ambre:#b45309; --ambre-bord:#f59e0b; --ambre-clair:#fffbeb;
+  --vert:#0f766e; --vert-clair:#f0fdfa;
+  --rouge:#dc2626; --rouge-clair:#fef2f2;
+  --texte:#1e293b; --muet:#64748b; --fond:#f8fafc; --carte:#ffffff;
+  --rayon:12px; --ombre:0 4px 12px rgba(15,23,42,.06);
+}
+*{box-sizing:border-box}
+body{margin:0;color:var(--texte);background:var(--fond);font-family:"Segoe UI",system-ui,-apple-system,sans-serif;line-height:1.55;font-size:15px}
+.page{max-width:980px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:1.8rem;margin:0 0 4px;color:var(--bleu-fonce)}
+.sous-titre{color:var(--muet);margin:0 0 20px;font-size:1rem}
+h2{font-size:1.2rem;color:#fff;background:linear-gradient(120deg,var(--bleu-fonce),#2563eb);margin:28px 0 10px;padding:10px 14px;border-radius:10px}
+h3{font-size:1.05rem;color:var(--bleu-fonce);margin:18px 0 6px;border-left:4px solid var(--bleu);padding-left:10px}
+h4{font-size:.95rem;color:#334155;margin:12px 0 4px}
+table{width:100%;border-collapse:collapse;font-size:.88rem;background:#fff;margin:10px 0;border-radius:8px;overflow:hidden}
+th,td{padding:7px 10px;border-bottom:1px solid #e2e8f0;text-align:left;vertical-align:top}
+th{background:var(--bleu-fonce);color:#fff;font-weight:600;font-size:.8rem;letter-spacing:.02em}
+tbody tr:nth-child(even){background:#f8fafc}
+tbody tr:last-child td{border-bottom:0}
+td.centre,th.centre{text-align:center}
+.card{background:var(--carte);border:1px solid #e2e8f0;border-left:6px solid var(--gris-bord);border-radius:var(--rayon);padding:14px 16px;margin:14px 0;box-shadow:var(--ombre)}
+.card h3{margin:0 0 8px;font-size:1rem;color:#0f172a}
+.formule{margin:10px 0;padding:8px 12px;background:#f8fafc;border:1px dashed #cbd5e1;border-radius:8px;overflow-x:auto;text-align:center;font-family:monospace;font-size:.92rem}
+.formule.bleu{background:var(--bleu-clair);border-color:#bfdbfe}
+.formule.ambre{background:#fff7ed;border-color:#fed7aa}
+.formule.vert{background:var(--vert-clair);border-color:#a7f3d0}
+.note{margin:10px 0;padding:8px 10px;border-radius:7px;background:#f1f5f9;border:1px solid #e2e8f0;font-size:.9rem}
+.note.rouge{background:var(--rouge-clair);border-color:#fecaca;color:#7f1d1d}
+.note.vert{background:var(--vert-clair);border-color:#bbf7d0;color:#14532d}
+.note.bleu{background:var(--bleu-clair);border-color:#bfdbfe;color:#1e3a8a}
+.badge{display:inline-block;padding:1px 7px;border-radius:999px;margin-right:5px;font-size:.6rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;vertical-align:1px}
+.b-def{background:#dbeafe;color:#1e40af}
+.b-meth{background:#ccfbf1;color:#115e59}
+.b-tip{background:#fef3c7;color:#92400e}
+.b-rap{background:#f1f5f9;color:#475569}
+.b-pi{background:#fee2e2;color:#991b1b}
+ul,ol{margin:6px 0;padding-left:20px}
+li{margin:3px 0}
+ul.propre{list-style:none;padding-left:0}
+ul.propre li{padding-left:18px;position:relative}
+ul.propre li::before{content:"▸";position:absolute;left:2px;color:var(--bleu)}
+code{background:#f1f5f9;border:1px solid #e2e8f0;border-radius:4px;padding:1px 4px;font-size:.88em;font-family:monospace}
+pre{background:#0f172a;color:#e2e8f0;padding:10px 12px;border-radius:7px;overflow-x:auto;font-size:.82rem;line-height:1.5;margin:10px 0}
+pre code{background:none;border:none;padding:0;color:inherit;font-size:inherit}
+.etape{font-weight:700;color:var(--bleu-fonce)}
+footer{margin-top:40px;padding:16px;text-align:center;color:var(--muet);font-size:.8rem;border-top:1px solid #cbd5e1}
+@media (max-width:760px){
+  .page{padding:14px 10px 40px}
+  h1{font-size:1.5rem}
+  h2{font-size:1.1rem}
+  table{font-size:.8rem}
+  th,td{padding:5px 7px}
+}
+@media print{
+  body{background:#fff}
+  .card{box-shadow:none;break-inside:avoid}
+  h2{break-after:avoid}
+  footer{display:none}
+}
+</style>
+</head>
+<body>
+<div class="page">
+<h1>📚 Algorithmique Avancée (AA2)</h1>
+<p class="sous-titre">Fiche compacte — Python, complexité, récursivité, POO, crypto</p>
+<!-- 1. LISTES PYTHON -->
+<h2>1. Listes Python — Rappels</h2>
+<h3>1.1 Bases</h3>
+<pre><code>L = [v0, v1, ..., v_{n-1}]    # n = len(L)
+L[i]        # accès (0 à n-1, -1 = dernier)
+L[i] = x    # modification
+L[a:b:pas]  # tranche (slice) a inclus, b exclus
+L.append(x) # ajoute à la fin (in-place)
+L + M       # concaténation (nouvelle liste)
+L * k       # répétition k fois
+</code></pre>
+<div class="formule"><math><strong>Astuces :</strong> <code>L[-1]</code> dernier, <code>L[::-1]</code> inverse, <code>L[a:]</code> debut/fin si omis</math></div>
+<h3>1.2 Fonctions utiles</h3>
+<pre><code> len(L), min(L), max(L), sum(L)
+list(range(debut, fin, pas))  # ex: list(range(0,100,10)) -&gt; [0,10,...,90] </code></pre>
+<h3>1.3 Listes de listes (2D)</h3>
+<pre><code>zoo = [["girafe", 4], ["tigre", 2], ["singe", 5]]
+zoo[1][0]  # "tigre"
+zoo[1][1]  # 2
+</code></pre>
+<!-- 2. LISTES EN COMPRÉHENSION -->
+<h2>2. Listes en Compréhension</h2>
+<h3>2.1 Syntaxe</h3>
+<pre><code>[expr for x in iterable if condition]
+[expr if cond else alt for x in iterable]  # if-else AVANT for
+</code></pre>
+<h3>2.2 Exemples</h3>
+<pre><code> [x**2 for x in range(10)]           # [0,1,4,9,16,25,36,49,64,81]
+[x for x in L if x%2==0]            # pairs
+[[i*j for j in range(n)] for i in range(m)]  # matrice m×n </code></pre>
+<h3>2.3 Multidimensionnelles</h3>
+<pre><code># Parcours imbriqués
+for i in range(len(M)):
+    for j in range(len(M[i])):
+        print(M[i][j])
+</code></pre>
+<!-- 3. FONCTIONS LAMBDA -->
+<h2>3. Fonctions Lambda</h2>
+<h3>3.1 Définition</h3>
+<pre><code>f = lambda x, y: x + y        # anonyme, une expression
+f(3, 4)  # 7
+</code></pre>
+<h3>3.2 Usages classiques</h3>
+<pre><code># Tri
+L.sort(key=lambda x: x[1])           # tri sur 2e élément
+sorted(L, key=lambda x: -x)          # décroissant
+
+# Map / Filter
+list(map(lambda x: x*2, L))
+list(filter(lambda x: x&gt;0, L))
+
+# Fermeture (capture variable)
+def make_adder(n):
+    return lambda x: x + n
+add5 = make_adder(5)
+add5(3)  # 8
+</code></pre>
+<!-- 4. RÉCURSIVITÉ -->
+<h2>4. Récursivité</h2>
+<h3>4.1 Principe</h3>
+<pre><code>def fact(n):
+    if n == 0: return 1          # Condition d'arrêt (base case)
+    return n * fact(n-1)         # Appel récursif
+</code></pre>
+<h3>4.2 Pile d'appels</h3>
+<ul class="propre">
+<li>Chaque appel → nouvelle frame (variables locales, adresse retour)</li>
+<li><strong>Récursion terminale</strong> : appel récursif = dernière opération</li>
+<li>Python <strong>n'optimise PAS</strong> (pas de TCO)</li>
+<li>Risque <code>RecursionError</code> si profondeur &gt; ~1000</li>
+</ul>
+<h3>4.3 Exemples classiques</h3>
+<table>
+<thead><tr><th>Fonction</th><th>Récursive</th><th>Itérative préférée</th></tr></thead>
+<tbody>
+<tr><td>Factorielle</td><td><math><code>n * fact(n-1)</code></math></td><td>boucle for</td></tr>
+<tr><td>Fibonacci</td><td><math><code>fib(n-1)+fib(n-2)</code></math></td><td><strong>exponentielle !</strong> → DP/mémoïsation </td></tr>
+<tr><td>Puissance</td><td><math><code>x * pow(x,n-1)</code></math></td><td><math><code>x**n</code> ou exponentiation rapide</math></td></tr>
+<tr><td>PGCD (Euclide)</td><td><math><code>pgcd(b, a%b)</code></math></td><td><math><code>while b: a,b = b,a%b</code></math></td></tr>
+</tbody>
+</table>
+<h3>4.4 Récursion sur listes</h3>
+<pre><code>def somme(L):
+    if not L: return 0
+    return L[0] + somme(L[1:])  # L[1:] crée nouvelle liste → O(n²) !
+# Mieux : index ou accumulateur
+def somme_idx(L, i=0):
+    if i == len(L): return 0
+    return L[i] + somme_idx(L, i+1)
+</code></pre>
+<!-- 5. COMPLEXITÉ -->
+<h2>5. Complexité Algorithmique</h2>
+<h3>5.1 Notation O (majorant asymptotique)</h3>
+<div class="formule"><math><mrow><mi>f</mi><mo stretchy="false">&#x00028;</mo><mi>n</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mi>O</mi><mo stretchy="false">&#x00028;</mo><mi>g</mi><mo stretchy="false">&#x00028;</mo><mi>n</mi><mo stretchy="false">&#x00029;</mo><mo stretchy="false">&#x00029;</mo><mi>⇔</mi><mi>∃</mi><mi>C</mi><mo>&#x0002C;</mo><mi>n</mi><mi>₀</mi><mo>&#x0003E;</mo><mn>0</mn><mi>:</mi><mi>∀</mi><mi>n</mi><mi>≥</mi><mi>n</mi><mi>₀</mi><mo>&#x0002C;</mo><mo stretchy="false">&#x0007C;</mo><mi>f</mi><mo stretchy="false">&#x00028;</mo><mi>n</mi><mo stretchy="false">&#x00029;</mo><mo stretchy="false">&#x0007C;</mo><mi>≤</mi><mi>C</mi><mi>·</mi><mi>g</mi><mo stretchy="false">&#x00028;</mo><mi>n</mi><mo stretchy="false">&#x00029;</mo></mrow></math></div>
+<h3>5.2 Complexités usuelles</h3>
+<table>
+<thead><tr><th>Ordre</th><th>Nom</th><th>Exemple</th></tr></thead>
+<tbody>
+<tr><td>O(1)</td><td>Constante</td><td>accès tableau, hashmap</td></tr>
+<tr><td> O(log n) </td><td>Logarithmique</td><td>recherche dichotomique, heap</td></tr>
+<tr><td>O(n)</td><td>Linéaire</td><td>parcours liste, recherche séquentielle</td></tr>
+<tr><td> O(n log n) </td><td>Linéarithmique</td><td>tri fusion, tri rapide (moyen), heap sort</td></tr>
+<tr><td><math>O(n²)</math></td><td>Quadratique</td><td>tri bulle/insertion/selection, boucles imbriquées</td></tr>
+<tr><td>O(2ⁿ)</td><td>Exponentielle</td><td>récursif naive fib, sous-ensembles</td></tr>
+<tr><td>O(n!)</td><td>Factorielle</td><td>permutations, TSP brute force</td></tr>
+</tbody>
+</table>
+<h3>5.3 Cas : pire / moyen / meilleur</h3>
+<ul class="propre">
+<li><strong>Tri rapide</strong><math><mrow><mi>:</mi><mi>O</mi><mo stretchy="false">&#x00028;</mo><mi>n</mi><mi>²</mi><mo stretchy="false">&#x00029;</mo><mi>p</mi><mi>i</mi><mi>r</mi><mi>e</mi><mo>&#x0002C;</mo><mi>O</mi><mo stretchy="false">&#x00028;</mo><mi>n</mi><mi>l</mi><mi>o</mi><mi>g</mi><mi>n</mi><mo stretchy="false">&#x00029;</mo><mi>m</mi><mi>o</mi><mi>y</mi><mi>e</mi><mi>n</mi><mo>&#x0002C;</mo><mi>O</mi><mo stretchy="false">&#x00028;</mo><mi>n</mi><mi>l</mi><mi>o</mi><mi>g</mi><mi>n</mi><mo stretchy="false">&#x00029;</mo><mi>m</mi><mi>e</mi><mi>i</mi><mi>l</mi><mi>l</mi><mi>e</mi><mi>u</mi><mi>r</mi></mrow></math></li>
+<li><strong>Recherche dichotomique</strong> : O(log n) tous cas </li>
+<li><strong>Parcours liste</strong> : O(n) tous cas</li>
+</ul>
+<h3>5.4 Master Theorem</h3>
+<div class="formule"><math>T(n) = a·T(n/b) + f(n), a ≥ 1, b > 1</math></div>
+<table>
+<thead><tr><th>Cas</th><th>Condition</th><th>T(n)</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><math><mrow><mi>f</mi><mo stretchy="false">&#x00028;</mo><mi>n</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mi>O</mi><mo stretchy="false">&#x00028;</mo><msup><mi>n</mi><mrow><msub><mi>log</mi><mi>b</mi></msub><mi>a</mi><mo>&#x02212;</mo><mi>&#x003B5;</mi></mrow></msup><mo stretchy="false">&#x00029;</mo></mrow></math></td><td><math><mrow><mi>&#x00398;</mi><mo stretchy="false">&#x00028;</mo><msup><mi>n</mi><mrow><msub><mi>log</mi><mi>b</mi></msub><mi>a</mi></mrow></msup><mo stretchy="false">&#x00029;</mo></mrow></math></td></tr>
+<tr><td>2</td><td><math><mrow><mi>f</mi><mo stretchy="false">&#x00028;</mo><mi>n</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mi>&#x00398;</mi><mo stretchy="false">&#x00028;</mo><msup><mi>n</mi><mrow><msub><mi>log</mi><mi>b</mi></msub><mi>a</mi></mrow></msup><msup><mi>log</mi><mi>k</mi></msup><mi>n</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td><td><math><mrow><mi>&#x00398;</mi><mo stretchy="false">&#x00028;</mo><msup><mi>n</mi><mrow><msub><mi>log</mi><mi>b</mi></msub><mi>a</mi></mrow></msup><msup><mi>log</mi><mrow><mi>k</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></msup><mi>n</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td></tr>
+<tr><td>3</td><td><math><mrow><mi>f</mi><mo stretchy="false">&#x00028;</mo><mi>n</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mi>&#x003A9;</mi><mo stretchy="false">&#x00028;</mo><msup><mi>n</mi><mrow><msub><mi>log</mi><mi>b</mi></msub><mi>a</mi><mo>&#x0002B;</mo><mi>&#x003B5;</mi></mrow></msup><mo stretchy="false">&#x00029;</mo><mo>&#x0002C;</mo><mtext>&#x000A0;</mtext><mi>a</mi><mo>&#x000B7;</mo><mi>f</mi><mo stretchy="false">&#x00028;</mo><mi>n</mi><mo>&#x0002F;</mo><mi>b</mi><mo stretchy="false">&#x00029;</mo><mo>&#x02264;</mo><mi>c</mi><mo>&#x000B7;</mo><mi>f</mi><mo stretchy="false">&#x00028;</mo><mi>n</mi><mo stretchy="false">&#x00029;</mo><mtext>&#x000A0;</mtext><mo stretchy="false">&#x00028;</mo><mi>c</mi><mo>&#x0003C;</mo><mn>1</mn><mo stretchy="false">&#x00029;</mo></mrow></math></td><td><math><mrow><mi>&#x00398;</mi><mo stretchy="false">&#x00028;</mo><mi>f</mi><mo stretchy="false">&#x00028;</mo><mi>n</mi><mo stretchy="false">&#x00029;</mo><mo stretchy="false">&#x00029;</mo></mrow></math></td></tr>
+</tbody>
+</table>
+<div class="formule vert"><math>Exemples : Fusion T(n)=2T(n/2)+O(n) → Θ(n log n) | Binaire T(n)=T(n/2)+O(1) → Θ(log n)</math></div>
+<h3>5.5 Complexité Python — Pièges</h3>
+<table>
+<thead><tr><th>Opération</th><th>Complexité</th><th>Note</th></tr></thead>
+<tbody>
+<tr><td><math><code>L.append(x)</code></math></td><td class="centre">O(1) amorti</td><td></td></tr>
+<tr><td><math><code>L.insert(0,x)</code></math></td><td class="centre">O(n)</td><td>décalage</td></tr>
+<tr><td><math><code>L.pop()</code></math></td><td class="centre">O(1)</td><td></td></tr>
+<tr><td><math><code>L.pop(0)</code></math></td><td class="centre">O(n)</td><td>décalage</td></tr>
+<tr><td><math><code>x in L</code></math></td><td class="centre">O(n)</td><td><math>liste ; O(1) set/dict</math></td></tr>
+<tr><td><math><code>L.count(x)</code></math></td><td class="centre">O(n)</td><td></td></tr>
+<tr><td><math><code>L.sort()</code></math></td><td class="centre"> O(n log n) </td><td>Timsort (in-place)</td></tr>
+<tr><td><math><code>sorted(L)</code></math></td><td class="centre"> O(n log n) </td><td>nouvelle liste</td></tr>
+<tr><td><math><code>L1 + L2</code></math></td><td class="centre"><math>O(len(L1)+len(L2))</math></td><td>nouvelle liste</td></tr>
+<tr><td><math><code>L * k</code></math></td><td class="centre"><math>O(k·n)</math></td><td>nouvelle liste</td></tr>
+</tbody>
+</table>
+<!-- 6. POO -->
+<h2>6. POO — Python</h2>
+<h3>6.1 Encapsulation</h3>
+<pre><code>class Compte:
+    def __init__(self, solde=0):
+        self._solde = solde      # convention "protégé" (1 underscore)
+        self.__secret = 42       # "privé" (name mangling: _Compte__secret)
+    
+    @property
+    def solde(self):             # getter
+        return self._solde
+    
+    @solde.setter
+    def solde(self, v):          # setter
+        if v &gt;= 0: self._solde = v
+</code></pre>
+<h3>6.2 Composition ("a un")</h3>
+<pre><code>class Moteur: ...
+class Voiture:
+    def __init__(self):
+        self.moteur = Moteur()   # Voiture A UN Moteur
+</code></pre>
+<h3>6.3 Héritage ("est un")</h3>
+<pre><code>class Vehicule:
+    def __init__(self, marque): self.marque = marque
+    def demarrer(self): print("Vroom")
+
+class Voiture(Vehicule):
+    def __init__(self, marque, portes):
+        super().__init__(marque)   # Appel parent
+        self.portes = portes
+    
+    def demarrer(self):            # Surcharge (polymorphisme)
+        print("Broum broum")
+</code></pre>
+<h3>6.4 Méthodes spéciales (dunder)</h3>
+<table>
+<thead><tr><th>Méthode</th><th>Usage</th></tr></thead>
+<tbody>
+<tr><td><math><code>__init__</code></math></td><td>Constructeur</td></tr>
+<tr><td><math><code>__str__</code></math></td><td><math><code>print(obj)</code> lisible</math></td></tr>
+<tr><td><math><code>__repr__</code></math></td><td><math><code>repr(obj)</code> non ambigu (dev)</math></td></tr>
+<tr><td><math><code>__eq__</code></math></td><td><math><code>obj1 == obj2</code></math></td></tr>
+<tr><td><math><code>__lt__</code></math></td><td><math><code>obj1 &lt; obj2</code> (tri)</math></td></tr>
+<tr><td><math><code>__len__</code></math></td><td><math><code>len(obj)</code></math></td></tr>
+<tr><td><math><code>__getitem__</code></math></td><td><math><code>obj[i]</code></math></td></tr>
+<tr><td><math><code>__iter__</code></math></td><td><math><code>for x in obj</code></math></td></tr>
+<tr><td><math><code>__add__</code></math></td><td><math><code>obj1 + obj2</code></math></td></tr>
+<tr><td><math><code>__call__</code></math></td><td><math><code>obj()</code></math></td></tr>
+</tbody>
+</table>
+<!-- 7. CRYPTO SYMÉTRIQUE -->
+<h2>7. Cryptographie Symétrique</h2>
+<h3>7.1 Chiffre de César</h3>
+<ul class="propre">
+<li>Décalage fixe k : <code>C = (P + k) mod 26</code></li>
+<li> Clé = k ∈ [0,25] </li>
+<li><strong>Cassable</strong> : analyse fréquentielle, force brute (26 essais)</li>
+</ul>
+<h3>7.2 Chiffre de Vigenère</h3>
+<ul class="propre">
+<li>Clé mot répété : <math><mrow><msub><mi>C</mi><mi>i</mi></msub><mo>&#x0003D;</mo><mo stretchy="false">&#x00028;</mo><msub><mi>P</mi><mi>i</mi></msub><mo>&#x0002B;</mo><msub><mi>K</mi><mrow><mi>i</mi><mo>mod</mo><mi>m</mi></mrow></msub><mo stretchy="false">&#x00029;</mo><mo>mod</mo><mn>26</mn></mrow></math></li>
+<li><strong>Cassable</strong> : test de Kasiski (longueur clé), indice de coïncidence (Friedman)</li>
+</ul>
+<h3>7.3 Arithmétique modulaire</h3>
+<ul class="propre">
+<li><math><strong>Congruence</strong> : a ≡ b [n] ⇔ n | (a-b)</math></li>
+<li><strong>Inverse modulaire</strong> : a·x ≡ 1 [n] existe ⇔ pgcd(a,n)=1 </li>
+<li><strong>Algo étendu d'Euclide</strong> : trouve u,v tq au + bv = pgcd(a,b)</li>
+</ul>
+<h3>7.4 Architecture (interface Chiffrement)</h3>
+<pre><code>class Chiffrement:
+    def chiffrer(self, message: str) -&gt; str: ...
+    def dechiffrer(self, message: str) -&gt; str: ...
+
+class Cesar(Chiffrement): ...
+class Vigenere(Chiffrement): ...
+# Polymorphisme : on manipule Chiffrement sans connaître implémentation
+</code></pre>
+<!-- 8. CRYPTO ASYMÉTRIQUE — RSA -->
+<h2>8. Cryptographie Asymétrique — RSA</h2>
+<h3>8.1 Principes</h3>
+<ul class="propre">
+<li><strong>Clé publique</strong> (e, n) : chiffrement, vérification signature</li>
+<li><strong>Clé privée</strong> (d, n) : déchiffrement, signature</li>
+<li><strong> n = p·q </strong>(p,q grands nombres premiers)</li>
+<li><strong> φ(n) = (p-1)(q-1) </strong></li>
+<li><strong>e</strong> : 1 < e < φ(n), pgcd(e, φ(n)) = 1 (souvent 65537) </li>
+<li><strong>d</strong> : inverse modulaire de e modulo φ(n) → e·d ≡ 1 [φ(n)] </li>
+</ul>
+<h3>8.2 Opérations</h3>
+<table>
+<thead><tr><th>Opération</th><th>Formule</th></tr></thead>
+<tbody>
+<tr><td>Chiffrement</td><td class="centre"><math>c = m^e mod n</math></td></tr>
+<tr><td>Déchiffrement</td><td class="centre"><math>m = c^d mod n</math></td></tr>
+<tr><td>Signature</td><td class="centre"><math>s = h(m)^d mod n (h = hash)</math></td></tr>
+<tr><td>Vérification</td><td class="centre"><math>h(m) ≟ s^e mod n</math></td></tr>
+</tbody>
+</table>
+<h3>8.3 Sécurité</h3>
+<ul class="propre">
+<li><strong>Difficulté</strong> : factorisation n → p,q (problème dur) </li>
+<li><strong>Tailles recommandées</strong> : 2048 bits (2024), 3072+ bits (long terme)</li>
+<li><strong>Attaques</strong> : factorisation (GNFS), canal latéral, mauvais padding</li>
+</ul>
+<h3>8.4 Chiffrement hybride (pratique)</h3>
+<ol>
+<li>Générer clé symétrique K aléatoire (AES-256)</li>
+<li>Chiffrer message avec K (AES-GCM)</li>
+<li>Chiffrer K avec RSA (clé publique destinataire)</li>
+<li> Envoyer : (message_chiffré_AES, K_chiffré_RSA) </li>
+<li> Destinataire : déchiffre K (RSA privé) → déchiffre message (AES) </li>
+</ol>
+<!-- 9. FORMULAIRE MÉMO -->
+<h2>9. Formulaire "Mémo" — Patterns Python</h2>
+<h3>Tri &amp; Recherche</h3>
+<pre><code> # Tri stable, clé complexe
+L.sort(key=lambda x: (x.prio, -x.date, x.nom))
+
+# Recherche dichotomique (bisect)
+import bisect
+i = bisect.bisect_left(L_sorted, x)
+if i &lt; len(L) and L[i] == x: found </code></pre>
+<h3>Comptage &amp; Fréquences</h3>
+<pre><code> from collections import Counter
+cnt = Counter(L)
+cnt.most_common(3)  # top 3 </code></pre>
+<h3>Itérateurs &amp; Générateurs</h3>
+<pre><code> def gen_fib():
+    a, b = 0, 1
+    while True:
+        yield a
+        a, b = b, a+b
+# Paresseux, mémoire O(1) </code></pre>
+<h3>Décorateurs (avancé)</h3>
+<pre><code>def memoize(f):
+    cache = {}
+    def wrapper(*args):
+        if args not in cache:
+            cache[args] = f(*args)
+        return cache[args]
+    return wrapper
+
+@memoize
+def fib(n): ...
+</code></pre>
+<!-- PIÈGES -->
+<h2>🎯 Pièges Examen — Réflexes</h2>
+<table>
+<thead><tr><th>Piège</th><th>Réflexe</th></tr></thead>
+<tbody>
+<tr><td><code>L[1:]</code> en récursif</td><td><strong>O(n²)</strong> mémoire/temps → utiliser index ou accumulateur </td></tr>
+<tr><td><math><code>x in list</code></math></td><td><math><strong>O(n)</strong>→<code>set</code>ou<code>dict</code>pour O(1)</math></td></tr>
+<tr><td>Tri par défaut</td><td><math><strong>Timsort</strong> stable, O(n log n), in-place</math></td></tr>
+<tr><td><math><code>L1 + L2</code> vs <code>extend</code></math></td><td><code>+</code> crée nouvelle liste, <code>extend</code> in-place</td></tr>
+<tr><td>Récursion terminale Python</td><td><strong>Pas optimisée</strong> → boucle <code>while</code>pour profondeur &gt; 1000</td></tr>
+<tr><td><math><code>==</code> vs <code>is</code></math></td><td><code>==</code> valeur, <code>is</code> identité (même objet)</td></tr>
+<tr><td><math><code>__eq__</code> sans <code>__hash__</code></math></td><td>Objet<strong>non hashable</strong> → ne peut pas être clé dict / dans set </td></tr>
+<tr><td>Héritage : <code>super()</code></td><td><math><strong>Toujours</strong> appeler <code>super().__init__()</code> dans enfant</math></td></tr>
+<tr><td><math>RSA : e·d ≡ 1 [φ(n)]</math></td><td><math><strong>Pas [n] !</strong> φ(n) = (p-1)(q-1)</math></td></tr>
+<tr><td>César/Vigenère sécurité</td><td><strong>Cassables</strong> → usage pédagogique seulement </td></tr>
+<tr><td>Force brute</td><td>Complexité = taille espace clés (26, 26^m, 2^bits)</td></tr>
+</tbody>
+</table>
+<footer>Généré depuis revisions_aa2_complet.html — Version compacte pour révision express</footer>
+</div>
+</body>
+</html>

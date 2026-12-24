@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>ST3 — Fiche Compacte</title>
+<style>
+:root{
+  --bleu:#1d4ed8; --bleu-fonce:#1e3a8a; --bleu-clair:#eff6ff;
+  --gris:#475569; --gris-bord:#94a3b8; --gris-clair:#f8fafc;
+  --ambre:#b45309; --ambre-bord:#f59e0b; --ambre-clair:#fffbeb;
+  --vert:#0f766e; --vert-clair:#f0fdfa;
+  --rouge:#dc2626; --rouge-clair:#fef2f2;
+  --texte:#1e293b; --muet:#64748b; --fond:#f8fafc; --carte:#ffffff;
+  --rayon:12px; --ombre:0 4px 12px rgba(15,23,42,.06);
+}
+*{box-sizing:border-box}
+body{margin:0;color:var(--texte);background:var(--fond);font-family:"Segoe UI",system-ui,-apple-system,sans-serif;line-height:1.55;font-size:15px}
+.page{max-width:980px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:1.8rem;margin:0 0 4px;color:var(--bleu-fonce)}
+.sous-titre{color:var(--muet);margin:0 0 20px;font-size:1rem}
+h2{font-size:1.2rem;color:#fff;background:linear-gradient(120deg,var(--bleu-fonce),#2563eb);margin:28px 0 10px;padding:10px 14px;border-radius:10px}
+h3{font-size:1.05rem;color:var(--bleu-fonce);margin:18px 0 6px;border-left:4px solid var(--bleu);padding-left:10px}
+h4{font-size:.95rem;color:#334155;margin:12px 0 4px}
+table{width:100%;border-collapse:collapse;font-size:.88rem;background:#fff;margin:10px 0;border-radius:8px;overflow:hidden}
+th,td{padding:7px 10px;border-bottom:1px solid #e2e8f0;text-align:left;vertical-align:top}
+th{background:var(--bleu-fonce);color:#fff;font-weight:600;font-size:.8rem;letter-spacing:.02em}
+tbody tr:nth-child(even){background:#f8fafc}
+tbody tr:last-child td{border-bottom:0}
+td.centre,th.centre{text-align:center}
+.card{background:var(--carte);border:1px solid #e2e8f0;border-left:6px solid var(--gris-bord);border-radius:var(--rayon);padding:14px 16px;margin:14px 0;box-shadow:var(--ombre)}
+.card h3{margin:0 0 8px;font-size:1rem;color:#0f172a}
+.formule{margin:10px 0;padding:8px 12px;background:#f8fafc;border:1px dashed #cbd5e1;border-radius:8px;overflow-x:auto;text-align:center;font-family:monospace;font-size:.92rem}
+.formule.bleu{background:var(--bleu-clair);border-color:#bfdbfe}
+.formule.ambre{background:#fff7ed;border-color:#fed7aa}
+.formule.vert{background:var(--vert-clair);border-color:#a7f3d0}
+.note{margin:10px 0;padding:8px 10px;border-radius:7px;background:#f1f5f9;border:1px solid #e2e8f0;font-size:.9rem}
+.note.rouge{background:var(--rouge-clair);border-color:#fecaca;color:#7f1d1d}
+.note.vert{background:var(--vert-clair);border-color:#bbf7d0;color:#14532d}
+.note.bleu{background:var(--bleu-clair);border-color:#bfdbfe;color:#1e3a8a}
+.badge{display:inline-block;padding:1px 7px;border-radius:999px;margin-right:5px;font-size:.6rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;vertical-align:1px}
+.b-def{background:#dbeafe;color:#1e40af}
+.b-meth{background:#ccfbf1;color:#115e59}
+.b-tip{background:#fef3c7;color:#92400e}
+.b-rap{background:#f1f5f9;color:#475569}
+.b-pi{background:#fee2e2;color:#991b1b}
+ul,ol{margin:6px 0;padding-left:20px}
+li{margin:3px 0}
+ul.propre{list-style:none;padding-left:0}
+ul.propre li{padding-left:18px;position:relative}
+ul.propre li::before{content:"▸";position:absolute;left:2px;color:var(--bleu)}
+code{background:#f1f5f9;border:1px solid #e2e8f0;border-radius:4px;padding:1px 4px;font-size:.88em;font-family:monospace}
+pre{background:#0f172a;color:#e2e8f0;padding:10px 12px;border-radius:7px;overflow-x:auto;font-size:.82rem;line-height:1.5;margin:10px 0}
+pre code{background:none;border:none;padding:0;color:inherit;font-size:inherit}
+.etape{font-weight:700;color:var(--bleu-fonce)}
+footer{margin-top:40px;padding:16px;text-align:center;color:var(--muet);font-size:.8rem;border-top:1px solid #cbd5e1}
+@media (max-width:760px){
+  .page{padding:14px 10px 40px}
+  h1{font-size:1.5rem}
+  h2{font-size:1.1rem}
+  table{font-size:.8rem}
+  th,td{padding:5px 7px}
+}
+@media print{
+  body{background:#fff}
+  .card{box-shadow:none;break-inside:avoid}
+  h2{break-after:avoid}
+  footer{display:none}
+}
+</style>
+</head>
+<body>
+<div class="page">
+<h1>📚 ST3 — Systèmes Techniques</h1>
+<p class="sous-titre">Fiche compacte — Automatique 1&amp;2, Mécanique I&amp;II — Formules, méthodes, pièges</p>
+<!-- 1. AUTOMATIQUE 1 -->
+<h2>1. Automatique 1 — Signaux &amp; Laplace</h2>
+<h3>1.1 Signaux usuels</h3>
+<table>
+<thead><tr><th>Signal</th><th>Expression</th><th>TL</th></tr></thead>
+<tbody>
+<tr><td><math><mrow><mi>&#x003B4;</mi><mo stretchy="false">&#x00028;</mo><mi>t</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td><td><math><mrow><mo>&#x0222B;</mo><mi>&#x003B4;</mi><mo stretchy="false">&#x00028;</mo><mi>t</mi><mo stretchy="false">&#x00029;</mo><mspace width="0.167em" /><mi>d</mi><mi>t</mi><mo>&#x0003D;</mo><mn>1</mn></mrow></math></td><td class="centre">1</td></tr>
+<tr><td>Échelon u(t)</td><td><math><mrow><mn>0</mn><mtext>&#x000A0;</mtext><mo stretchy="false">&#x00028;</mo><mi>t</mi><mo>&#x0003C;</mo><mn>0</mn><mo stretchy="false">&#x00029;</mo><mo>&#x0002C;</mo><mtext>&#x000A0;</mtext><mn>1</mn><mtext>&#x000A0;</mtext><mo stretchy="false">&#x00028;</mo><mi>t</mi><mo>&#x02265;</mo><mn>0</mn><mo stretchy="false">&#x00029;</mo></mrow></math></td><td class="centre"><math>1/p</math></td></tr>
+<tr><td>Rampe r(t)</td><td><math><mrow><mi>t</mi><mo>&#x000B7;</mo><mi>u</mi><mo stretchy="false">&#x00028;</mo><mi>t</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td><td class="centre"><math>1/p²</math></td></tr>
+<tr><td><math><mrow><mi>A</mi><mi>sin</mi><mo stretchy="false">&#x00028;</mo><mi>&#x003C9;</mi><mi>t</mi><mo>&#x0002B;</mo><mi>&#x003D5;</mi><mo stretchy="false">&#x00029;</mo><mi>u</mi><mo stretchy="false">&#x00028;</mo><mi>t</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td><td>—</td><td class="centre"><math><mrow><mfrac><mrow><mi>A</mi><mi>&#x003C9;</mi></mrow><mrow><msup><mi>p</mi><mrow><mn>2</mn></mrow></msup><mo>&#x0002B;</mo><msup><mi>&#x003C9;</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac></mrow></math></td></tr>
+<tr><td>Exponentielle e⁻ᵃᵗu(t)</td><td><math>a&gt;0</math></td><td class="centre"><math>1/(p+a)</math></td></tr>
+</tbody>
+</table>
+<div class="note bleu"><strong>Relations :</strong> u(t) = ∫δ(τ)dτ, r(t) = ∫u(τ)dτ</div>
+<h3>1.2 Transformée de Laplace — Propriétés</h3>
+<table>
+<thead><tr><th>Propriété</th><th>Formule</th></tr></thead>
+<tbody>
+<tr><td>Linéarité</td><td><math><mrow><mi>&#x02112;</mi><mo stretchy="false">&#x0007B;</mo><mi>a</mi><mo>&#x000B7;</mo><mi>f</mi><mo>&#x0002B;</mo><mi>b</mi><mo>&#x000B7;</mo><mi>g</mi><mo stretchy="false">&#x0007D;</mo><mo>&#x0003D;</mo><mi>a</mi><mi>F</mi><mo>&#x0002B;</mo><mi>b</mi><mi>G</mi></mrow></math></td></tr>
+<tr><td>Retard en t</td><td><math>ℒ{f(t-τ)} = e⁻ᵖᵀF(p)</math></td></tr>
+<tr><td>Amortissement</td><td><math>ℒ{e⁻ᵃᵗf(t)} = F(p+a)</math></td></tr>
+<tr><td>Dérivation (CI nulles)</td><td><math>ℒ{f⁽ⁿ⁾(t)} = pⁿF(p)</math></td></tr>
+<tr><td>Intégration</td><td><math><mrow><mi>&#x02112;</mi><mrow><mo stretchy="true" fence="true" form="prefix">&#x0007B;</mo><msubsup><mo>&#x0222B;</mo><mn>0</mn><mi>t</mi></msubsup><mi>f</mi><mo stretchy="false">&#x00028;</mo><mi>&#x003C4;</mi><mo stretchy="false">&#x00029;</mo><mspace width="0.167em" /><mi>d</mi><mi>&#x003C4;</mi><mo stretchy="true" fence="true" form="postfix">&#x0007D;</mo></mrow><mo>&#x0003D;</mo><mfrac><mrow><mi>F</mi><mo stretchy="false">&#x00028;</mo><mi>p</mi><mo stretchy="false">&#x00029;</mo></mrow><mrow><mi>p</mi></mrow></mfrac><mo>&#x0002B;</mo><mfrac><mrow><mi>f</mi><mo stretchy="false">&#x00028;</mo><mn>0</mn><mo stretchy="false">&#x00029;</mo></mrow><mrow><mi>p</mi></mrow></mfrac></mrow></math></td></tr>
+<tr><td>Valeur initiale</td><td><math><mrow><mi>f</mi><mo stretchy="false">&#x00028;</mo><mn>0</mn><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><msub><mo>lim</mo><mrow><mi>p</mi><mo>&#x02192;</mo><mo>&#x0221E;</mo></mrow></msub><mi>p</mi><mi>F</mi><mo stretchy="false">&#x00028;</mo><mi>p</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td></tr>
+<tr><td>Valeur finale</td><td><math><mrow><mi>f</mi><mo stretchy="false">&#x00028;</mo><mo>&#x0221E;</mo><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><msub><mo>lim</mo><mrow><mi>p</mi><mo>&#x02192;</mo><mn>0</mn></mrow></msub><mi>p</mi><mi>F</mi><mo stretchy="false">&#x00028;</mo><mi>p</mi><mo stretchy="false">&#x00029;</mo><mtext>&#x000A0;</mtext><mtext>(si&#x000A0;stable)</mtext></mrow></math></td></tr>
+<tr><td>Convolution</td><td><math>ℒ{h*e} = H(p)E(p)</math></td></tr>
+</tbody>
+</table>
+<h3>1.3 Résolution EDO par TL</h3>
+<div class="card">
+<h3><span class="badge b-meth">Méthode</span>Étapes</h3>
+<p><span class="etape">1.</span> Écrire l'EDO</p>
+<p><span class="etape">2.</span> Appliquer TL (tenir compte CI)</p>
+<p><span class="etape">3.</span> Résoudre S(p) = H(p)E(p)</p>
+<p><span class="etape">4.</span> Décomposition éléments simples</p>
+<p><span class="etape">5.</span> TL inverse via table</p>
+</div>
+<!-- 2. FONCTION DE TRANSFERT -->
+<h2>2. Fonction de Transfert &amp; Formes Canoniques</h2>
+<h3>2.1 Définition</h3>
+<div class="formule"><math>H(p) = S(p)/E(p) = ℒ{h(t)}  (réponse impulsionnelle)</math></div>
+<ul class="propre">
+<li><strong>Pôles</strong> : racines dénominateur → stabilité</li>
+<li><strong>Zéros</strong> : racines numérateur</li>
+<li><math><strong>Gain statique</strong> K = H(0)</math></li>
+</ul>
+<h3>2.2 Forme canonique</h3>
+<div class="formule"><math><mrow><mi>H</mi><mo stretchy="false">&#x00028;</mo><mi>p</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mi>K</mi><mo>&#x000B7;</mo><mfrac><mrow><mi>N</mi><mo stretchy="false">&#x00028;</mo><mi>p</mi><mo stretchy="false">&#x00029;</mo></mrow><mrow><mi>D</mi><mo stretchy="false">&#x00028;</mo><mi>p</mi><mo stretchy="false">&#x00029;</mo></mrow></mfrac><mtext>&#x000A0;</mtext><mtext>avec</mtext><mtext>&#x000A0;</mtext><mi>D</mi><mo stretchy="false">&#x00028;</mo><mi>p</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mn>1</mn><mo>&#x0002B;</mo><msub><mi>a</mi><mn>1</mn></msub><mi>p</mi><mo>&#x0002B;</mo><mo>&#x022EF;</mo><mo>&#x0002B;</mo><msub><mi>a</mi><mi>n</mi></msub><msup><mi>p</mi><mi>n</mi></msup></mrow></math></div>
+<ul class="propre">
+<li><strong>Classe</strong> = degré(D) - degré(N) = n - m</li>
+</ul>
+<h3>2.3 Forme factorisée</h3>
+<div class="formule"><math><mrow><mi>H</mi><mo stretchy="false">&#x00028;</mo><mi>p</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mi>K</mi><mo>&#x000B7;</mo><mfrac><mrow><mo>&#x0220F;</mo><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x0002B;</mo><mi>p</mi><mo>&#x0002F;</mo><msub><mi>z</mi><mi>i</mi></msub><mo stretchy="false">&#x00029;</mo></mrow><mrow><mo>&#x0220F;</mo><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x0002B;</mo><mi>p</mi><mo>&#x0002F;</mo><msub><mi>p</mi><mi>i</mi></msub><mo stretchy="false">&#x00029;</mo></mrow></mfrac></mrow></math></div>
+<ul class="propre">
+<li>Carte pôles-zéros : □ pôles, ○ zéros</li>
+</ul>
+<!-- 3. SYSTÈMES 1ER ORDRE -->
+<h2>3. Systèmes 1er Ordre</h2>
+<div class="formule"><math>H(p) = K / (1 + τp)  —  Pôle : p = -1/τ</math></div>
+<table>
+<thead><tr><th>Réponse</th><th>Expression</th></tr></thead>
+<tbody>
+<tr><td>Impulsionnelle</td><td><math>h(t) = (K/τ)e⁻ᵗ/ᵀ u(t)</math></td></tr>
+<tr><td>Indicielle</td><td><math>s(t) = K(1 - e⁻ᵗ/ᵀ) u(t)</math></td></tr>
+<tr><td>Rampe</td><td><math>s(t) = K(t - τ + τe⁻ᵗ/ᵀ) u(t)</math></td></tr>
+</tbody>
+</table>
+<ul class="propre">
+<li><math><strong>Temps réponse 5%</strong> : tᵣ = 3τ</math></li>
+<li><math><strong>Pente à l'origine</strong> : K/τ</math></li>
+</ul>
+<!-- 4. SYSTÈMES 2ND ORDRE -->
+<h2>4. Systèmes 2nd Ordre</h2>
+<div class="formule"><math><mrow><mi>H</mi><mo stretchy="false">&#x00028;</mo><mi>p</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mfrac><mrow><mi>K</mi><msubsup><mi>&#x003C9;</mi><mn>0</mn><mrow><mn>2</mn></mrow></msubsup></mrow><mrow><msup><mi>p</mi><mrow><mn>2</mn></mrow></msup><mo>&#x0002B;</mo><mn>2</mn><mi>&#x003BE;</mi><msub><mi>&#x003C9;</mi><mn>0</mn></msub><mi>p</mi><mo>&#x0002B;</mo><msubsup><mi>&#x003C9;</mi><mn>0</mn><mrow><mn>2</mn></mrow></msubsup></mrow></mfrac></mrow></math></div>
+<table>
+<thead><tr><th>Paramètre</th><th>Expression</th></tr></thead>
+<tbody>
+<tr><td><math><mrow><msub><mi>&#x003C9;</mi><mn>0</mn></msub></mrow></math></td><td><math>pulsation propre (rad/s)</math></td></tr>
+<tr><td>ξ</td><td>coefficient amortissement</td></tr>
+<tr><td>Q</td><td><math><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn><mi>&#x003BE;</mi></mrow></mfrac><mo>&#x0003D;</mo><mtext>facteur&#x000A0;qualité</mtext></mrow></math></td></tr>
+<tr><td>τ</td><td><math><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mi>&#x003BE;</mi><msub><mi>&#x003C9;</mi><mn>0</mn></msub></mrow></mfrac><mo>&#x0003D;</mo><mfrac><mrow><mn>2</mn><mi>Q</mi></mrow><mrow><msub><mi>&#x003C9;</mi><mn>0</mn></msub></mrow></mfrac><mo>&#x0003D;</mo><mtext>temps&#x000A0;relaxation</mtext></mrow></math></td></tr>
+</tbody>
+</table>
+<h3>Régimes (pôles)</h3>
+<table>
+<thead><tr><th>ξ</th><th>Régime</th><th>Pôles</th><th>Réponse indicielle</th></tr></thead>
+<tbody>
+<tr><td>0</td><td>Périodique</td><td><math><mrow><mi>&#x000B1;</mi><mi>j</mi><msub><mi>&#x003C9;</mi><mn>0</mn></msub></mrow></math></td><td><math><mrow><mi>K</mi><mo stretchy="false">[</mo><mn>1</mn><mo>&#x02212;</mo><mi>cos</mi><mo stretchy="false">&#x00028;</mo><msub><mi>&#x003C9;</mi><mn>0</mn></msub><mi>t</mi><mo stretchy="false">&#x00029;</mo><mo stretchy="false">]</mo></mrow></math></td></tr>
+<tr><td><math><mrow><mn>0</mn><mo>&#x0003C;</mo><mi>&#x003BE;</mi><mo>&#x0003C;</mo><mn>1</mn></mrow></math></td><td>Pseudo-périodique</td><td><math><mrow><mo>&#x02212;</mo><mi>&#x003BE;</mi><msub><mi>&#x003C9;</mi><mn>0</mn></msub><mi>&#x000B1;</mi><mi>j</mi><mi>&#x003A9;</mi></mrow></math></td><td><math><mrow><mi>K</mi><mrow><mo stretchy="true" fence="true" form="prefix">[</mo><mn>1</mn><mo>&#x02212;</mo><msup><mi>e</mi><mrow><mo>&#x02212;</mo><mi>t</mi><mo>&#x0002F;</mo><mi>T</mi></mrow></msup><mrow><mo stretchy="true" fence="true" form="prefix">&#x00028;</mo><mi>cos</mi><mi>&#x003A9;</mi><mi>t</mi><mo>&#x0002B;</mo><mfrac><mrow><mi>&#x003BE;</mi></mrow><mrow><msqrt><mrow><mn>1</mn><mo>&#x02212;</mo><msup><mi>&#x003BE;</mi><mrow><mn>2</mn></mrow></msup></mrow></msqrt></mrow></mfrac><mi>sin</mi><mi>&#x003A9;</mi><mi>t</mi><mo stretchy="true" fence="true" form="postfix">&#x00029;</mo></mrow><mo stretchy="true" fence="true" form="postfix">]</mo></mrow></mrow></math></td></tr>
+<tr><td>1</td><td>Critique</td><td><math><mrow><mo>&#x02212;</mo><msub><mi>&#x003C9;</mi><mn>0</mn></msub><mtext>&#x000A0;</mtext><mo stretchy="false">&#x00028;</mo><mtext>double</mtext><mo stretchy="false">&#x00029;</mo></mrow></math></td><td><math><mrow><mi>K</mi><mo stretchy="false">[</mo><mn>1</mn><mo>&#x02212;</mo><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x0002B;</mo><msub><mi>&#x003C9;</mi><mn>0</mn></msub><mi>t</mi><mo stretchy="false">&#x00029;</mo><msup><mi>e</mi><mrow><mo>&#x02212;</mo><msub><mi>&#x003C9;</mi><mn>0</mn></msub><mi>t</mi></mrow></msup><mo stretchy="false">]</mo></mrow></math></td></tr>
+<tr><td><math>&gt;1</math></td><td>Apériodique</td><td><math><mrow><mo>&#x02212;</mo><msub><mi>&#x003C9;</mi><mn>0</mn></msub><mo stretchy="false">&#x00028;</mo><mi>&#x003BE;</mi><mi>&#x000B1;</mi><msqrt><mrow><msup><mi>&#x003BE;</mi><mrow><mn>2</mn></mrow></msup><mo>&#x02212;</mo><mn>1</mn></mrow></msqrt><mo stretchy="false">&#x00029;</mo></mrow></math></td><td><math><mrow><mi>K</mi><mo stretchy="false">[</mo><mn>1</mn><mo>&#x02212;</mo><mi>A</mi><msup><mi>e</mi><mrow><mo>&#x02212;</mo><msub><mi>p</mi><mn>1</mn></msub><mi>t</mi></mrow></msup><mo>&#x02212;</mo><mi>B</mi><msup><mi>e</mi><mrow><mo>&#x02212;</mo><msub><mi>p</mi><mn>2</mn></msub><mi>t</mi></mrow></msup><mo stretchy="false">]</mo></mrow></math></td></tr>
+</tbody>
+</table>
+<div class="formule"><math><mrow><mi>&#x003A9;</mi><mo>&#x0003D;</mo><msub><mi>&#x003C9;</mi><mn>0</mn></msub><msqrt><mrow><mn>1</mn><mo>&#x02212;</mo><msup><mi>&#x003BE;</mi><mrow><mn>2</mn></mrow></msup></mrow></msqrt></mrow></math></div>
+<h3>Indicateurs réponse indicielle (0&lt;ξ&lt;1)</h3>
+<ul class="propre">
+<li><strong>Dépassement</strong> : <math><mrow><mi>D</mi><mi>&#x00025;</mi><mo>&#x0003D;</mo><mn>100</mn><mo>&#x000B7;</mo><mi>exp</mi><mrow><mo stretchy="true" fence="true" form="prefix">&#x00028;</mo><mfrac><mrow><mo>&#x02212;</mo><mi>&#x003C0;</mi><mi>&#x003BE;</mi></mrow><mrow><msqrt><mrow><mn>1</mn><mo>&#x02212;</mo><msup><mi>&#x003BE;</mi><mrow><mn>2</mn></mrow></msup></mrow></msqrt></mrow></mfrac><mo stretchy="true" fence="true" form="postfix">&#x00029;</mo></mrow></mrow></math></li>
+<li><strong>Pseudo-période</strong> : <math><mrow><mi>T</mi><mo>&#x0003D;</mo><mfrac><mrow><mn>2</mn><mi>&#x003C0;</mi></mrow><mrow><mi>&#x003A9;</mi></mrow></mfrac></mrow></math></li>
+<li><strong>Temps réponse 5%</strong> : <math><mrow><msub><mi>t</mi><mrow><mi>r</mi></mrow></msub><mo>&#x02248;</mo><mfrac><mrow><mn>3</mn></mrow><mrow><mi>&#x003BE;</mi><msub><mi>&#x003C9;</mi><mn>0</mn></msub></mrow></mfrac></mrow></math></li>
+</ul>
+<!-- 5. SCHÉMAS FONCTIONNELS -->
+<h2>5. Schémas Fonctionnels &amp; Réduction</h2>
+<table>
+<thead><tr><th>Configuration</th><th>FT résultante</th></tr></thead>
+<tbody>
+<tr><td>Série</td><td class="centre"><math><mrow><msub><mi>H</mi><mn>1</mn></msub><mo>&#x000B7;</mo><msub><mi>H</mi><mn>2</mn></msub></mrow></math></td></tr>
+<tr><td>Parallèle</td><td class="centre"><math>H₁ + H₂</math></td></tr>
+<tr><td>Boucle (Black)</td><td class="centre"><math>H = H₁/(1 + H₁H₂)</math></td></tr>
+</tbody>
+</table>
+<div class="card">
+<h3><span class="badge b-meth">Méthodologie</span>Réduction</h3>
+<p><span class="etape">1.</span> Identifier entrées/sorties</p>
+<p><span class="etape">2.</span> Réduire blocs série/parallèle</p>
+<p><span class="etape">3.</span> Éliminer boucles (formule Black)</p>
+<p><span class="etape">4.</span> Entrées multiples : superposition</p>
+</div>
+<!-- 6. ASSERVISSEMENT -->
+<h2>6. Asservissement</h2>
+<div class="formule">Schéma : <math><mrow><mi>E</mi><mo>&#x02192;</mo><mo stretchy="false">[</mo><mi>C</mi><mo stretchy="false">]</mo><mo>&#x02192;</mo><mo stretchy="false">[</mo><mi>A</mi><mo stretchy="false">]</mo><mo>&#x02192;</mo><mo stretchy="false">[</mo><mi>S</mi><mo stretchy="false">]</mo><mo>&#x02192;</mo><mi>S</mi></mrow></math></div>
+<ul class="propre">
+<li><strong>FT asservissement</strong> (boucle fermée) : H(p) = F(p)/(1 + F(p)) avec F = CASR</li>
+<li><strong>FT régulation</strong> (perturbation) : <math><mrow><msub><mi>H</mi><mrow><mtext>pert</mtext></mrow></msub><mo stretchy="false">&#x00028;</mo><mi>p</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mfrac><mrow><mi>G</mi><mo stretchy="false">&#x00028;</mo><mi>p</mi><mo stretchy="false">&#x00029;</mo></mrow><mrow><mn>1</mn><mo>&#x0002B;</mo><mi>F</mi><mo stretchy="false">&#x00028;</mo><mi>p</mi><mo stretchy="false">&#x00029;</mo></mrow></mfrac></mrow></math></li>
+</ul>
+<!-- 7. MÉCANIQUE I -->
+<h2>7. Mécanique I — Cinématique</h2>
+<h3>7.1 Vecteurs fondamentaux</h3>
+<div class="formule"><math><mrow><mi>V</mi><mo>&#x0003D;</mo><msub><mi>V</mi><mi>O</mi></msub><mo>&#x0002B;</mo><mi>&#x003C9;</mi><mo>&#x02227;</mo><mi>O</mi><mi>M</mi></mrow></math></div>
+<div class="formule"><math><mrow><mi>&#x00393;</mi><mo>&#x0003D;</mo><msub><mi>&#x00393;</mi><mi>O</mi></msub><mo>&#x0002B;</mo><mover><mrow><mi>&#x003C9;</mi></mrow><mo>&#x002D9;</mo></mover><mo>&#x02227;</mo><mi>O</mi><mi>M</mi><mo>&#x0002B;</mo><mi>&#x003C9;</mi><mo>&#x02227;</mo><mo stretchy="false">&#x00028;</mo><mi>&#x003C9;</mi><mo>&#x02227;</mo><mi>O</mi><mi>M</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><msub><mi>&#x00393;</mi><mi>O</mi></msub><mo>&#x0002B;</mo><mover><mrow><mi>&#x003C9;</mi></mrow><mo>&#x002D9;</mo></mover><mo>&#x02227;</mo><mi>O</mi><mi>M</mi><mo>&#x02212;</mo><msup><mi>&#x003C9;</mi><mrow><mn>2</mn></mrow></msup><mo>&#x000B7;</mo><mi>O</mi><msup><mi>M</mi><mrow><mi>&#x027C2;</mi></mrow></msup></mrow></math></div>
+<div class="formule">Torseur cinématique : <math><mrow><mo stretchy="false">&#x0007B;</mo><mi>&#x003C9;</mi><mo>&#x0002C;</mo><mtext>&#x000A0;</mtext><msub><mi>V</mi><mi>O</mi></msub><mo stretchy="false">&#x0007D;</mo></mrow></math> — Varignon : <math><mrow><msub><mi>V</mi><mi>B</mi></msub><mo>&#x0003D;</mo><msub><mi>V</mi><mi>A</mi></msub><mo>&#x0002B;</mo><mi>&#x003C9;</mi><mo>&#x02227;</mo><mi>A</mi><mi>B</mi></mrow></math></div>
+<h3>7.2 Mouvements particuliers</h3>
+<table>
+<thead><tr><th>Mouvement</th><th>Condition</th><th>Champ vitesses</th></tr></thead>
+<tbody>
+<tr><td>Translation</td><td><math><mrow><mi>&#x003C9;</mi><mo>&#x0003D;</mo><mn>0</mn></mrow></math></td><td><math>V = cte</math></td></tr>
+<tr><td>Rotation</td><td><math><mrow><mo>&#x02203;</mo><mtext>&#x000A0;</mtext><mtext>axe&#x000A0;fixe</mtext></mrow></math></td><td><math><mrow><mi>V</mi><mo>&#x0003D;</mo><mi>&#x003C9;</mi><mo>&#x02227;</mo><mi>O</mi><mi>M</mi></mrow></math></td></tr>
+<tr><td><math>Roulement s/g</math></td><td><math><mrow><msub><mi>V</mi><mrow><mtext>contact</mtext></mrow></msub><mo>&#x0003D;</mo><mn>0</mn></mrow></math></td><td><math><mrow><mi>V</mi><mo>&#x0003D;</mo><mi>&#x003C9;</mi><mo>&#x02227;</mo><mi>O</mi><mi>I</mi><mtext>&#x000A0;</mtext><mo stretchy="false">&#x00028;</mo><mi>I</mi><mtext>&#x000A0;</mtext><mtext>centre&#x000A0;instantané</mtext><mo stretchy="false">&#x00029;</mo></mrow></math></td></tr>
+</tbody>
+</table>
+<h3>7.3 Liaisons cinématiques (11 usuelles)</h3>
+<table>
+<thead><tr><th>Liaison</th><th>DDL</th><th>Torseur (forme canonique)</th></tr></thead>
+<tbody>
+<tr><td>Pivot</td><td class="centre">1 rot</td><td><math><mrow><mo stretchy="false">&#x0007B;</mo><msub><mi>&#x003C9;</mi><mi>z</mi></msub><mo>&#x0002C;</mo><mtext>&#x000A0;</mtext><msub><mi>V</mi><mi>O</mi></msub><mo stretchy="false">&#x0007D;</mo></mrow></math></td></tr>
+<tr><td>Glissière</td><td class="centre">1 trans</td><td><math><mrow><mo stretchy="false">&#x0007B;</mo><mn>0</mn><mo>&#x0002C;</mo><mtext>&#x000A0;</mtext><msub><mi>V</mi><mi>z</mi></msub><mo stretchy="false">&#x0007D;</mo></mrow></math></td></tr>
+<tr><td>Sphère</td><td class="centre">3 rot</td><td><math><mrow><mo stretchy="false">&#x0007B;</mo><mi>&#x003C9;</mi><mo>&#x0002C;</mo><mtext>&#x000A0;</mtext><mn>0</mn><mo stretchy="false">&#x0007D;</mo></mrow></math></td></tr>
+<tr><td>Cylindre</td><td class="centre"><math>1 rot + 1 trans</math></td><td><math><mrow><mo stretchy="false">&#x0007B;</mo><msub><mi>&#x003C9;</mi><mi>z</mi></msub><mo>&#x0002C;</mo><mtext>&#x000A0;</mtext><msub><mi>V</mi><mi>z</mi></msub><mo stretchy="false">&#x0007D;</mo></mrow></math></td></tr>
+<tr><td>Plan</td><td class="centre"><math>2 trans + 1 rot</math></td><td><math><mrow><mo stretchy="false">&#x0007B;</mo><msub><mi>&#x003C9;</mi><mi>z</mi></msub><mo>&#x0002C;</mo><mtext>&#x000A0;</mtext><msub><mi>V</mi><mi>x</mi></msub><mo>&#x0002C;</mo><mtext>&#x000A0;</mtext><msub><mi>V</mi><mi>y</mi></msub><mo stretchy="false">&#x0007D;</mo></mrow></math></td></tr>
+</tbody>
+</table>
+<!-- 8. MÉCANIQUE II -->
+<h2>8. Mécanique II — Centre de masse &amp; Inertie</h2>
+<h3>8.1 Centre de masse</h3>
+<div class="formule"><math><mrow><mi>G</mi><mo>&#x0003D;</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>m</mi></mrow></mfrac><mo>&#x0222B;</mo><mi>r</mi><mtext>&#x000A0;</mtext><mi>d</mi><mi>m</mi></mrow></math></div>
+<ul class="propre">
+<li>Symétrie : G sur axe/plan de symétrie</li>
+<li>Décomposition : <math><mrow><mi>m</mi><mo>&#x000B7;</mo><mi>G</mi><mo>&#x0003D;</mo><mi>&#x003A3;</mi><msub><mi>m</mi><mi>i</mi></msub><mo>&#x000B7;</mo><msub><mi>G</mi><mi>i</mi></msub></mrow></math></li>
+<li>Intégration cylindrique : <math><mrow><msub><mi>z</mi><mi>G</mi></msub><mo>&#x0003D;</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>m</mi></mrow></mfrac><mo>&#x0222B;</mo><mi>z</mi><mtext>&#x000A0;</mtext><mi>&#x003C1;</mi><mtext>&#x000A0;</mtext><mi>d</mi><mi>V</mi></mrow></math></li>
+</ul>
+<h3>8.2 Moment d'inertie &amp; Matrice</h3>
+<div class="formule"><math><mrow><msub><mi>I</mi><mrow><mi>&#x00394;</mi></mrow></msub><mo>&#x0003D;</mo><mo>&#x0222B;</mo><msup><mi>d</mi><mrow><mn>2</mn></mrow></msup><mtext>&#x000A0;</mtext><mi>d</mi><mi>m</mi><mtext>&#x000A0;</mtext><mtext>&#x000A0;</mtext><mo stretchy="false">&#x00028;</mo><mi>d</mi><mo>&#x0003D;</mo><mtext>distance&#x000A0;à&#x000A0;</mtext><mi>&#x00394;</mi><mo stretchy="false">&#x00029;</mo></mrow></math></div>
+<div class="formule"><math><mrow><msub><mi>I</mi><mi>O</mi></msub><mo stretchy="false">&#x00028;</mo><mi>&#x003A3;</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mo>&#x0005B;</mo><mtable><mtr><mtd><msub><mi>I</mi><mrow><mi>x</mi><mi>x</mi></mrow></msub></mtd><mtd><mo>&#x02212;</mo><msub><mi>I</mi><mrow><mi>x</mi><mi>y</mi></mrow></msub></mtd><mtd><mo>&#x02212;</mo><msub><mi>I</mi><mrow><mi>x</mi><mi>z</mi></mrow></msub></mtd></mtr><mtr><mtd><mo>&#x02212;</mo><msub><mi>I</mi><mrow><mi>x</mi><mi>y</mi></mrow></msub></mtd><mtd><msub><mi>I</mi><mrow><mi>y</mi><mi>y</mi></mrow></msub></mtd><mtd><mo>&#x02212;</mo><msub><mi>I</mi><mrow><mi>y</mi><mi>z</mi></mrow></msub></mtd></mtr><mtr><mtd><mo>&#x02212;</mo><msub><mi>I</mi><mrow><mi>x</mi><mi>z</mi></mrow></msub></mtd><mtd><mo>&#x02212;</mo><msub><mi>I</mi><mrow><mi>y</mi><mi>z</mi></mrow></msub></mtd><mtd><msub><mi>I</mi><mrow><mi>z</mi><mi>z</mi></mrow></msub></mtd></mtr></mtable><mo>&#x0005D;</mo></mrow></math></div>
+<div class="formule">Produits d'inertie : <math><mrow><msub><mi>I</mi><mrow><mi>x</mi><mi>y</mi></mrow></msub><mo>&#x0003D;</mo><mo>&#x0222B;</mo><mi>x</mi><mi>y</mi><mtext>&#x000A0;</mtext><mi>d</mi><mi>m</mi></mrow></math></div>
+<h3>8.3 Théorème de Huygens</h3>
+<div class="formule"><math><mrow><msub><mi>I</mi><mrow><mi>&#x00394;</mi></mrow></msub><mo>&#x0003D;</mo><msub><mi>I</mi><mrow><msup><mi>&#x00394;</mi><mi>&#x02032;</mi></msup></mrow></msub><mo>&#x0002B;</mo><mi>m</mi><mo>&#x000B7;</mo><msup><mi>d</mi><mrow><mn>2</mn></mrow></msup><mtext>&#x000A0;</mtext><mtext>&#x000A0;</mtext><mo stretchy="false">&#x00028;</mo><msup><mi>&#x00394;</mi><mi>&#x02032;</mi></msup><mo>&#x02225;</mo><mi>&#x00394;</mi><mtext>&#x000A0;</mtext><mtext>passant&#x000A0;par&#x000A0;</mtext><mi>G</mi><mo stretchy="false">&#x00029;</mo></mrow></math></div>
+<ul class="propre">
+<li>Axes principaux : diag(I₁, I₂, I₃) — Produits d'inertie = 0</li>
+</ul>
+<h3>8.4 Matrices d'inertie (solides élémentaires)</h3>
+<table>
+<thead><tr><th>Solide</th><th><math><mrow><msub><mi>I</mi><mi>G</mi></msub><mtext>&#x000A0;</mtext><mo stretchy="false">&#x00028;</mo><mtext>axe&#x000A0;symétrie</mtext><mo stretchy="false">&#x00029;</mo></mrow></math></th><th><math><mrow><msub><mi>I</mi><mi>G</mi></msub><mtext>&#x000A0;</mtext><mo stretchy="false">&#x00028;</mo><mtext>axe&#x000A0;</mtext><mi>&#x027C2;</mi><mo stretchy="false">&#x00029;</mo></mrow></math></th></tr></thead>
+<tbody>
+<tr><td>Disque (m, R)</td><td class="centre"><math>½mR²</math></td><td class="centre"><math>¼mR²</math></td></tr>
+<tr><td>Cylindre (m, R, h)</td><td class="centre"><math>½mR²</math></td><td class="centre"><math>¼mR² + mh²/12</math></td></tr>
+<tr><td>Parallélépipède (a,b,c)</td><td class="centre">—</td><td class="centre"><math>m(b²+c²)/12</math></td></tr>
+<tr><td>Sphère (m, R)</td><td class="centre"><math>⅖mR²</math></td><td class="centre"><math>⅖mR²</math></td></tr>
+</tbody>
+</table>
+<!-- 9. CINÉTIQUE -->
+<h2>9. Cinétique du Solide</h2>
+<h3>9.1 Quantité de mouvement</h3>
+<div class="formule"><math><mrow><mi>L</mi><mo>&#x0003D;</mo><mi>m</mi><mo>&#x000B7;</mo><msub><mi>V</mi><mi>G</mi></msub></mrow></math></div>
+<ul class="propre"><li>Résultante forces ext = dL/dt</li></ul>
+<h3>9.2 Moment cinétique</h3>
+<div class="formule"><math><mrow><msub><mi>&#x003C3;</mi><mi>O</mi></msub><mo>&#x0003D;</mo><mo>&#x0222B;</mo><mi>O</mi><mi>M</mi><mo>&#x02227;</mo><mo stretchy="false">&#x00028;</mo><mi>v</mi><mspace width="0.167em" /><mi>d</mi><mi>m</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><msub><mi>I</mi><mi>O</mi></msub><mo stretchy="false">&#x00028;</mo><mi>&#x003C9;</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002B;</mo><mi>O</mi><mi>G</mi><mo>&#x02227;</mo><mi>m</mi><mo>&#x000B7;</mo><msub><mi>V</mi><mi>G</mi></msub></mrow></math></div>
+<div class="formule">Changement de point : <math><mrow><msub><mi>&#x003C3;</mi><mi>B</mi></msub><mo>&#x0003D;</mo><msub><mi>&#x003C3;</mi><mi>A</mi></msub><mo>&#x0002B;</mo><mi>A</mi><mi>B</mi><mo>&#x02227;</mo><mi>L</mi></mrow></math></div>
+<h3>9.3 Énergie cinétique</h3>
+<div class="formule"><math><mrow><msub><mi>E</mi><mi>c</mi></msub><mo>&#x0003D;</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mstyle><mi>m</mi><mo>&#x000B7;</mo><msubsup><mi>V</mi><mi>G</mi><mrow><mn>2</mn></mrow></msubsup><mo>&#x0002B;</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mstyle><mi>&#x003C9;</mi><mo>&#x000B7;</mo><msub><mi>&#x003C3;</mi><mi>G</mi></msub></mrow></math></div>
+<ul class="propre">
+<li>Translation pure : ½mV²</li>
+<li>Rotation pure (axe fixe) : <math><mrow><mstyle displaystyle="false" scriptlevel="0"><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mstyle><msub><mi>I</mi><mrow><mi>&#x00394;</mi></mrow></msub><msup><mi>&#x003C9;</mi><mrow><mn>2</mn></mrow></msup></mrow></math></li>
+<li>Roulement s/g : <math><mrow><mstyle displaystyle="false" scriptlevel="0"><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mstyle><msub><mi>I</mi><mi>G</mi></msub><msup><mi>&#x003C9;</mi><mrow><mn>2</mn></mrow></msup><mo>&#x0002B;</mo><mstyle displaystyle="false" scriptlevel="0"><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mstyle><mi>m</mi><mo stretchy="false">&#x00028;</mo><mi>R</mi><mi>&#x003C9;</mi><msup><mo stretchy="false">&#x00029;</mo><mrow><mn>2</mn></mrow></msup></mrow></math></li>
+</ul>
+<h3>9.4 Torseur cinétique</h3>
+<div class="formule"><math><mrow><mo stretchy="false">&#x0007B;</mo><msub><mi>&#x003C3;</mi><mi>G</mi></msub><mo>&#x0002C;</mo><mtext>&#x000A0;</mtext><mi>L</mi><mo stretchy="false">&#x0007D;</mo></mrow></math> — Résultante = <math><mrow><mi>L</mi></mrow></math>, Moment = <math><mrow><msub><mi>&#x003C3;</mi><mi>G</mi></msub></mrow></math></div>
+<ul class="propre"><li>Applications : manège, éolienne, centrifugeuse</li></ul>
+<!-- 10. FORMULAIRE SYNTHÈSE -->
+<h2>10. Formulaire Synthèse Rapide</h2>
+<h3>Table Laplace principale</h3>
+<table>
+<thead><tr><th>f(t)</th><th>F(p)</th></tr></thead>
+<tbody>
+<tr><td><math><mrow><mi>&#x003B4;</mi><mo stretchy="false">&#x00028;</mo><mi>t</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td><td>1</td></tr>
+<tr><td>u(t)</td><td><math>1/p</math></td></tr>
+<tr><td>tⁿu(t)</td><td><math>n!/pⁿ⁺¹</math></td></tr>
+<tr><td>e⁻ᵃᵗu(t)</td><td><math>1/(p+a)</math></td></tr>
+<tr><td><math><mrow><mi>sin</mi><mo stretchy="false">&#x00028;</mo><mi>&#x003C9;</mi><mi>t</mi><mo stretchy="false">&#x00029;</mo><mi>u</mi><mo stretchy="false">&#x00028;</mo><mi>t</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td><td><math><mrow><mfrac><mrow><mi>&#x003C9;</mi></mrow><mrow><msup><mi>p</mi><mrow><mn>2</mn></mrow></msup><mo>&#x0002B;</mo><msup><mi>&#x003C9;</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac></mrow></math></td></tr>
+<tr><td><math><mrow><mi>cos</mi><mo stretchy="false">&#x00028;</mo><mi>&#x003C9;</mi><mi>t</mi><mo stretchy="false">&#x00029;</mo><mi>u</mi><mo stretchy="false">&#x00028;</mo><mi>t</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td><td><math><mrow><mfrac><mrow><mi>p</mi></mrow><mrow><msup><mi>p</mi><mrow><mn>2</mn></mrow></msup><mo>&#x0002B;</mo><msup><mi>&#x003C9;</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac></mrow></math></td></tr>
+<tr><td><math><mrow><msup><mi>e</mi><mrow><mo>&#x02212;</mo><mi>a</mi><mi>t</mi></mrow></msup><mi>sin</mi><mo stretchy="false">&#x00028;</mo><mi>&#x003C9;</mi><mi>t</mi><mo stretchy="false">&#x00029;</mo><mi>u</mi><mo stretchy="false">&#x00028;</mo><mi>t</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td><td><math><mrow><mfrac><mrow><mi>&#x003C9;</mi></mrow><mrow><mo stretchy="false">&#x00028;</mo><mi>p</mi><mo>&#x0002B;</mo><mi>a</mi><msup><mo stretchy="false">&#x00029;</mo><mrow><mn>2</mn></mrow></msup><mo>&#x0002B;</mo><msup><mi>&#x003C9;</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac></mrow></math></td></tr>
+<tr><td><math><mrow><msup><mi>e</mi><mrow><mo>&#x02212;</mo><mi>a</mi><mi>t</mi></mrow></msup><mi>cos</mi><mo stretchy="false">&#x00028;</mo><mi>&#x003C9;</mi><mi>t</mi><mo stretchy="false">&#x00029;</mo><mi>u</mi><mo stretchy="false">&#x00028;</mo><mi>t</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td><td><math><mrow><mfrac><mrow><mi>p</mi><mo>&#x0002B;</mo><mi>a</mi></mrow><mrow><mo stretchy="false">&#x00028;</mo><mi>p</mi><mo>&#x0002B;</mo><mi>a</mi><msup><mo stretchy="false">&#x00029;</mo><mrow><mn>2</mn></mrow></msup><mo>&#x0002B;</mo><msup><mi>&#x003C9;</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac></mrow></math></td></tr>
+</tbody>
+</table>
+<h3>Réponses temporelles — Résumé</h3>
+<table>
+<thead><tr><th>Type</th><th>Indiciaire</th><th>Impulsionnelle</th></tr></thead>
+<tbody>
+<tr><td>1er ordre</td><td><math>K(1-e⁻ᵗ/ᵀ)</math></td><td><math>(K/τ)e⁻ᵗ/ᵀ</math></td></tr>
+<tr><td><math><mrow><msup><mn>2</mn><mrow><mtext>nd</mtext></mrow></msup><mtext>&#x000A0;</mtext><mtext>ordre&#x000A0;</mtext><mi>&#x003BE;</mi><mo>&#x0003D;</mo><mn>0</mn></mrow></math></td><td><math><mrow><mi>K</mi><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x02212;</mo><mi>cos</mi><msub><mi>&#x003C9;</mi><mn>0</mn></msub><mi>t</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td><td><math><mrow><mi>K</mi><msub><mi>&#x003C9;</mi><mn>0</mn></msub><mi>sin</mi><msub><mi>&#x003C9;</mi><mn>0</mn></msub><mi>t</mi></mrow></math></td></tr>
+<tr><td><math><mrow><msup><mn>2</mn><mrow><mtext>nd</mtext></mrow></msup><mtext>&#x000A0;</mtext><mtext>ordre&#x000A0;</mtext><mn>0</mn><mo>&#x0003C;</mo><mi>&#x003BE;</mi><mo>&#x0003C;</mo><mn>1</mn></mrow></math></td><td>Voir §4</td><td><math><mrow><mi>K</mi><mo>&#x000B7;</mo><msup><mi>e</mi><mrow><mo>&#x02212;</mo><mi>t</mi><mo>&#x0002F;</mo><mi>T</mi></mrow></msup><mo>&#x000B7;</mo><mfrac><mrow><mi>sin</mi><mo stretchy="false">&#x00028;</mo><mi>&#x003A9;</mi><mi>t</mi><mo stretchy="false">&#x00029;</mo></mrow><mrow><msqrt><mrow><mn>1</mn><mo>&#x02212;</mo><msup><mi>&#x003BE;</mi><mrow><mn>2</mn></mrow></msup></mrow></msqrt></mrow></mfrac></mrow></math></td></tr>
+</tbody>
+</table>
+<!-- PIÈGES -->
+<h2>🎯 Pièges d'Examen — Réflexes</h2>
+<table>
+<thead><tr><th>Piège</th><th>Réflexe</th></tr></thead>
+<tbody>
+<tr><td>Conditions initiales non-nulles</td><td>Ajouter termes CI dans TL : pF(p)-f(0)</td></tr>
+<tr><td>Pôles au numérateur (zéros)</td><td>N'affectent pas stabilité, modifient réponse</td></tr>
+<tr><td><math>Gain statique K = H(0)</math></td><td>Vérifier : <math><mrow><mi>K</mi><mo>&#x0003D;</mo><msub><mo>lim</mo><mrow><mi>p</mi><mo>&#x02192;</mo><mn>0</mn></mrow></msub><mi>H</mi><mo stretchy="false">&#x00028;</mo><mi>p</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td></tr>
+<tr><td>Temps réponse 2nd ordre</td><td><math><mrow><msub><mi>t</mi><mrow><mi>r</mi></mrow></msub><mo>&#x02248;</mo><mfrac><mrow><mn>3</mn></mrow><mrow><mi>&#x003BE;</mi><msub><mi>&#x003C9;</mi><mn>0</mn></msub></mrow></mfrac></mrow></math> seulement si <math><mrow><mn>0</mn><mo>&#x0003C;</mo><mi>&#x003BE;</mi><mo>&#x0003C;</mo><mn>1</mn></mrow></math></td></tr>
+<tr><td>Liaisons : torseur vs DDL</td><td><math>Bien distinguer : pivot = 1 DDL rot, pas trans</math></td></tr>
+<tr><td><math>Huygens : axes // obligatoires</math></td><td><math><mrow><mi>&#x00394;</mi><mtext>&#x000A0;et&#x000A0;</mtext><msup><mi>&#x00394;</mi><mi>&#x02032;</mi></msup><mtext>&#x000A0;doivent&#x000A0;être&#x000A0;parallèles</mtext></mrow></math></td></tr>
+<tr><td>Moment cinétique : point réduction</td><td><math><mrow><msub><mi>&#x003C3;</mi><mi>O</mi></msub><mo>&#x0003D;</mo><msub><mi>&#x003C3;</mi><mi>G</mi></msub><mo>&#x0002B;</mo><mi>O</mi><mi>G</mi><mo>&#x02227;</mo><mi>L</mi><mtext>&#x000A0;</mtext><mo stretchy="false">&#x00028;</mo><mtext>signe&#x000A0;!</mtext><mo stretchy="false">&#x00029;</mo></mrow></math></td></tr>
+<tr><td>Schéma-bloc : boucle positive</td><td><math>H = H₁/(1 - H₁H₂) si + au sommateur</math></td></tr>
+</tbody>
+</table>
+<footer>Généré depuis revisions_st3_complet.html — Version compacte pour révision express</footer>
+</div>
+</body>
+</html>
