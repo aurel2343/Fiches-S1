@@ -3,129 +3,196 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fiches de Révision S1 — IngéSpé</title>
+<title>Fiches de Révision — Index</title>
 <style>
 :root{
-  --bg:#0f172a; --card:#1e293b; --muted:#64748b; --text:#f1f5f9;
-  --accent:#22d3ee; --accent2:#a855f7; --ok:#22c55e;
-  --border:#334155; --shadow:0 10px 30px rgba(0,0,0,.4);
+  --bleu:#1d4ed8; --bleu-fonce:#1e3a8a; --bleu-clair:#eff6ff;
+  --gris:#475569; --gris-bord:#94a3b8; --gris-clair:#f8fafc;
+  --ambre:#b45309; --ambre-bord:#f59e0b; --ambre-clair:#fffbeb;
+  --vert:#0f766e; --vert-clair:#f0fdfa;
+  --texte:#1e293b; --muet:#64748b; --fond:#f8fafc; --carte:#ffffff;
+  --rayon:12px; --ombre:0 4px 12px rgba(15,23,42,.06);
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{
-  font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
-  background:var(--bg); color:var(--text); line-height:1.6;
-  min-height:100vh; display:flex; flex-direction:column;
+*{box-sizing:border-box}
+body{margin:0;color:var(--texte);background:var(--fond);font-family:"Segoe UI",system-ui,-apple-system,sans-serif;line-height:1.55;font-size:15px}
+.page{max-width:980px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:1.8rem;margin:0 0 4px;color:var(--bleu-fonce)}
+.sous-titre{color:var(--muet);margin:0 0 20px;font-size:1rem}
+h2{font-size:1.2rem;color:var(--bleu-fonce);margin:28px 0 4px;padding-bottom:6px;border-bottom:2px solid var(--bleu-clair)}
+.sect-desc{color:var(--muet);font-size:.9rem;margin:6px 0 14px}
+.grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin:14px 0}
+.card{background:var(--carte);border:1px solid #e2e8f0;border-left:6px solid var(--bleu);border-radius:var(--rayon);padding:14px 16px;box-shadow:var(--ombre);transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(15,23,42,.1)}
+.card.complete{border-left-color:var(--vert)}
+.card h3{margin:0 0 6px;font-size:1.02rem;color:var(--bleu-fonce)}
+.card p{margin:0 0 8px;color:var(--gris);font-size:.9rem}
+.card .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.card .tag{background:var(--bleu-clair);color:var(--bleu-fonce);padding:2px 8px;border-radius:999px;font-size:.7rem;font-weight:600}
+.card.complete .tag{background:var(--vert-clair);color:var(--vert)}
+a.btn{display:inline-block;margin-top:8px;padding:6px 14px;background:var(--bleu);color:#fff;border-radius:8px;font-weight:600;font-size:.85rem;text-decoration:none;transition:background .15s}
+a.btn:hover{background:var(--bleu-fonce)}
+a.btn.vert{background:var(--vert)}
+a.btn.vert:hover{background:#0a5c54}
+.badge-v2{display:inline-block;background:var(--ambre-clair);color:var(--ambre);border:1px solid var(--ambre-bord);padding:1px 8px;border-radius:999px;font-size:.68rem;font-weight:700;vertical-align:middle;margin-left:6px}
+ol{margin:10px 0;padding-left:22px}
+ol li{margin:6px 0}
+footer{margin-top:40px;padding:16px;text-align:center;color:var(--muet);font-size:.8rem;border-top:1px solid #cbd5e1}
+@media (max-width:760px){
+  .page{padding:14px 10px 40px}
+  h1{font-size:1.5rem}
+  .grille{grid-template-columns:1fr}
 }
-header{
-  padding:4rem 1.5rem 3rem; text-align:center; position:relative; overflow:hidden;
-  background:linear-gradient(135deg,#0c1a33 0%,#1a0c2e 50%,#0c1a33 100%);
+@media print{
+  body{background:#fff}
+  .card{box-shadow:none;break-inside:avoid}
+  a.btn{display:none}
+  footer{display:none}
 }
-header::before{
-  content:""; position:absolute; inset:0; opacity:.08;
-  background:radial-gradient(ellipse at 30% 20%,var(--accent) 0%,transparent 50%),
-              radial-gradient(ellipse at 70% 80%,var(--accent2) 0%,transparent 50%);
-}
-header h1{font-size:clamp(2.5rem,6vw,4rem); font-weight:800; letter-spacing:-.03em;
-  background:linear-gradient(135deg,var(--accent),var(--accent2)); -webkit-background-clip:text; background-clip:text; color:transparent;}
-header p{margin-top:1rem; color:var(--muted); font-size:1.15rem; max-width:700px; margin-left:auto; margin-right:auto}
-.badge{display:inline-block; margin:.3rem; padding:.3rem .8rem; font-size:.75rem; font-weight:700;
-  border-radius:999px; background:rgba(34,211,238,.15); color:var(--accent); border:1px solid rgba(34,211,238,.3);}
-main{flex:1; padding:2rem 1.5rem 4rem; max-width:1100px; margin:0 auto; width:100%;}
-.grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:1.5rem;}
-.card{
-  background:var(--card); border:1px solid var(--border); border-radius:16px; padding:1.5rem;
-  transition:transform .2s, box-shadow .2s, border-color .2s; position:relative; overflow:hidden;
-}
-.card:hover{transform:translateY(-4px); box-shadow:var(--shadow); border-color:var(--accent);}
-.card::before{content:""; position:absolute; top:0; left:0; right:0; height:3px;
-  background:linear-gradient(90deg,var(--accent),var(--accent2));}
-.card h3{font-size:1.2rem; font-weight:700; margin-bottom:.5rem;}
-.card .meta{display:flex; flex-wrap:wrap; gap:.5rem; margin-bottom:1rem; font-size:.85rem; color:var(--muted);}
-.card .meta span{background:rgba(148,163,184,.1); padding:.15rem .5rem; border-radius:6px;}
-
-.card .btn{display:inline-block; width:100%; padding:.75rem 1rem; border-radius:10px;
-  font-weight:700; text-align:center; text-decoration:none; color:#0f172a;
-  background:linear-gradient(135deg,var(--accent),var(--accent2));
-  transition:transform .15s, box-shadow .15s;}
-.card .btn:hover{transform:scale(1.02); box-shadow:0 8px 20px rgba(34,211,238,.3);}
-footer{text-align:center; padding:2rem; color:var(--muted); font-size:.9rem; border-top:1px solid var(--border);}
-a{color:var(--accent); text-decoration:none} a:hover{text-decoration:underline}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<header>
-  <h1>Fiches de Révision S1</h1>
-  <p>7 fiches complètes, hors-ligne, MathML natif — prêtes pour les partiels IngéSpé</p>
-  <span class="badge">Analyse numérique</span>
-  <span class="badge">Algo avancée & Crypto</span>
-  <span class="badge">Mécanique des fluides</span>
-  <span class="badge">Signaux & Systèmes</span>
-  <span class="badge">Systèmes techniques</span>
-  <span class="badge">Analyse numérique</span>
-  <span class="badge">Algo avancée & Crypto</span>
-  <span class="badge">Mécanique des fluides</span>
-  <span class="badge">Signaux & Systèmes</span>
-  <span class="badge">Systèmes techniques</span>
-  <span class="badge">Outils maths</span>
-  <span class="badge">Maths fondamentales</span>
-  <span class="badge">Enjeux environnementaux</span>
-</header>
-<main>
-  <div class="grid">
-    <!-- IAN -->
-    <article class="card">
-      <h3>Analyse numérique (IAN)</h3>
-      <div class="meta"><span>14 séances</span><span>S1–S14</span></div>
-      <a class="btn" href="revisions_ian_complet.html">Ouvrir la fiche</a>
-    </article>
-    <!-- AA2 -->
-    <article class="card">
-      <h3>Algo avancée &amp; Crypto</h3>
-      <div class="meta"><span>12 chapitres</span><span>POO + RSA</span></div>
-      <a class="btn" href="revisions_aa2_complet.html">Ouvrir la fiche</a>
-    </article>
-    <!-- Mecaflu -->
-    <article class="card">
-      <h3>Mécanique des fluides</h3>
-      <div class="meta"><span>4 chapitres</span><span>Statique → Acoustique</span></div>
-      <a class="btn" href="revisions_mecaflu_complet.html">Ouvrir la fiche</a>
-    </article>
-    <!-- Signaux -->
-    <article class="card">
-      <h3>Signaux &amp; Systèmes</h3>
-      <div class="meta"><span>4 séquences</span><span>Transitoires → AOP</span></div>
-      <a class="btn" href="revisions_signaux_complet.html">Ouvrir la fiche</a>
-    </article>
-    <!-- ST3 -->
-    <article class="card">
-      <h3>Systèmes techniques (ST3)</h3>
-      <div class="meta"><span>4 modules</span><span>Auto 1/2 + Meca I/II</span></div>
-      <a class="btn" href="revisions_st3_complet.html">Ouvrir la fiche</a>
-    </article>
-    <!-- Outils Maths -->
-    <article class="card">
-      <h3>Outils mathématiques</h3>
-      <div class="meta"><span>3 chapitres</span><span>EDO + Fourier + Laplace</span></div>
-      <a class="btn" href="revisions_outilsmaths_complet.html">Ouvrir la fiche</a>
-    </article>
-    <!-- Maths Fondamentales -->
-    <article class="card">
-      <h3>Maths fondamentales</h3>
-      <div class="meta"><span>3 chapitres</span><span>Séries + Intégrales impropres</span></div>
-      <a class="btn" href="revisions_maths_complet.1.html">Ouvrir la fiche</a>
-    </article>
-    <!-- Enjeux -->
-    <article class="card">
-      <h3>Enjeux environnementaux</h3>
-      <div class="meta"><span>6 chapitres</span><span>Climat, ACV, GIEC</span></div>
-      <a class="btn" href="revisions_enjeux_complet.html">Ouvrir la fiche</a>
-    </article>
-  </div>
-</main>
-<footer>
-  <p>Généré automatiquement · 100 % hors-ligne · MathML natif · Sans JavaScript · IngéSpé S1 2026–2027</p>
-</footer>
+<div class="page">
+
+<h1>📚 Fiches de Révision</h1>
+<p class="sous-titre">8 matières · 2 formats — <strong>compactes</strong> (révision express) et <strong>complètes</strong> (cours + exercices). HTML autonome, MathML natif, 100 % hors-ligne.</p>
+
+<h2>⚡ Fiches compactes V2 — révision express</h2>
+<p class="sect-desc">Formules, définitions, méthodes et pièges condensés — tableaux, formulaire mémo, réflexes d'examen.</p>
+<div class="grille">
+
+<div class="card">
+<h3>📐 Maths Fondamentales</h3>
+<p>Séries entières (rayon, domaine, somme), intégrales généralisées, intégrales à paramètre (Gamma, Gauss, Leibniz, dominée)</p>
+<div class="tags"><span class="tag">Séries entières</span><span class="tag">Intégrales</span><span class="tag">Gamma</span><span class="tag">Paramètre</span></div>
+<a class="btn" href="COMPACT_MATHS_V2.html">Ouvrir</a>
+</div>
+
+<div class="card">
+<h3>🧮 Outils Mathématiques</h3>
+<p>Analyse (dérivation, intégration, EDO), suites/séries, séries entières, algèbre linéaire, probas/stats, transformées, numérique</p>
+<div class="tags"><span class="tag">Analyse</span><span class="tag">Algèbre</span><span class="tag">Probas</span><span class="tag">Numérique</span></div>
+<a class="btn" href="COMPACT_OUTILSMATHS_V2.html">Ouvrir</a>
+</div>
+
+<div class="card">
+<h3>🔢 Analyse Numérique (IAN)</h3>
+<p>Résolution d'équations, interpolation, intégration numérique, EDO numériques, systèmes linéaires, valeurs propres, optimisation</p>
+<div class="tags"><span class="tag">Newton</span><span class="tag">Interpolation</span><span class="tag">EDO</span><span class="tag">Optimisation</span></div>
+<a class="btn" href="COMPACT_IAN_V2.html">Ouvrir</a>
+</div>
+
+<div class="card">
+<h3>📡 Signaux et Systèmes</h3>
+<p>Électrocinétique, régimes transitoires (ordre 1&2, Laplace), régime sinusoïdal, filtrage, Fourier, AOP</p>
+<div class="tags"><span class="tag">SLCI</span><span class="tag">Transitoires</span><span class="tag">Filtrage</span><span class="tag">AOP</span></div>
+<a class="btn" href="COMPACT_SIGNAUX_V2.html">Ouvrir</a>
+</div>
+
+<div class="card">
+<h3>🔧 Systèmes Techniques 3 (ST3)</h3>
+<p>Automatique 1&2, Mécanique I&II — signaux, Laplace, FT, 1er/2nd ordre, schémas-blocs, asservissement, cinématique, inertie, cinétique</p>
+<div class="tags"><span class="tag">Automatique</span><span class="tag">Mécanique</span><span class="tag">Laplace</span><span class="tag">Asservissement</span></div>
+<a class="btn" href="COMPACT_ST3_V2.html">Ouvrir</a>
+</div>
+
+<div class="card">
+<h3>💧 Mécanique des Fluides</h3>
+<p>Statique, cinématique, dynamique fluides parfaits (Bernoulli), écoulements réels (Poiseuille, pertes de charge), surface libre, machines, similitude</p>
+<div class="tags"><span class="tag">Statique</span><span class="tag">Bernoulli</span><span class="tag">Turbulent</span><span class="tag">Surface libre</span></div>
+<a class="btn" href="COMPACT_MECAFLU_V2.html">Ouvrir</a>
+</div>
+
+<div class="card">
+<h3>💻 Algorithmique Avancée (AA2)</h3>
+<p>Python (listes, compréhension, lambda), récursivité, complexité (O, Master), POO, crypto symétrique/asymétrique (RSA)</p>
+<div class="tags"><span class="tag">Python</span><span class="tag">Complexité</span><span class="tag">POO</span><span class="tag">RSA</span></div>
+<a class="btn" href="COMPACT_AA2_V2.html">Ouvrir</a>
+</div>
+
+<div class="card">
+<h3>🌍 Enjeux Environnementaux</h3>
+<p>Anthropocène, climat (GES, forçage, GIEC), biodiversité (IPBES, services écosystémiques), matériaux/numérique, énergie, politique/déni</p>
+<div class="tags"><span class="tag">Climat</span><span class="tag">Biodiversité</span><span class="tag">Énergie</span><span class="tag">Politique</span></div>
+<a class="btn" href="COMPACT_ENJEUX_V2.html">Ouvrir</a>
+</div>
+
+</div>
+
+<h2>📖 Fiches complètes — cours, méthodes & exercices corrigés</h2>
+<p class="sect-desc">Synthèse des cours, TD et annales : définitions théoriques, méthodes pas à pas, exercices types avec corrigés détaillés.</p>
+<div class="grille">
+
+<div class="card complete">
+<h3>📐 Maths Fondamentales</h3>
+<p>Séries entières, intégrales généralisées et à paramètre — cours, démonstrations, exercices corrigés</p>
+<div class="tags"><span class="tag">Cours</span><span class="tag">Exercices</span><span class="tag">Démonstrations</span></div>
+<a class="btn vert" href="revisions_maths_complet.1.html">Ouvrir</a>
+</div>
+
+<div class="card complete">
+<h3>🧮 Outils Mathématiques</h3>
+<p>Équations différentielles, séries, Laplace — cours complet, méthodes pas à pas, exercices corrigés et réflexes d'examen</p>
+<div class="tags"><span class="tag">Cours</span><span class="tag">Exercices</span><span class="tag">RÉflexes</span></div>
+<a class="btn vert" href="revisions_outilsmaths_complet.html">Ouvrir</a>
+</div>
+
+<div class="card complete">
+<h3>🔢 Analyse Numérique (IAN)</h3>
+<p>Méthodes numériques complètes : convergence, stabilité, exercices corrigés sur systèmes, EDO et optimisation</p>
+<div class="tags"><span class="tag">Cours</span><span class="tag">Exercices</span><span class="tag">Complexité</span></div>
+<a class="btn vert" href="revisions_ian_complet.html">Ouvrir</a>
+</div>
+
+<div class="card complete">
+<h3>📡 Signaux et Systèmes</h3>
+<p>SLCI, transitoires, sinus, filtrage, Fourier, AOP — cours, méthodes, exercices corrigés</p>
+<div class="tags"><span class="tag">Cours</span><span class="tag">Exercices</span><span class="tag">Bilans</span></div>
+<a class="btn vert" href="revisions_signaux_complet.html">Ouvrir</a>
+</div>
+
+<div class="card complete">
+<h3>🔧 Systèmes Techniques 3 (ST3)</h3>
+<p>Automatique 1&2 et mécanique I&II — cours, méthodes pas à pas, exercices corrigés et réflexes d'examen</p>
+<div class="tags"><span class="tag">Cours</span><span class="tag">Exercices</span><span class="tag">Mécanique</span></div>
+<a class="btn vert" href="revisions_st3_complet.html">Ouvrir</a>
+</div>
+
+<div class="card complete">
+<h3>💧 Mécanique des Fluides</h3>
+<p>Statique, dynamique, écoulements réels et machines — cours, méthodes, exercices corrigés</p>
+<div class="tags"><span class="tag">Cours</span><span class="tag">Exercices</span><span class="tag">Applications</span></div>
+<a class="btn vert" href="revisions_mecaflu_complet.html">Ouvrir</a>
+</div>
+
+<div class="card complete">
+<h3>💻 Algorithmique Avancée (AA2)</h3>
+<p>Python avancé, complexité, POO, cryptographie — cours, méthodes, exercices corrigés</p>
+<div class="tags"><span class="tag">Cours</span><span class="tag">Exercices</span><span class="tag">Crypto</span></div>
+<a class="btn vert" href="revisions_aa2_complet.html">Ouvrir</a>
+</div>
+
+<div class="card complete">
+<h3>🌍 Enjeux Environnementaux</h3>
+<p>Climat, biodiversité, énergie et société — synthèses de cours, chiffres-clés, exercices de réflexion corrigés</p>
+<div class="tags"><span class="tag">Cours</span><span class="tag">Chiffres-clés</span><span class="tag">Synthèses</span></div>
+<a class="btn vert" href="revisions_enjeux_complet.html">Ouvrir</a>
+</div>
+
+</div>
+
+<h2>🎯 Comment utiliser</h2>
+<ol>
+<li><strong>Révision express</strong> : fiche compacte V2 de la matière — lecture diagonale (titres, tableaux, formules encadrées, section 🎯 Pièges)</li>
+<li><strong>Révision approfondie</strong> : fiche complète — cours, méthodes pas à pas, exercices corrigés</li>
+<li><strong>Test actif</strong> : cacher la colonne de droite des tableaux et deviner la formule</li>
+<li><strong>Dernière minute</strong> : relire uniquement les sections « Pièges — Réflexes » et « Formulaire Mémo » des fiches compactes</li>
+<li><strong>Impression</strong> : Ctrl+P — format A4 optimisé (boutons masqués)</li>
+</ol>
+
+<h2>📚 Sources</h2>
+<p class="sect-desc">Les fiches compactes V2 sont des condensés des fiches complètes (synthèse des cours, TD et annales de chaque matière), listées ci-dessus.</p>
+
+<footer>Fiches HTML autonomes (MathML natif, zéro JavaScript) — consultation mobile, impression A4 ou travail hors-ligne</footer>
+</div>
 </body>
 </html>
