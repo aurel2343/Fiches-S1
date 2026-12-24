@@ -277,8 +277,8 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
       <li><a href="#ex1"><strong>Exercices 1–3 : Listes</strong></a></li>
       <li><a href="#ex4"><strong>Exercices 4–7 : Listes en compréhension</strong></a></li>
       <li><a href="#ex8"><strong>Exercices 8–10 : Lambda</strong></a></li>
-      <li><a href="#ex11"><strong>Exercices 11–16 : Récursivité</strong></a></li>
-      <li><a href="#ex17"><strong>Exercices 17–21 : Complexité</strong></a></li>
+      <li><a href="#ex11"><strong>Exercices 11–17 : Récursivité</strong></a></li>
+      <li><a href="#ex17"><strong>Exercices 18–21 : Complexité algorithmique</strong></a></li>
       <li><a href="#ex22"><strong>Exercices 22–25 : POO</strong></a></li>
       <li><a href="#ex26"><strong>Exercices 26–30 : Cryptographie</strong></a></li>
     </ul>
@@ -286,6 +286,13 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
     <ul>
       <li><a href="#synth1"><strong>11. Formulaire de révision</strong></a></li>
       <li><a href="#synth2"><strong>12. Pièges d'examen et réflexes</strong></a></li>
+      <li><a href="#s13"><strong>13. Compléments — patterns Python &amp; méthodes spéciales</strong></a></li>
+      <li><a class="sous" href="#s13-1">13.1 Méthodes spéciales (dunder)</a></li>
+      <li><a class="sous" href="#s13-2">13.2 PGCD d'Euclide — récursif et itératif</a></li>
+      <li><a class="sous" href="#s13-3">13.3 Tri &amp; Recherche</a></li>
+      <li><a class="sous" href="#s13-4">13.4 Comptage &amp; Fréquences</a></li>
+      <li><a class="sous" href="#s13-5">13.5 Itérateurs &amp; Générateurs</a></li>
+      <li><a class="sous" href="#s13-6">13.6 Décorateurs (avancé)</a></li>
     </ul>
   </div>
 </nav>
@@ -442,7 +449,7 @@ print(zoo[1][1])  # 2
   <p>Syntaxe unique pour générer une liste en une ligne avec une boucle <code>for</code> intégrée.</p>
   <div class="formule"><math display="block"><mrow><mo stretchy="false">[</mo><mspace width="0.278em" /><mtext>expr</mtext><mo stretchy="false">&#x00028;</mo><mi>x</mi><mo stretchy="false">&#x00029;</mo><mspace width="0.278em" /><mtext>&#x000A0;for&#x000A0;</mtext><mspace width="0.278em" /><mi>x</mi><mspace width="0.278em" /><mtext>&#x000A0;in&#x000A0;</mtext><mspace width="0.278em" /><mtext>iterable</mtext><mspace width="0.278em" /><mo stretchy="false">]</mo></mrow></math></div>
   <div class="formule"><math display="block"><mrow><mo stretchy="false">[</mo><mspace width="0.278em" /><mtext>expr</mtext><mo stretchy="false">&#x00028;</mo><mi>x</mi><mo stretchy="false">&#x00029;</mo><mspace width="0.278em" /><mtext>&#x000A0;for&#x000A0;</mtext><mspace width="0.278em" /><mi>x</mi><mspace width="0.278em" /><mtext>&#x000A0;in&#x000A0;</mtext><mspace width="0.278em" /><mtext>iterable</mtext><mspace width="0.278em" /><mtext>&#x000A0;if&#x000A0;</mtext><mspace width="0.278em" /><mtext>cond</mtext><mo stretchy="false">&#x00028;</mo><mi>x</mi><mo stretchy="false">&#x00029;</mo><mspace width="0.278em" /><mo stretchy="false">]</mo></mrow></math></div>
-  <div class="formule"><math display="block"><mrow><mo stretchy="false">[</mo><mspace width="0.278em" /><mtext>expr\_si</mtext><mo stretchy="false">&#x00028;</mo><mi>x</mi><mo stretchy="false">&#x00029;</mo><mspace width="0.278em" /><mtext>&#x000A0;if&#x000A0;</mtext><mspace width="0.278em" /><mtext>cond</mtext><mo stretchy="false">&#x00028;</mo><mi>x</mi><mo stretchy="false">&#x00029;</mo><mspace width="0.278em" /><mtext>&#x000A0;else&#x000A0;</mtext><mspace width="0.278em" /><mtext>expr\_sinon</mtext><mo stretchy="false">&#x00028;</mo><mi>x</mi><mo stretchy="false">&#x00029;</mo><mspace width="0.278em" /><mtext>&#x000A0;for&#x000A0;</mtext><mspace width="0.278em" /><mi>x</mi><mspace width="0.278em" /><mtext>&#x000A0;in&#x000A0;</mtext><mspace width="0.278em" /><mtext>iterable</mtext><mspace width="0.278em" /><mo stretchy="false">]</mo></mrow></math></div>
+  <div class="formule"><math display="block"><mrow><mo stretchy="false">[</mo><mspace width="0.278em" /><mtext>expr_si</mtext><mo stretchy="false">&#x00028;</mo><mi>x</mi><mo stretchy="false">&#x00029;</mo><mspace width="0.278em" /><mtext>&#x000A0;if&#x000A0;</mtext><mspace width="0.278em" /><mtext>cond</mtext><mo stretchy="false">&#x00028;</mo><mi>x</mi><mo stretchy="false">&#x00029;</mo><mspace width="0.278em" /><mtext>&#x000A0;else&#x000A0;</mtext><mspace width="0.278em" /><mtext>expr_sinon</mtext><mo stretchy="false">&#x00028;</mo><mi>x</mi><mo stretchy="false">&#x00029;</mo><mspace width="0.278em" /><mtext>&#x000A0;for&#x000A0;</mtext><mspace width="0.278em" /><mi>x</mi><mspace width="0.278em" /><mtext>&#x000A0;in&#x000A0;</mtext><mspace width="0.278em" /><mtext>iterable</mtext><mspace width="0.278em" /><mo stretchy="false">]</mo></mrow></math></div>
 </div>
 
 <div class="card tip-ce">
@@ -628,7 +635,7 @@ list(map(lambda x: x*2, filter(lambda x: x%2==0, L)))  # [4, 8, 12, 16]
 <div class="card theo-def">
   <h3><span class="badge b-def">Définition</span>Fonction récursive</h3>
   <p>Une fonction qui s'appelle elle-même avec un paramètre « plus simple » jusqu'à atteindre un cas de base (condition d'arrêt) résoluble directement.</p>
-  <div class="formule"><math display="block"><mrow><mi>f</mi><mo stretchy="false">&#x00028;</mo><mi>n</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mrow><mo stretchy="true" fence="true" form="prefix">&#x0007B;</mo><mtable><mtr><mtd columnalign="left"><mtext>cas\_base</mtext></mtd><mtd columnalign="left"><mtext>si&#x000A0;</mtext><mi>n</mi><mo>&#x0003D;</mo><msub><mi>n</mi><mn>0</mn></msub></mtd></mtr><mtr><mtd columnalign="left"><mi>g</mi><mo stretchy="false">&#x00028;</mo><mi>n</mi><mo>&#x0002C;</mo><mspace width="0.278em" /><mi>f</mi><mo stretchy="false">&#x00028;</mo><mi>n</mi><mo>&#x02212;</mo><mn>1</mn><mo stretchy="false">&#x00029;</mo><mo stretchy="false">&#x00029;</mo></mtd><mtd columnalign="left"><mtext>sinon</mtext></mtd></mtr></mtable></mrow></mrow></math></div>
+  <div class="formule"><math display="block"><mrow><mi>f</mi><mo stretchy="false">&#x00028;</mo><mi>n</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mrow><mo stretchy="true" fence="true" form="prefix">&#x0007B;</mo><mtable><mtr><mtd columnalign="left"><mtext>cas_base</mtext></mtd><mtd columnalign="left"><mtext>si&#x000A0;</mtext><mi>n</mi><mo>&#x0003D;</mo><msub><mi>n</mi><mn>0</mn></msub></mtd></mtr><mtr><mtd columnalign="left"><mi>g</mi><mo stretchy="false">&#x00028;</mo><mi>n</mi><mo>&#x0002C;</mo><mspace width="0.278em" /><mi>f</mi><mo stretchy="false">&#x00028;</mo><mi>n</mi><mo>&#x02212;</mo><mn>1</mn><mo stretchy="false">&#x00029;</mo><mo stretchy="false">&#x00029;</mo></mtd><mtd columnalign="left"><mtext>sinon</mtext></mtd></mtr></mtable></mrow></mrow></math></div>
 </div>
 
 <div class="card methode">
@@ -730,7 +737,7 @@ def somme_term(lst, acc=0):
 </div>
 
 <div class="schema">
-  <svg viewBox="0 0 420 180" width="420" height="180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Arbre d'appels puissance rapide pour 2^13">
+  <svg viewBox="0 0 420 180" width="420" height="180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Arbre d'appels puissance rapide pour 2¹³">
     <g font-family="monospace" font-size="11" text-anchor="middle" fill="#333">
       <text x="210" y="25">pow(2, 13)</text>
       <g stroke="#333" stroke-width="1">
@@ -910,7 +917,7 @@ def somme_term(lst, acc=0):
 </div>
 
 <div class="schema">
-  <svg viewBox="0 0 420 220" width="420" height="220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Comparaison complexités : n, n log n, n², 2^n">
+  <svg viewBox="0 0 420 220" width="420" height="220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Comparaison complexités : n, n log n, n², 2ⁿ">
     <g font-family="monospace" font-size="11" text-anchor="middle">
       <rect x="20" y="20" width="380" height="180" fill="#f8f9fa" stroke="#333" stroke-width="2" rx="5"/>
       <text x="210" y="45" font-weight="bold" fill="#1565c0">Croissance des complexités (n = 1..16)</text>
@@ -929,15 +936,15 @@ def somme_term(lst, acc=0):
       <text x="230" y="10" font-size="10" fill="#e65100">O(n²)</text>
       <!-- O(2^n) - rouge -->
       <polyline points="50,180 70,178 90,174 110,166 130,150 150,118 170,54 190,0" fill="none" stroke="#c62828" stroke-width="3" stroke-dasharray="5,3"/>
-      <text x="190" y="15" font-size="10" fill="#c62828">O(2^n)</text>
+      <text x="190" y="15" font-size="10" fill="#c62828">O(2<tspan font-size="72%" dy="-3">n</tspan><tspan dy="3"></tspan>)</text>
       <!-- Légende -->
       <g font-size="10">
         <rect x="55" y="50" width="15" height="15" fill="#1565c0"/><text x="75" y="62" text-anchor="start">O(n)</text>
         <rect x="55" y="70" width="15" height="15" fill="#2e7d32"/><text x="75" y="82" text-anchor="start">O(n log n)</text>
         <rect x="55" y="90" width="15" height="15" fill="#e65100"/><text x="75" y="102" text-anchor="start">O(n²)</text>
-        <rect x="55" y="110" width="15" height="15" fill="#c62828"/><text x="75" y="122" text-anchor="start">O(2^n)</text>
+        <rect x="55" y="110" width="15" height="15" fill="#c62828"/><text x="75" y="122" text-anchor="start">O(2<tspan font-size="72%" dy="-3">n</tspan><tspan dy="3"></tspan>)</text>
       </g>
-      <text x="210" y="210" font-size="10" fill="#666" text-anchor="middle">Pour n=10 : n=10, n log n≈33, n²=100, 2^n=1024 — l'exponentielle explose</text>
+      <text x="210" y="210" font-size="10" fill="#666" text-anchor="middle">Pour n=10 : n=10, n log n≈33, n²=100, 2<tspan font-size="72%" dy="-3">n</tspan><tspan dy="3"></tspan>=1024 — l'exponentielle explose</text>
     </g>
   </svg>
   <p class="legende">Figure 6b — Comparaison visuelle des complexités : linéaire, lin-log, quadratique, exponentielle</p>
@@ -1560,14 +1567,14 @@ RSA.verifier(65, 588, rsa.cle_publique())  # True
       <text x="95" y="45" font-weight="bold" fill="#0d47a1">Alice</text>
       <text x="95" y="70" font-size="10">Message m = "BONJOUR"</text>
       <text x="95" y="90" font-size="10">Clé publique Bob (e,n)</text>
-      <text x="95" y="110" font-size="10">c = m^e mod n</text>
+      <text x="95" y="110" font-size="10">c = m<tspan font-size="72%" dy="-3">e</tspan><tspan dy="3"></tspan> mod n</text>
       <text x="95" y="130" font-size="10" fill="#c62828">Envoie c</text>
       <path d="M170 80 L250 80" stroke="#333" stroke-width="2" marker-end="url(#arrow2)"/>
       <text x="210" y="75" font-size="10" fill="#666">Canal public (Ève voit c)</text>
       <rect x="250" y="20" width="150" height="120" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2" rx="5"/>
       <text x="325" y="45" font-weight="bold" fill="#1b5e20">Bob</text>
       <text x="325" y="70" font-size="10">Clé privée d (seul Bob)</text>
-      <text x="325" y="90" font-size="10">m = c^d mod n</text>
+      <text x="325" y="90" font-size="10">m = c<tspan font-size="72%" dy="-3">d</tspan><tspan dy="3"></tspan> mod n</text>
       <text x="325" y="110" font-size="10">Récupère "BONJOUR" ✓</text>
       <rect x="150" y="160" width="120" height="50" fill="#fce4ec" stroke="#c2185b" stroke-width="2" rx="5"/>
       <text x="210" y="180" font-weight="bold" fill="#880e4f">Ève</text>
@@ -1629,7 +1636,7 @@ RSA.verifier(65, 588, rsa.cle_publique())  # True
   <div class="formule"> <math display="block"><mrow><mtext>Format&#x000A0;PKCS#1&#x000A0;v1.5&#x000A0;vs&#x000A0;PSS&#x000A0;:&#x000A0;PSS&#x000A0;aléatoire,&#x000A0;plus&#x000A0;sûr&#x000A0;pour&#x000A0;signatures&#x000A0;RSA</mtext></mrow></math></div>
   <div class="formule"> <math display="block"><mrow><mtext>X.509&#x000A0;certificat&#x000A0;:&#x000A0;clé&#x000A0;publique&#x000A0;+&#x000A0;identité&#x000A0;+&#x000A0;signature&#x000A0;CA,&#x000A0;chaîne&#x000A0;de&#x000A0;confiance</mtext></mrow></math></div>
   <div class="formule"> <math display="block"><mrow><mtext>TLS&#x000A0;1.3&#x000A0;:&#x000A0;0-RTT,&#x000A0;1-RTT,&#x000A0;forward&#x000A0;secrecy&#x000A0;obligatoire,&#x000A0;AES-GCM/ChaCha20-Poly1305</mtext></mrow></math></div>
-  <div class="formule"> <math display="block"><mrow><mtext>Forward&#x000A0;secrecy&#x000A0;:&#x000A0;clés&#x000A0;éphémères&#x000A0;DH/ECDH,&#x000A0;compromise&#x000A0;clé&#x000A0;long&#x000A0;terme&#x000A0;\not\Rightarrow&#x000A0;passé</mtext></mrow></math></div>
+  <div class="formule"> <math display="block"><mrow><mtext>Forward&#x000A0;secrecy&#x000A0;:&#x000A0;clés&#x000A0;éphémères&#x000A0;DH/ECDH,&#x000A0;compromise&#x000A0;clé&#x000A0;long&#x000A0;terme&#x000A0;&#x021CF;&#x000A0;passé</mtext></mrow></math></div>
   <div class="formule"> <math display="block"><mrow><mtext>Post-quantum&#x000A0;NIST&#x000A0;:&#x000A0;CRYSTALS-Kyber&#x000A0;(KEM),&#x000A0;CRYSTALS-Dilithium&#x000A0;(signature),&#x000A0;SPHINCS+</mtext></mrow></math></div>
   <div class="formule"> <math display="block"><mrow><mtext>Isogénies&#x000A0;:&#x000A0;SIDH/SIKE&#x000A0;cassé,&#x000A0;alternatives&#x000A0;CSIDH,&#x000A0;SQISign&#x000A0;pour&#x000A0;signatures</mtext></mrow></math></div>
   <div class="formule"> <math display="block"><mrow><mtext>Réseaux&#x000A0;euclidiens&#x000A0;:&#x000A0;LWE,&#x000A0;Ring-LWE,&#x000A0;Module-LWE&#x000A0;base&#x000A0;sécurité&#x000A0;post-quantique</mtext></mrow></math></div>
@@ -1650,7 +1657,7 @@ RSA.verifier(65, 588, rsa.cle_publique())  # True
       <text x="105" y="85" font-size="10">1. Génère K<tspan font-size="72%" dy="3">session</tspan><tspan dy="-3"></tspan> (AES)</text>
       <text x="105" y="100" font-size="10">2. Chiffre K<tspan font-size="72%" dy="3">session</tspan><tspan dy="-3"></tspan></text>
       <text x="105" y="115" font-size="10">   avec clé publique Bob</text>
-      <text x="105" y="130" font-size="10">   C = K<tspan font-size="72%" dy="3">session</tspan><tspan dy="-3"></tspan>^e mod n</text>
+      <text x="105" y="130" font-size="10">   C = K<tspan font-size="72%" dy="3">session</tspan><tspan dy="-3"></tspan><tspan font-size="72%" dy="-3">e</tspan><tspan dy="3"></tspan> mod n</text>
       <text x="105" y="150" font-size="10">3. Envoie C</text>
       <!-- Flèche -->
       <path d="M180 110 L240 110" stroke="#333" stroke-width="2" marker-end="url(#arrow2)"/>
@@ -1660,7 +1667,7 @@ RSA.verifier(65, 588, rsa.cle_publique())  # True
       <text x="315" y="65" font-weight="bold" fill="#1b5e20">Bob</text>
       <text x="315" y="85" font-size="10">4. Reçoit C</text>
       <text x="315" y="100" font-size="10">5. Déchiffre avec clé privée</text>
-      <text x="315" y="115" font-size="10">   K<tspan font-size="72%" dy="3">session</tspan><tspan dy="-3"></tspan> = C^d mod n</text>
+      <text x="315" y="115" font-size="10">   K<tspan font-size="72%" dy="3">session</tspan><tspan dy="-3"></tspan> = C<tspan font-size="72%" dy="-3">d</tspan><tspan dy="3"></tspan> mod n</text>
       <text x="315" y="130" font-size="10">6. Tous deux ont K<tspan font-size="72%" dy="3">session</tspan><tspan dy="-3"></tspan></text>
       <!-- Flèche retour données -->
       <path d="M180 130 L240 130" stroke="#2e7d32" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrow2)"/>
@@ -1677,7 +1684,7 @@ RSA.verifier(65, 588, rsa.cle_publique())  # True
 <div class="page-wrapper"><!-- équilibre le </div> final de .page -->
 <div><!-- 흡수: extra </div> en fin -->
 
-<h2 class="section" id="ex1">Partie II — Exercices corrigés</h2>
+<h2 class="section">Partie II — Exercices corrigés</h2>
 <p class="lead">30 exercices progressifs issus des TD, avec énoncé et corrigé détaillé étape par étape.</p>
 
 <h3 class="sous-section" id="ex1">Exercices 1–3 : Listes</h3>
@@ -1878,7 +1885,7 @@ for i in range(len(liste_test) - 1):  # -1 pour éviter i+1 hors limites
   </div>
 </div>
 
-<h3 class="sous-section" id="ex11">Exercices 11–16 : Récursivité</h3>
+<h3 class="sous-section" id="ex11">Exercices 11–17 : Récursivité</h3>
 
 <div class="card exercise">
   <h3><span class="badge b-ex">Exercice 11</span>Fonction mystère — analyse et version terminale</h3>
@@ -1957,7 +1964,7 @@ sommeCarres_lambda = lambda L: sum(x**2 for x in L)</code></pre>
     else:
         p = puissance_rapide(x, (n - 1) // 2)
         return x * p * p</code></pre>
-    <p><span class="etape">2.</span> <strong>Trace pour 2^13 :</strong></p>
+    <p><span class="etape">2.</span> <strong>Trace pour 2<sup>13</sup> :</strong></p>
     <pre><code>puissance_rapide(2, 13)  # impair
   p = puissance_rapide(2, 6)  # pair
     p = puissance_rapide(2, 3)  # impair
@@ -2567,7 +2574,7 @@ print(RSA.verifier(66, s, rsa.cle_publique()))  # False</code></pre>
 
 <!-- SUITE : Partie III — Synthèse -->
 
-<h2 class="section" id="synth1">Partie III — Synthèse</h2>
+<h2 class="section">Partie III — Synthèse</h2>
 <p class="lead">Formulaire complet de révision et pièges d'examen.</p>
 
 <h3 class="sous-section" id="synth1">11. Formulaire de révision</h3>
@@ -3188,10 +3195,70 @@ if __name__ == "__main__":
   </table>
 </div>
 
+<h2 class="section" id="s13">13. Compléments — patterns Python &amp; méthodes spéciales</h2>
+<p class="lead">Patterns Python utiles (tri, recherche, comptage, générateurs, décorateurs) et méthodes spéciales (dunder), compléments issus de la fiche compacte.</p>
+<h3 class="sous-section" id="s13-1">13.1 Méthodes spéciales (dunder)</h3>
+<table>
+<thead><tr><th>Méthode</th><th>Usage</th></tr></thead>
+<tbody>
+<tr><td><code>__init__</code></td><td>Constructeur</td></tr>
+<tr><td><code>__str__</code></td><td><code>print(obj)</code> lisible</td></tr>
+<tr><td><code>__repr__</code></td><td><code>repr(obj)</code> non ambigu (dev)</td></tr>
+<tr><td><code>__eq__</code></td><td><code>obj1 == obj2</code></td></tr>
+<tr><td><code>__lt__</code></td><td><code>obj1 &lt; obj2</code> (tri)</td></tr>
+<tr><td><code>__len__</code></td><td><code>len(obj)</code></td></tr>
+<tr><td><code>__getitem__</code></td><td><code>obj[i]</code></td></tr>
+<tr><td><code>__iter__</code></td><td><code>for x in obj</code></td></tr>
+<tr><td><code>__add__</code></td><td><code>obj1 + obj2</code></td></tr>
+<tr><td><code>__call__</code></td><td><code>obj()</code></td></tr>
+</tbody>
+</table>
+<h3 class="sous-section" id="s13-2">13.2 PGCD d'Euclide — récursif et itératif</h3>
+<pre><code>def pgcd(a, b):
+    if b == 0: return a
+    return pgcd(b, a % b)
+
+# Itératif : while b: a, b = b, a % b  (retourne a)
+</code></pre>
+<div class="note vert"><strong>À retenir :</strong> version récursive terminale (l'appel est la dernière opération) mais Python n'optimise pas la récursion terminale ; pour de grands entiers, préférer la boucle <code>while</code>.</div>
+<h3 class="sous-section" id="s13-3">13.3 Tri &amp; Recherche</h3>
+<pre><code> # Tri stable, clé complexe
+L.sort(key=lambda x: (x.prio, -x.date, x.nom))
+
+# Recherche dichotomique (bisect)
+import bisect
+i = bisect.bisect_left(L_sorted, x)
+if i &lt; len(L) and L[i] == x: found </code></pre>
+<h3 class="sous-section" id="s13-4">13.4 Comptage &amp; Fréquences</h3>
+<pre><code> from collections import Counter
+cnt = Counter(L)
+cnt.most_common(3)  # top 3 </code></pre>
+<h3 class="sous-section" id="s13-5">13.5 Itérateurs &amp; Générateurs</h3>
+<pre><code> def gen_fib():
+    a, b = 0, 1
+    while True:
+        yield a
+        a, b = b, a+b
+# Paresseux, mémoire O(1) </code></pre>
+<h3 class="sous-section" id="s13-6">13.6 Décorateurs (avancé)</h3>
+<pre><code>def memoize(f):
+    cache = {}
+    def wrapper(*args):
+        if args not in cache:
+            cache[args] = f(*args)
+        return cache[args]
+    return wrapper
+
+@memoize
+def fib(n): ...
+</code></pre>
+
 <footer class="pied">
   Fiche de révision Algorithmique avancée (AA2) — INGESPE S1 2026–2027 — 100 % hors-ligne — MathML natif, sans JavaScript — Basée sur les cours, TD et annales réels
 </footer>
 
+</div>
+</div>
 </div>
 
 </body>

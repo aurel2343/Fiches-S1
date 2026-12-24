@@ -88,30 +88,30 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
 <h2>1. Propriétés des Fluides</h2>
 <h3>1.1 Grandeurs fondamentales</h3>
 <table>
-<thead><tr><th>Grandeur</th><th>Symbole</th><th>Unité SI</th><th><math>Eau 20°C</math></th></tr></thead>
+<thead><tr><th>Grandeur</th><th>Symbole</th><th>Unité SI</th><th><math><mtext>Eau 20°C</mtext></math></th></tr></thead>
 <tbody>
-<tr><td>Masse volumique</td><td><math>ρ</math></td><td class="centre"><math>kg/m³</math></td><td class="centre">998</td></tr>
-<tr><td>Poids spécifique</td><td><math><mrow><mi>γ</mi><mo>&#x0003D;</mo><mi>ρ</mi><mi>g</mi></mrow></math></td><td class="centre"><math>N/m³</math></td><td class="centre">9780</td></tr>
-<tr><td>Viscosité dynamique</td><td><math>μ</math></td><td class="centre"><math><mrow><mi>P</mi><mi>a</mi><mi>·</mi><mi>s</mi></mrow></math></td><td class="centre"><math><mrow><mn>1.0</mn><mi>×</mi><mn>10</mn><mi>⁻</mi><mi>³</mi></mrow></math></td></tr>
-<tr><td>Viscosité cinématique</td><td><math><mrow><mi>ν</mi><mo>&#x0003D;</mo><mi>μ</mi><mo>&#x0002F;</mo><mi>ρ</mi></mrow></math></td><td class="centre"><math>m²/s</math></td><td class="centre"><math><mrow><mn>1.0</mn><mi>×</mi><mn>10</mn><mi>⁻</mi><mi>⁶</mi></mrow></math></td></tr>
-<tr><td>Tension de surface</td><td><math>σ</math></td><td class="centre"><math>N/m</math></td><td class="centre">0.073</td></tr>
-<tr><td>Compressibilité</td><td><math><mrow><mi>β</mi><mo>&#x0003D;</mo><mo>&#x02212;</mo><mn>1</mn><mo>&#x0002F;</mo><mi>V</mi><mi>∂</mi><mi>V</mi><mo>&#x0002F;</mo><mi>∂</mi><mi>p</mi></mrow></math></td><td class="centre"><math>Pa⁻¹</math></td><td class="centre"><math><mrow><mn>4.6</mn><mi>×</mi><mn>10</mn><mi>⁻</mi><mi>¹</mi><mi>⁰</mi></mrow></math></td></tr>
+<tr><td>Masse volumique</td><td><math><mtext>ρ</mtext></math></td><td class="centre"><math><mtext>kg/m³</mtext></math></td><td class="centre">998</td></tr>
+<tr><td>Poids spécifique</td><td><math><mrow><mi>γ</mi><mo>&#x0003D;</mo><mi>ρ</mi><mi>g</mi></mrow></math></td><td class="centre"><math><mtext>N/m³</mtext></math></td><td class="centre">9780</td></tr>
+<tr><td>Viscosité dynamique</td><td><math><mtext>μ</mtext></math></td><td class="centre"><math><mrow><mi>P</mi><mi>a</mi><mi>·</mi><mi>s</mi></mrow></math></td><td class="centre"><math><mrow><mn>1.0</mn><mi>×</mi><mn>10</mn><mi>⁻</mi><mi>³</mi></mrow></math></td></tr>
+<tr><td>Viscosité cinématique</td><td><math><mrow><mi>ν</mi><mo>&#x0003D;</mo><mi>μ</mi><mo>&#x0002F;</mo><mi>ρ</mi></mrow></math></td><td class="centre"><math><mtext>m²/s</mtext></math></td><td class="centre"><math><mrow><mn>1.0</mn><mi>×</mi><mn>10</mn><mi>⁻</mi><mi>⁶</mi></mrow></math></td></tr>
+<tr><td>Tension de surface</td><td><math><mtext>σ</mtext></math></td><td class="centre"><math><mtext>N/m</mtext></math></td><td class="centre">0.073</td></tr>
+<tr><td>Compressibilité</td><td><math><mrow><mi>β</mi><mo>&#x0003D;</mo><mo>&#x02212;</mo><mn>1</mn><mo>&#x0002F;</mo><mi>V</mi><mi>∂</mi><mi>V</mi><mo>&#x0002F;</mo><mi>∂</mi><mi>p</mi></mrow></math></td><td class="centre"><math><mtext>Pa⁻¹</mtext></math></td><td class="centre"><math><mrow><mn>4.6</mn><mi>×</mi><mn>10</mn><mi>⁻</mi><mi>¹</mi><mi>⁰</mi></mrow></math></td></tr>
 </tbody>
 </table>
-<div class="formule"><math>Gaz parfait : p = ρRT, γ = Cp/Cv ≈ 1.4 (air)</math></div>
+<div class="formule"><math><mtext>Gaz parfait : p = ρRT, γ = Cp/Cv ≈ 1.4 (air)</mtext></math></div>
 <h3>1.2 Nombre de Reynolds</h3>
 <div class="formule"><math><mrow><mi>R</mi><mi>e</mi><mo>&#x0003D;</mo><mi>ρ</mi><mi>V</mi><mi>L</mi><mo>&#x0002F;</mo><mi>μ</mi><mo>&#x0003D;</mo><mi>V</mi><mi>L</mi><mo>&#x0002F;</mo><mi>ν</mi></mrow></math></div>
 <ul class="propre">
 <li><strong>Laminaire</strong> : Re &lt; 2000 (tube), Re &lt; 5×10⁵ (paroi plane) </li>
-<li><math><strong>Transitionnel</strong> : 2000 &lt; Re &lt; 4000</math></li>
-<li><math><strong>Turbulent</strong> : Re &gt; 4000</math></li>
+<li><strong>Transitionnel</strong> : 2000 &lt; Re &lt; 4000</li>
+<li><strong>Turbulent</strong> : Re &gt; 4000</li>
 </ul>
 <!-- 2. STATIQUE -->
 <h2>2. Statique des Fluides</h2>
 <h3>2.1 Équation fondamentale</h3>
-<div class="formule"><math>dp/dz = -ρg  (z vertical vers le haut)</math></div>
+<div class="formule"><math><mtext>dp/dz = -ρg  (z vertical vers le haut)</mtext></math></div>
 <ul class="propre">
-<li><math><strong>Liquide incompressible</strong> : p = p₀ + ρg(h₀ - h) = p₀ + ρgh</math></li>
+<li><strong>Liquide incompressible</strong> : p = p₀ + ρg(h₀ - h) = p₀ + ρgh</li>
 <li><strong>Gaz isobare</strong><math><mrow><mi>:</mi><mi>p</mi><mo>&#x0003D;</mo><mi>p</mi><mi>₀</mi><mi>e</mi><mi>x</mi><mi>p</mi><mo stretchy="false">&#x00028;</mo><mo>&#x02212;</mo><mi>g</mi><mi>M</mi><mi>z</mi><mo>&#x0002F;</mo><mi>R</mi><mi>T</mi><mo stretchy="false">&#x00029;</mo></mrow></math></li>
 <li><strong>Gaz adiabatique</strong><math><mrow><mi>:</mi><mi>p</mi><mo>&#x0002F;</mo><msup><mi>ρ</mi><mi>γ</mi></msup><mo>&#x0003D;</mo><mi>c</mi><mi>s</mi><mi>t</mi><mi>e</mi></mrow></math></li>
 </ul>
@@ -120,13 +120,13 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
 <ul class="propre"><li>Verticale, vers le haut, au centre de poussée = centre de gravité du volume déplacé</li></ul>
 <h3>2.3 Forces sur parois planes</h3>
 <ul class="propre">
-<li><strong>Résultante</strong> : F = p_G · A (p_G = pression au centre de gravité de la surface) </li>
-<li><strong>Centre de poussée</strong> : y_CP = y_G + I_G/(A·y_G) (I_G = moment quadratique par rapport à l'axe horizontal passant par G) </li>
+<li><strong>Résultante</strong> : F = p<sub>G</sub> · A (p<sub>G</sub> = pression au centre de gravité de la surface) </li>
+<li><strong>Centre de poussée</strong> : y<sub>CP</sub> = y<sub>G</sub> + I<sub>G</sub>/(A·y<sub>G</sub>) (I<sub>G</sub> = moment quadratique par rapport à l'axe horizontal passant par G) </li>
 </ul>
 <h3>2.4 Forces sur parois courbes</h3>
 <ul class="propre">
-<li><strong>Horizontale</strong> : F_H = force sur projection verticale </li>
-<li><strong>Verticale</strong> : F_V = poids du fluide au-dessus (ou poussée si en-dessous) </li>
+<li><strong>Horizontale</strong> : F<sub>H</sub> = force sur projection verticale </li>
+<li><strong>Verticale</strong> : F<sub>V</sub> = poids du fluide au-dessus (ou poussée si en-dessous) </li>
 </ul>
 <!-- 3. CINÉMATIQUE -->
 <h2>3. Cinématique des Fluides</h2>
@@ -142,22 +142,22 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
 <h3>3.2 Champ de vitesses</h3>
 <ul class="propre">
 <li><strong>Dilatation</strong><math><mrow><mi>:</mi><mi>d</mi><mi>i</mi><mi>v</mi><mi>V</mi><mo>&#x0003D;</mo><mi>∂</mi><mi>u</mi><mo>&#x0002F;</mo><mi>∂</mi><mi>x</mi><mo>&#x0002B;</mo><mi>∂</mi><mi>v</mi><mo>&#x0002F;</mo><mi>∂</mi><mi>y</mi><mo>&#x0002B;</mo><mi>∂</mi><mi>w</mi><mo>&#x0002F;</mo><mi>∂</mi><mi>z</mi></mrow></math></li>
-<li><math><strong>Incompressible</strong> : div V = 0</math></li>
+<li><strong>Incompressible</strong> : div V = 0</li>
 <li><strong>Rotationnel</strong><math><mrow><mi>:</mi><mi>ω</mi><mo>&#x0003D;</mo><mi>½</mi><mi>r</mi><mi>o</mi><mi>t</mi><mi>V</mi></mrow></math></li>
 <li><strong>Irrotationnel</strong> : rot V = 0 → potentiel de vitesse φ : V = grad φ </li>
 </ul>
 <h3>3.3 Dérivée particulaire (matérielle)</h3>
 <div class="formule"><math><mrow><mi>D</mi><mo>&#x0002F;</mo><mi>D</mi><mi>t</mi><mo>&#x0003D;</mo><mi>∂</mi><mo>&#x0002F;</mo><mi>∂</mi><mi>t</mi><mo>&#x0002B;</mo><mi>V</mi><mi>·</mi><mi>g</mi><mi>r</mi><mi>a</mi><mi>d</mi></mrow></math></div>
-<div class="formule"><math>Accélération : a = DV/Dt = ∂V/∂t + (V·grad)V</math></div>
+<div class="formule"><math><mtext>Accélération : a = DV/Dt = ∂V/∂t + (V·grad)V</mtext></math></div>
 <!-- 4. DYNAMIQUE FLUIDES PARFAITS -->
 <h2>4. Dynamique des Fluides Parfaits</h2>
 <h3>4.1 Équation d'Euler</h3>
-<div class="formule"><math>ρ DV/Dt = -grad p + ρg</math></div>
+<div class="formule"><math><mtext>ρ DV/Dt = -grad p + ρg</mtext></math></div>
 <h3>4.2 Bernoulli (stationnaire, incompressible, ligne de courant)</h3>
-<div class="formule"><math>p/ρ + ½V² + gz = cste</math></div>
+<div class="formule"><math><mtext>p/ρ + ½V² + gz = cste</mtext></math></div>
 <ul class="propre">
-<li><math><strong>Charge de pression</strong> : p/ρg</math></li>
-<li><math><strong>Charge de vitesse</strong> : V²/2g</math></li>
+<li><strong>Charge de pression</strong> : p/ρg</li>
+<li><strong>Charge de vitesse</strong> : V²/2g</li>
 <li><strong>Charge géodésique</strong> : z</li>
 <li><strong>Charge totale</strong> : H = p/ρg + V²/2g + z = cste</li>
 </ul>
@@ -173,15 +173,15 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
 </tbody>
 </table>
 <h3>4.4 Théorème quantité de mouvement</h3>
-<div class="formule"><math>ΣF_ext = ∫_CS ρV(V·n)dS  (volume de contrôle)</math></div>
+<div class="formule"><math><mrow><mo>Σ</mo><msub><mi>F</mi><mtext>ext</mtext></msub><mo>=</mo><msub><mo>∫</mo><mtext>CS</mtext></msub><mi>ρ</mi><mi>V</mi><mo>(</mo><mi>V</mi><mo>·</mo><mi>n</mi><mo>)</mo><mi>d</mi><mi>S</mi><mspace width="0.6em"/><mtext>(volume de contrôle)</mtext></mrow></math></div>
 <ul class="propre">
-<li><math><strong>Force sur virage</strong> : F = ρQ(V₂ - V₁) + (p₁A₁ - p₂A₂)</math></li>
+<li><strong>Force sur virage</strong> : F = ρQ(V₂ - V₁) + (p₁A₁ - p₂A₂)</li>
 <li><strong>Force sur butée</strong> : F = ρQV (jet) ou 2ρQV (butée plate, jet normal)</li>
 </ul>
 <!-- 5. ÉCOULEMENTS RÉELS -->
 <h2>5. Écoulements Réels — Viscosité</h2>
 <h3>5.1 Loi de Newton (fluide newtonien)</h3>
-<div class="formule"><math>τ = μ du/dy  (contrainte de cisaillement)</math></div>
+<div class="formule"><math><mtext>τ = μ du/dy  (contrainte de cisaillement)</mtext></math></div>
 <h3>5.2 Poiseuille (tube circulaire, laminaire)</h3>
 <ul class="propre">
 <li><strong>Profil vitesse</strong><math><mrow><mi>:</mi><mi>u</mi><mo stretchy="false">&#x00028;</mo><mi>r</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><msub><mi>u</mi><mi>m</mi></msub><mi>a</mi><mi>x</mi><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x02212;</mo><mi>r</mi><mi>²</mi><mo>&#x0002F;</mo><mi>R</mi><mi>²</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002C;</mo><msub><mi>u</mi><mi>m</mi></msub><mi>a</mi><mi>x</mi><mo>&#x0003D;</mo><mn>2</mn><mi>ū</mi></mrow></math></li>
@@ -199,27 +199,27 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
 <li><strong>Darcy-Weisbach</strong><math><mrow><mi>:</mi><mi>Δ</mi><mi>H</mi><mo>&#x0003D;</mo><mi>λ</mi><mo stretchy="false">&#x00028;</mo><mi>L</mi><mo>&#x0002F;</mo><mi>D</mi><mo stretchy="false">&#x00029;</mo><mo stretchy="false">&#x00028;</mo><mi>V</mi><mi>²</mi><mo>&#x0002F;</mo><mn>2</mn><mi>g</mi><mo stretchy="false">&#x00029;</mo></mrow></math></li>
 <li><strong>Laminaire</strong><math><mrow><mi>:</mi><mi>λ</mi><mo>&#x0003D;</mo><mn>64</mn><mo>&#x0002F;</mo><mi>R</mi><mi>e</mi></mrow></math></li>
 <li><strong>Turbulent (Colebrook)</strong><math><mrow><mi>:</mi><mn>1</mn><mo>&#x0002F;</mo><mi>√</mi><mi>λ</mi><mo>&#x0003D;</mo><mo>&#x02212;</mo><mn>2</mn><mi>l</mi><mi>o</mi><mi>g</mi><mi>₁</mi><mi>₀</mi><mo stretchy="false">&#x00028;</mo><mi>ε</mi><mo>&#x0002F;</mo><mo stretchy="false">&#x00028;</mo><mn>3.7</mn><mi>D</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002B;</mo><mn>2.51</mn><mo>&#x0002F;</mo><mo stretchy="false">&#x00028;</mo><mi>R</mi><mi>e</mi><mi>√</mi><mi>λ</mi><mo stretchy="false">&#x00029;</mo><mo stretchy="false">&#x00029;</mo></mrow></math></li>
-<li><strong>Blasius</strong> (lisse, 4000&lt;Re&lt;10⁵) : λ = 0.316/Re^{0.25} </li>
-<li><strong>Singulières</strong> : ΔH_s = K V²/2g (K : entrée 0.5, sortie 1.0, coude 0.3-1.5, vanne 0.2-10) </li>
+<li><strong>Blasius</strong> (lisse, 4000&lt;Re&lt;10⁵) : λ = 0.316/Re<sup>0.25</sup> </li>
+<li><strong>Singulières</strong> : ΔH<sub>s</sub> = K V²/2g (K : entrée 0.5, sortie 1.0, coude 0.3-1.5, vanne 0.2-10) </li>
 </ul>
 <h3>5.5 Couche limite (paroi plane)</h3>
 <ul class="propre">
-<li><strong>Épaisseur</strong> : δ ≈ 5x/√Re_x (laminaire), δ ≈ 0.37x/Re_x^{0.2} (turbulent) </li>
+<li><strong>Épaisseur</strong> : δ ≈ 5x/√Re<sub>x</sub> (laminaire), δ ≈ 0.37x/Re<sub>x</sub><sup>0.2</sup> (turbulent) </li>
 <li><strong>Frottement local</strong><math><mrow><mi>:</mi><msub><mi>C</mi><mi>f</mi></msub><mo>&#x0003D;</mo><msub><mi>τ</mi><mi>w</mi></msub><mo>&#x0002F;</mo><mo stretchy="false">&#x00028;</mo><mi>½</mi><mi>ρ</mi><mi>V</mi><mi>²</mi><mo stretchy="false">&#x00029;</mo><mi>≈</mi><mn>0.664</mn><mo>&#x0002F;</mo><mi>√</mi><mi>R</mi><msub><mi>e</mi><mi>x</mi></msub><mo stretchy="false">&#x00028;</mo><mi>l</mi><mi>a</mi><mi>m</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002C;</mo><mn>0.0592</mn><mo>&#x0002F;</mo><mi>R</mi><msubsup><mi>e</mi><mi>x</mi><mrow><mn>0.2</mn></mrow></msubsup><mo stretchy="false">&#x00028;</mo><mi>t</mi><mi>u</mi><mi>r</mi><mi>b</mi><mo stretchy="false">&#x00029;</mo></mrow></math></li>
-<li><strong>Décollage</strong> : ∂u/∂y|_wall = 0 (gradient de pression adverse) </li>
+<li><strong>Décollage</strong> : ∂u/∂y|<sub>wall</sub> = 0 (gradient de pression adverse) </li>
 </ul>
 <!-- 6. SURFACE LIBRE -->
 <h2>6. Écoulements à Surface Libre</h2>
 <h3>6.1 Nombre de Froude</h3>
-<div class="formule"><math>Fr = V/√(gL)  (L = hauteur hydraulique = A/T)</math></div>
+<div class="formule"><math><mtext>Fr = V/√(gL)  (L = hauteur hydraulique = A/T)</mtext></math></div>
 <ul class="propre">
 <li><strong>Flot tranquille</strong> : Fr &lt; 1 (ondes remontent)</li>
 <li><strong>Flot rapide</strong> : Fr &gt; 1 (ondes entraînées)</li>
 <li><strong>Critique</strong><math><mrow><mi>:</mi><mi>F</mi><mi>r</mi><mo>&#x0003D;</mo><mn>1</mn><mo>&#x0002C;</mo><msub><mi>y</mi><mi>c</mi></msub><mo>&#x0003D;</mo><mo stretchy="false">&#x00028;</mo><mi>q</mi><mi>²</mi><mo>&#x0002F;</mo><mi>g</mi><msup><mo stretchy="false">&#x00029;</mo><mrow><mn>1</mn><mo>&#x0002F;</mo><mn>3</mn></mrow></msup><mo>&#x0002C;</mo><msub><mi>E</mi><mi>m</mi></msub><mi>i</mi><mi>n</mi><mo>&#x0003D;</mo><mn>1.5</mn><msub><mi>y</mi><mi>c</mi></msub></mrow></math></li>
 </ul>
 <h3>6.2 Énergie spécifique</h3>
-<div class="formule"><math>E = y + q²/(2gy²)  (q = Q/b = débit unitaire)</math></div>
-<ul class="propre"><li><math><strong>Conjuguées</strong> : y₁y₂(y₁+y₂) = 2q²/g</math></li></ul>
+<div class="formule"><math><mtext>E = y + q²/(2gy²)  (q = Q/b = débit unitaire)</mtext></math></div>
+<ul class="propre"><li><strong>Conjuguées</strong> : y₁y₂(y₁+y₂) = 2q²/g</li></ul>
 <h3>6.3 Ressaut hydraulique (canal rectangulaire)</h3>
 <ul class="propre">
 <li><strong>Profondeurs conjuguées</strong><math><mrow><mi>:</mi><mi>y</mi><mi>₂</mi><mo>&#x0002F;</mo><mi>y</mi><mi>₁</mi><mo>&#x0003D;</mo><mi>½</mi><mo stretchy="false">&#x00028;</mo><mi>√</mi><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x0002B;</mo><mn>8</mn><mi>F</mi><mi>r</mi><mi>₁</mi><mi>²</mi><mo stretchy="false">&#x00029;</mo><mo>&#x02212;</mo><mn>1</mn><mo stretchy="false">&#x00029;</mo></mrow></math></li>
@@ -227,8 +227,8 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
 <li><strong>Puissance dissipée</strong><math><mrow><mi>:</mi><mi>P</mi><mo>&#x0003D;</mo><mi>ρ</mi><mi>g</mi><mi>Q</mi><mi>Δ</mi><mi>E</mi></mrow></math></li>
 </ul>
 <h3>6.4 Écoulement uniforme (Manning-Strickler)</h3>
-<div class="formule"><math>V = K R_h^{2/3} S^{1/2}, K = 1/n (Strickler), R_h = A/P_m (rayon hydraulique)</math></div>
-<div class="formule"><math>Débits : Q = K A R_h^{2/3} S^{1/2}</math></div>
+<div class="formule"><math><mrow><mi>V</mi><mo>=</mo><mi>K</mi><msubsup><mi>R</mi><mi>h</mi><mrow><mn>2</mn><mo>/</mo><mn>3</mn></mrow></msubsup><msup><mi>S</mi><mrow><mn>1</mn><mo>/</mo><mn>2</mn></mrow></msup><mo>,</mo><mspace width="0.5em"/><mi>K</mi><mo>=</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><mspace width="0.4em"/><mtext>(Strickler),</mtext><mspace width="0.4em"/><msub><mi>R</mi><mi>h</mi></msub><mo>=</mo><mfrac><mi>A</mi><msub><mi>P</mi><mi>m</mi></msub></mfrac><mspace width="0.4em"/><mtext>(rayon hydraulique)</mtext></mrow></math></div>
+<div class="formule"><math><mrow><mtext>Débits :</mtext><mspace width="0.4em"/><mi>Q</mi><mo>=</mo><mi>K</mi><mi>A</mi><msubsup><mi>R</mi><mi>h</mi><mrow><mn>2</mn><mo>/</mo><mn>3</mn></mrow></msubsup><msup><mi>S</mi><mrow><mn>1</mn><mo>/</mo><mn>2</mn></mrow></msup></mrow></math></div>
 <!-- 7. MACHINES HYDRAULIQUES -->
 <h2>7. Machines Hydrauliques</h2>
 <h3>7.1 Pompes</h3>
@@ -247,33 +247,33 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
 <!-- 8. SIMILITUDE -->
 <h2>8. Similitude &amp; Modèles</h2>
 <h3>8.1 Théorème des Π (Buckingham)</h3>
-<div class="formule"><math>n variables, k dimensions → n-k groupes adimensionnels</math></div>
+<div class="formule"><math><mtext>n variables, k dimensions → n-k groupes adimensionnels</mtext></math></div>
 <h3>8.2 Groupes principaux</h3>
 <table>
 <thead><tr><th>Groupe</th><th>Formule</th><th>Signification</th></tr></thead>
 <tbody>
 <tr><td>Reynolds</td><td><math><mrow><mi>R</mi><mi>e</mi><mo>&#x0003D;</mo><mi>ρ</mi><mi>V</mi><mi>L</mi><mo>&#x0002F;</mo><mi>μ</mi></mrow></math></td><td>Inertie / Viscosité</td></tr>
 <tr><td>Froude</td><td><math><mrow><mi>F</mi><mi>r</mi><mo>&#x0003D;</mo><mi>V</mi><mo>&#x0002F;</mo><mi>√</mi><mo stretchy="false">&#x00028;</mo><mi>g</mi><mi>L</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td><td>Inertie / Gravité</td></tr>
-<tr><td>Mach</td><td><math>Ma = V/c</math></td><td>Inertie / Compressibilité</td></tr>
-<tr><td>Euler</td><td><math><mrow><mi>E</mi><mi>u</mi><mo>&#x0003D;</mo><mi>Δ</mi><mi>p</mi><mo>&#x0002F;</mo><mi>ρ</mi><mi>V</mi><mi>²</mi></mrow></math></td><td><math>Pression / Inertie</math></td></tr>
-<tr><td>Strouhal</td><td><math>St = fL/V</math></td><td>Fréquence / Inertie</td></tr>
-<tr><td>Weber</td><td><math><mrow><mi>W</mi><mi>e</mi><mo>&#x0003D;</mo><mi>ρ</mi><mi>V</mi><mi>²</mi><mi>L</mi><mo>&#x0002F;</mo><mi>σ</mi></mrow></math></td><td><math>Inertie / Tension surface</math></td></tr>
+<tr><td>Mach</td><td><math><mtext>Ma = V/c</mtext></math></td><td>Inertie / Compressibilité</td></tr>
+<tr><td>Euler</td><td><math><mrow><mi>E</mi><mi>u</mi><mo>&#x0003D;</mo><mi>Δ</mi><mi>p</mi><mo>&#x0002F;</mo><mi>ρ</mi><mi>V</mi><mi>²</mi></mrow></math></td><td><math><mtext>Pression / Inertie</mtext></math></td></tr>
+<tr><td>Strouhal</td><td><math><mtext>St = fL/V</mtext></math></td><td>Fréquence / Inertie</td></tr>
+<tr><td>Weber</td><td><math><mrow><mi>W</mi><mi>e</mi><mo>&#x0003D;</mo><mi>ρ</mi><mi>V</mi><mi>²</mi><mi>L</mi><mo>&#x0002F;</mo><mi>σ</mi></mrow></math></td><td><math><mtext>Inertie / Tension surface</mtext></math></td></tr>
 </tbody>
 </table>
 <h3>8.3 Lois de similitude</h3>
 <ul class="propre">
 <li><strong>Modèle réduit</strong> : même Re, Fr, Ma... que prototype</li>
-<li><strong> Échelle λ = L_p/L_m </strong><math><mrow><mi>→</mi><msub><mi>V</mi><mi>m</mi></msub><mo>&#x0003D;</mo><msub><mi>V</mi><mi>p</mi></msub><mo>&#x0002F;</mo><mi>√</mi><mi>λ</mi><mo stretchy="false">&#x00028;</mo><mi>F</mi><mi>r</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002C;</mo><msub><mi>Q</mi><mi>m</mi></msub><mo>&#x0003D;</mo><msub><mi>Q</mi><mi>p</mi></msub><mo>&#x0002F;</mo><msup><mi>λ</mi><mrow><mn>2.5</mn></mrow></msup><mo stretchy="false">&#x00028;</mo><mi>F</mi><mi>r</mi><mo stretchy="false">&#x00029;</mo></mrow></math></li>
+<li><strong> Échelle λ = L<sub>p</sub>/L<sub>m</sub> </strong><math><mrow><mi>→</mi><msub><mi>V</mi><mi>m</mi></msub><mo>&#x0003D;</mo><msub><mi>V</mi><mi>p</mi></msub><mo>&#x0002F;</mo><mi>√</mi><mi>λ</mi><mo stretchy="false">&#x00028;</mo><mi>F</mi><mi>r</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002C;</mo><msub><mi>Q</mi><mi>m</mi></msub><mo>&#x0003D;</mo><msub><mi>Q</mi><mi>p</mi></msub><mo>&#x0002F;</mo><msup><mi>λ</mi><mrow><mn>2.5</mn></mrow></msup><mo stretchy="false">&#x00028;</mo><mi>F</mi><mi>r</mi><mo stretchy="false">&#x00029;</mo></mrow></math></li>
 </ul>
 <!-- 9. FORMULAIRE MÉMO -->
 <h2>9. Formulaire "Mémo" Rapide</h2>
 <h3>Unités usuelles</h3>
 <ul class="propre">
-<li><math>1 bar = 10⁵ Pa = 0.1 MPa</math></li>
+<li><math><mtext>1 bar = 10⁵ Pa = 0.1 MPa</mtext></math></li>
 <li><math><mrow><mn>1</mn><mi>a</mi><mi>t</mi><mi>m</mi><mo>&#x0003D;</mo><mn>101325</mn><mi>P</mi><mi>a</mi><mi>≈</mi><mn>1.013</mn><mi>b</mi><mi>a</mi><mi>r</mi></mrow></math></li>
 <li><math><mrow><mn>1</mn><mi>m</mi><mi>C</mi><mi>E</mi><mo>&#x0003D;</mo><mn>9806</mn><mi>P</mi><mi>a</mi><mi>≈</mi><mn>0.098</mn><mi>b</mi><mi>a</mi><mi>r</mi></mrow></math></li>
 <li><math><mrow><mn>1</mn><mi>m</mi><mi>³</mi><mo>&#x0002F;</mo><mi>h</mi><mo>&#x0003D;</mo><mn>2.78</mn><mi>×</mi><mn>10</mn><mi>⁻</mi><mi>⁴</mi><mi>m</mi><mi>³</mi><mo>&#x0002F;</mo><mi>s</mi></mrow></math></li>
-<li><math>1 L/s = 3.6 m³/h</math></li>
+<li><math><mtext>1 L/s = 3.6 m³/h</mtext></math></li>
 </ul>
 <h3>Eau 20°C</h3>
 <ul class="propre">
@@ -290,12 +290,12 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
 <tr><td>Entrée réservoir (arrondie)</td><td class="centre">0.05-0.1</td></tr>
 <tr><td>Entrée réservoir (vive)</td><td class="centre">0.5</td></tr>
 <tr><td>Sortie réservoir</td><td class="centre">1.0</td></tr>
-<tr><td><math>Coude 90° (r/D=1)</math></td><td class="centre">0.3-0.5</td></tr>
-<tr><td><math>Coude 90° (r/D=2)</math></td><td class="centre">0.2-0.3</td></tr>
+<tr><td><math><mtext>Coude 90° (r/D=1)</mtext></math></td><td class="centre">0.3-0.5</td></tr>
+<tr><td><math><mtext>Coude 90° (r/D=2)</mtext></math></td><td class="centre">0.2-0.3</td></tr>
 <tr><td>Vanne plein passage</td><td class="centre">0.2-0.5</td></tr>
 <tr><td>Vanne papillon</td><td class="centre">0.3-1.5</td></tr>
-<tr><td>Rétrécissement brusque</td><td class="centre"><math>0.5(1-A₂/A₁)</math></td></tr>
-<tr><td>Élargissement brusque</td><td class="centre"><math>(1-A₁/A₂)²</math></td></tr>
+<tr><td>Rétrécissement brusque</td><td class="centre"><math><mtext>0.5(1-A₂/A₁)</mtext></math></td></tr>
+<tr><td>Élargissement brusque</td><td class="centre"><math><mtext>(1-A₁/A₂)²</mtext></math></td></tr>
 </tbody>
 </table>
 <!-- PIÈGES -->
@@ -304,12 +304,12 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
 <thead><tr><th>Piège</th><th>Réflexe</th></tr></thead>
 <tbody>
 <tr><td>Bernoulli : conditions</td><td>Stationnaire, incompressible, parfait, ligne de courant</td></tr>
-<tr><td><math>Perte charge : λ vs f</math></td><td> Darcy λ = 4f (Fanning), vérifier quelle définition </td></tr>
+<tr><td><math><mtext>Perte charge : λ vs f</mtext></math></td><td> Darcy λ = 4f (Fanning), vérifier quelle définition </td></tr>
 <tr><td>Re critique tube</td><td>2300 (pas 2000 exact)</td></tr>
-<tr><td><math>Couche limite : δ vs δ* vs θ</math></td><td> δ (99%), δ* (déplacement), θ (momentum) </td></tr>
-<tr><td><math>Ressaut : Fr₁</math></td><td><math>Fr₁ &gt; 1 obligatoire, Fr₁ &gt; 1.7 pour ressaut stable</math></td></tr>
+<tr><td><math><mtext>Couche limite : δ vs δ* vs θ</mtext></math></td><td> δ (99%), δ* (déplacement), θ (momentum) </td></tr>
+<tr><td><math><mtext>Ressaut : Fr₁</mtext></math></td><td><math><mtext>Fr₁ &gt; 1 obligatoire, Fr₁ &gt; 1.7 pour ressaut stable</mtext></math></td></tr>
 <tr><td>NPSH : unités</td><td>Tout en mètres de colonne de liquide</td></tr>
-<tr><td>Manning : K vs n</td><td><math>K = 1/n (Strickler), n = Manning</math></td></tr>
+<tr><td>Manning : K vs n</td><td><math><mtext>K = 1/n (Strickler), n = Manning</mtext></math></td></tr>
 <tr><td>Similitude : Re ET Fr</td><td> Impossible simultanément → choisir selon phénomène dominant </td></tr>
 </tbody>
 </table>

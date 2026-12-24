@@ -302,7 +302,42 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
       <li><a class="sous" href="#synth-2">16.2 Pièges classiques et réflexes</a></li>
       <li><a class="sous" href="#synth-3">16.3 Check-list avant l'examen</a></li>
     </ul>
-  </div>
+      <h3>Partie IV — Compléments (interpolation, quadrature, EDO, systèmes, optimisation)</h3>
+    <ul>
+      <li><a href="#s17"><strong>17. Interpolation &amp; Approximation</strong></a></li>
+      <li><a class="sous" href="#s17-1">17.1 Lagrange</a></li>
+      <li><a class="sous" href="#s17-2">17.2 Newton (différences divisées)</a></li>
+      <li><a class="sous" href="#s17-3">17.3 Splines cubiques</a></li>
+      <li><a class="sous" href="#s17-4">17.4 Moindres carrés</a></li>
+      <li><a class="sous" href="#s17-5">17.5 Phénomène de Runge</a></li>
+      <li><a href="#s18"><strong>18. Intégration Numérique</strong></a></li>
+      <li><a class="sous" href="#s18-1">18.1 Formules de base ([a,b], h = (b-a)/n)</a></li>
+      <li><a class="sous" href="#s18-2">18.2 Composite (n sous-intervalles)</a></li>
+      <li><a class="sous" href="#s18-3">18.3 Richardson &amp; Romberg</a></li>
+      <li><a class="sous" href="#s18-4">18.4 Intégrales généralisées</a></li>
+      <li><a href="#s19"><strong>19. Résolution Numérique d'EDO</strong></a></li>
+      <li><a class="sous" href="#s19-1">19.1 Problème de Cauchy</a></li>
+      <li><a class="sous" href="#s19-2">19.2 Méthodes un pas</a></li>
+      <li><a class="sous" href="#s19-3">19.3 Méthodes multipas (Adams)</a></li>
+      <li><a class="sous" href="#s19-4">19.4 Stabilité &amp; Raideur</a></li>
+      <li><a class="sous" href="#s19-5">19.5 Erreur locale &amp; globale</a></li>
+      <li><a href="#s20"><strong>20. Systèmes Linéaires</strong></a></li>
+      <li><a class="sous" href="#s20-1">20.1 Méthodes directes</a></li>
+      <li><a class="sous" href="#s20-2">20.2 Méthodes itératives</a></li>
+      <li><a class="sous" href="#s20-3">20.3 Conditionnement</a></li>
+      <li><a href="#s21"><strong>21. Valeurs Propres</strong></a></li>
+      <li><a class="sous" href="#s21-1">21.1 Puissance (λ₁ dominant, |λ₁| &gt; |λ₂|)</a></li>
+      <li><a href="#s22"><strong>22. Optimisation Numérique</strong></a></li>
+      <li><a class="sous" href="#s22-1">22.1 Sans contrainte</a></li>
+      <li><a class="sous" href="#s22-2">22.2 Avec contraintes</a></li>
+      <li><a class="sous" href="#s22-3">22.3 Recherche linéaire</a></li>
+      <li><a href="#s23"><strong>23. Formulaire "Mémo" — Constantes &amp; Règles</strong></a></li>
+      <li><a class="sous" href="#s23-1">23.1 Ordres de convergence</a></li>
+      <li><a class="sous" href="#s23-2">23.2 Stabilité A-stable</a></li>
+      <li><a class="sous" href="#s23-3">23.3 Erreurs types</a></li>
+      <li><a href="#s24"><strong>24. Pièges complémentaires — Réflexes</strong></a></li>
+    </ul>
+</div>
 </nav>
 
 <!-- SUITE -->
@@ -318,7 +353,7 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
     <rect x="10" y="10" width="400" height="120" fill="#fff" stroke="#cbd5e1" rx="8"/>
     <line x1="30" y1="80" x2="390" y2="80" class="axis"/>
     <line x1="210" y1="60" x2="210" y2="100" class="axis"/>
-    <g id="ticks">
+    <g id="ticks1">
       <line x1="30" y1="75" x2="30" y2="85" class="tick"/><text x="30" y="105" class="lbl" text-anchor="middle">−128</text>
       <line x1="80" y1="75" x2="80" y2="85" class="tick"/><text x="80" y="105" class="lbl" text-anchor="middle">−96</text>
       <line x1="130" y1="75" x2="130" y2="85" class="tick"/><text x="130" y="105" class="lbl" text-anchor="middle">−64</text>
@@ -368,7 +403,7 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
     <rect x="10" y="10" width="400" height="160" fill="#fff" stroke="#cbd5e1" rx="8"/>
     <text x="20" y="35" class="hdr">Décimal</text><text x="120" y="35" class="hdr">Binaire</text><text x="240" y="35" class="hdr">Octal</text><text x="340" y="35" class="hdr">Hexa</text>
     <line x1="10" y1="42" x2="410" y2="42" stroke="#cbd5e1"/>
-    <g id="rows">
+    <g id="rows1">
       <text x="20" y="62" class="cell">0</text><text x="120" y="62" class="cell">0000</text><text x="240" y="62" class="cell">0</text><text x="340" y="62" class="cell">0</text>
       <text x="20" y="78" class="cell">1</text><text x="120" y="78" class="cell">0001</text><text x="240" y="78" class="cell">1</text><text x="340" y="78" class="cell">1</text>
       <text x="20" y="94" class="cell">2</text><text x="120" y="94" class="cell">0010</text><text x="240" y="94" class="cell">2</text><text x="340" y="94" class="cell">2</text>
@@ -398,7 +433,7 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
     <rect x="10" y="10" width="400" height="120" fill="#fff" stroke="#cbd5e1" rx="8"/>
     <line x1="30" y1="80" x2="390" y2="80" class="axis"/>
     <line x1="210" y1="60" x2="210" y2="100" class="axis"/>
-    <g id="ticks">
+    <g id="ticks2">
       <line x1="30" y1="75" x2="30" y2="85" class="tick"/><text x="30" y="105" class="lbl" text-anchor="middle">−128</text>
       <line x1="80" y1="75" x2="80" y2="85" class="tick"/><text x="80" y="105" class="lbl" text-anchor="middle">−96</text>
       <line x1="130" y1="75" x2="130" y2="85" class="tick"/><text x="130" y="105" class="lbl" text-anchor="middle">−64</text>
@@ -421,8 +456,8 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
 
 <div class="schema">
   <svg viewBox="0 0 420 160" width="420" height="160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Conversion binaire vers hexadécimal par groupement de 4 bits">
-    <style>.box{font-family:monospace;font-size:12px;fill:#1e293b;}.arrow{fill:none;stroke:#1d4ed8;stroke-width:2;marker-end:url(#arrowhead);}.lbl{font-size:11px;fill:#64748b;}</style>
-    <defs><marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#1d4ed8"/></marker></defs>
+    <style>.box{font-family:monospace;font-size:12px;fill:#1e293b;}.arrow{fill:none;stroke:#1d4ed8;stroke-width:2;marker-end:url(#arrowhead1);}.lbl{font-size:11px;fill:#64748b;}</style>
+    <defs><marker id="arrowhead1" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#1d4ed8"/></marker></defs>
     <rect x="10" y="10" width="400" height="140" fill="#f8fafc" stroke="#cbd5e1" rx="8"/>
     <text x="210" y="35" class="lbl" text-anchor="middle">Conversion binaire → hexadécimal (groupes de 4 bits)</text>
     <text x="40" y="80" class="box">11</text>
@@ -445,8 +480,8 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
 
 <div class="schema">
   <svg viewBox="0 0 420 140" width="420" height="140" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Algorithme de Horner - évaluation pas à pas">
-    <style>.box{font-family:monospace;font-size:12px;fill:#1e293b;}.arrow{fill:none;stroke:#1d4ed8;stroke-width:2;marker-end:url(#arrowhead);}.lbl{font-size:11px;fill:#64748b;}</style>
-    <defs><marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#1d4ed8"/></marker></defs>
+    <style>.box{font-family:monospace;font-size:12px;fill:#1e293b;}.arrow{fill:none;stroke:#1d4ed8;stroke-width:2;marker-end:url(#arrowhead2);}.lbl{font-size:11px;fill:#64748b;}</style>
+    <defs><marker id="arrowhead2" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#1d4ed8"/></marker></defs>
     <rect x="10" y="10" width="400" height="120" fill="#f8fafc" stroke="#cbd5e1" rx="8"/>
     <text x="210" y="35" class="lbl" text-anchor="middle">Algorithme de Horner : évaluation de 10111₂ en base 10</text>
     <text x="50" y="70" class="box">res = 1</text>
@@ -463,8 +498,8 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
 
 <div class="schema">
   <svg viewBox="0 0 420 160" width="420" height="160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Conversion binaire vers hexadecimal par groupement de 4 bits">
-    <style>.box{font-family:monospace;font-size:12px;fill:#1e293b;}.arrow{fill:none;stroke:#1d4ed8;stroke-width:2;marker-end:url(#arrowhead);}.lbl{font-size:11px;fill:#64748b;}</style>
-    <defs><marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#1d4ed8"/></marker></defs>
+    <style>.box{font-family:monospace;font-size:12px;fill:#1e293b;}.arrow{fill:none;stroke:#1d4ed8;stroke-width:2;marker-end:url(#arrowhead3);}.lbl{font-size:11px;fill:#64748b;}</style>
+    <defs><marker id="arrowhead3" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#1d4ed8"/></marker></defs>
     <rect x="10" y="10" width="400" height="140" fill="#f8fafc" stroke="#cbd5e1" rx="8"/>
     <text x="210" y="35" class="lbl" text-anchor="middle">Conversion binaire → hexadecimal (groupes de 4 bits)</text>
     <text x="40" y="80" class="box">11</text>
@@ -487,8 +522,8 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
 
 <div class="schema">
   <svg viewBox="0 0 420 140" width="420" height="140" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Algorithme de Horner - evaluation pas a pas">
-    <style>.box{font-family:monospace;font-size:12px;fill:#1e293b;}.arrow{fill:none;stroke:#1d4ed8;stroke-width:2;marker-end:url(#arrowhead);}.lbl{font-size:11px;fill:#64748b;}</style>
-    <defs><marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#1d4ed8"/></marker></defs>
+    <style>.box{font-family:monospace;font-size:12px;fill:#1e293b;}.arrow{fill:none;stroke:#1d4ed8;stroke-width:2;marker-end:url(#arrowhead4);}.lbl{font-size:11px;fill:#64748b;}</style>
+    <defs><marker id="arrowhead4" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#1d4ed8"/></marker></defs>
     <rect x="10" y="10" width="400" height="120" fill="#f8fafc" stroke="#cbd5e1" rx="8"/>
     <text x="210" y="35" class="lbl" text-anchor="middle">Algorithme de Horner : evaluation de 10111<tspan font-size="72%" dy="3">2</tspan><tspan dy="-3"></tspan> en base 10</text>
     <text x="50" y="70" class="box">res = 1</text>
@@ -621,8 +656,8 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
 <div class="card theo-def">
   <h3><span class="badge b-prop">Propriétés</span>Complément à 1</h3>
   <ul>
-    <li><math><msub><mi>C</mi><mrow><mn>1</mn><mo>,</mo><mi>n</mi></mrow></msub><mo>(</mo><mi>N</mi><mo>)</mo><mo>+</mo><mi>N</mi><mo>=</mo><mn>11</mn><mo>⋯</mo><mn>1</mn><msub><mi>2</mi><mrow><mi>n</mi><mo> bits</mo></mrow></msub><mo>=</mo><msup><mn>2</mn><mi>n</mi></msup><mo>−</mo><mn>1</mn></math></li>
-    <li><math><msub><mi>C</mi><mrow><mn>1</mn><mo>,</mo><mi>n</mi></mrow></msub><mo>(</mo><mi>N</mi><mo>)</mo><mo>=</mo><mn>11</mn><mo>⋯</mo><mn>1</mn><msub><mi>2</mi><mrow><mi>n</mi><mo> bits</mo></mrow></msub><mo>−</mo><mi>N</mi></math> (méthode alternative : soustraction à <math><mn>11</mn><mo>⋯</mo><mn>1</mn></math>)</li>
+    <li><math><msub><mi>C</mi><mrow><mn>1</mn><mo>,</mo><mi>n</mi></mrow></msub><mo>(</mo><mi>N</mi><mo>)</mo><mo>+</mo><mi>N</mi><mo>=</mo><mn>11</mn><mo>⋯</mo><mn>1</mn><msub><mi>2</mi><mrow><mi>n</mi><mtext> bits</mtext></mrow></msub><mo>=</mo><msup><mn>2</mn><mi>n</mi></msup><mo>−</mo><mn>1</mn></math></li>
+    <li><math><msub><mi>C</mi><mrow><mn>1</mn><mo>,</mo><mi>n</mi></mrow></msub><mo>(</mo><mi>N</mi><mo>)</mo><mo>=</mo><mn>11</mn><mo>⋯</mo><mn>1</mn><msub><mi>2</mi><mrow><mi>n</mi><mtext> bits</mtext></mrow></msub><mo>−</mo><mi>N</mi></math> (méthode alternative : soustraction à <math><mn>11</mn><mo>⋯</mo><mn>1</mn></math>)</li>
     <li><math><msub><mi>C</mi><mrow><mn>1</mn><mo>,</mo><mi>n</mi></mrow></msub><mo>(</mo><msub><mi>C</mi><mrow><mn>1</mn><mo>,</mo><mi>n</mi></mrow></msub><mo>(</mo><mi>N</mi><mo>)</mo><mo>)</mo><mo>=</mo><mi>N</mi></math> (involutif)</li>
   </ul>
 </div>
@@ -650,7 +685,7 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
 <div class="card theo-def">
   <h3><span class="badge b-prop">Propriétés</span>Complément à 2</h3>
   <ul>
-    <li><math><msub><mi>C</mi><mrow><mn>2</mn><mo>,</mo><mi>n</mi></mrow></msub><mo>(</mo><mi>N</mi><mo>)</mo><mo>+</mo><mi>N</mi><mo>=</mo><mo>(</mo><mn>1</mn><mo>)</mo><mn>00</mn><mo>⋯</mo><mn>0</mn><msub><mi>2</mi><mrow><mi>n</mi><mo> zéros</mo></mrow></msub><mo>=</mo><msup><mn>2</mn><mi>n</mi></msup> (sur n+1 bits) <mo>=</mo> 0 (sur n bits)</math> 0 (sur n bits)</li>
+    <li><math><msub><mi>C</mi><mrow><mn>2</mn><mo>,</mo><mi>n</mi></mrow></msub><mo>(</mo><mi>N</mi><mo>)</mo><mo>+</mo><mi>N</mi><mo>=</mo><mo>(</mo><mn>1</mn><mo>)</mo><mn>00</mn><mo>⋯</mo><mn>0</mn><msub><mi>2</mi><mrow><mi>n</mi><mtext> zéros</mtext></mrow></msub><mo>=</mo><msup><mn>2</mn><mi>n</mi></msup><mtext> (sur n+1 bits) </mtext><mo>=</mo><mtext> 0 (sur n bits)</mtext></math></li>
     <li><math><msub><mi>C</mi><mrow><mn>2</mn><mo>,</mo><mi>n</mi></mrow></msub><mo>(</mo><mi>N</mi><mo>)</mo><mo>=</mo><msup><mn>2</mn><mi>n</mi></msup><mo>−</mo><mi>N</mi></math> (attention : <math><msup><mn>2</mn><mi>n</mi></msup></math> nécessite n+1 bits)</li>
     <li><math><msub><mi>C</mi><mrow><mn>2</mn><mo>,</mo><mi>n</mi></mrow></msub><mo>(</mo><msub><mi>C</mi><mrow><mn>2</mn><mo>,</mo><mi>n</mi></mrow></msub><mo>(</mo><mi>N</mi><mo>)</mo><mo>)</mo><mo>=</mo><mi>N</mi></math></li>
     <li>Sur n bits, l'arithmétique signée C2 représente : <math><mo>[</mo><mo>−</mo><msup><mn>2</mn><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msup><mo>;</mo><mo>−</mo><mn>1</mn><mo>]</mo></math> (négatifs, bit de poids fort = 1) et <math><mo>[</mo><mn>0</mn><mo>;</mo><msup><mn>2</mn><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msup><mo>−</mo><mn>1</mn><mo>]</mo></math> (positifs, bit de poids fort = 0).</li>
@@ -664,7 +699,7 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
     <text x="210" y="35" class="hdr" text-anchor="middle">Complément à 2 sur 3 bits — Interprétation signée</text>
     <text x="50" y="60" class="hdr">N (décimal)</text><text x="120" y="60" class="hdr">Binaire</text><text x="190" y="60" class="hdr">C1,3</text><text x="260" y="60" class="hdr">C2,3</text><text x="330" y="60" class="hdr">Interprétation</text>
     <line x1="10" y1="68" x2="410" y2="68" stroke="#cbd5e1"/>
-    <g id="rows">
+    <g id="rows2">
       <text x="50" y="88" class="cell">0</text><text x="120" y="88" class="cell">000</text><text x="190" y="88" class="cell">111</text><text x="260" y="88" class="cell pos">000</text><text x="330" y="88" class="cell pos">0</text>
       <text x="50" y="106" class="cell">1</text><text x="120" y="106" class="cell">001</text><text x="190" y="106" class="cell">110</text><text x="260" y="106" class="cell pos">111</text><text x="330" y="106" class="cell pos">−1</text>
       <text x="50" y="124" class="cell">2</text><text x="120" y="124" class="cell">010</text><text x="190" y="124" class="cell">101</text><text x="260" y="124" class="cell pos">110</text><text x="330" y="124" class="cell pos">−2</text>
@@ -824,7 +859,7 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
   <svg viewBox="0 0 420 160" width="420" height="160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Structure IEEE 754 32 bits">
     <style>.box{font-family:monospace;font-size:11px;fill:#1e293b;}.lbl{font-size:10px;fill:#64748b;}</style>
     <rect x="10" y="10" width="400" height="140" fill="#f8fafc" stroke="#cbd5e1" rx="8"/>
-    <g id="bits">
+    <g id="bits1">
       <rect x="20" y="30" width="40" height="50" fill="#dbeafe" stroke="#3b82f6" rx="4"/>
       <text x="40" y="60" class="box" text-anchor="middle">s</text>
       <text x="40" y="95" class="lbl" text-anchor="middle">1 bit</text>
@@ -903,8 +938,8 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
     <li>Normalisé : <math><mn>1</mn><mo>.</mo><mn>111</mn><msub><mi>2</mi><mn>2</mn></msub><mo>×</mo><msup><mn>2</mn><mn>2</mn></msup></math></li>
     <li>Signe <math><mi>s</mi><mo>=</mo><mn>0</mn></math></li>
     <li>Exposant <math><mi>e</mi><mo>=</mo><mn>2</mn></math> → <math><mi>E</mi><mo>=</mo><mn>129</mn><mo>=</mo><mover><mn>10000001</mn><mn>2</mn></mover></math></li>
-    <li>Mantisse = <math><mn>111</mn></math> → <math><mover><mn>11100000000000000000000</mn><mn>23 bits</mn></mover></math></li>
-    <li>Résultat : <math><mn>0</mn><mover><mn>10000001</mn><mn>8 bits</mn></mover><mover><mn>11100000000000000000000</mn><mn>23 bits</mn></mover></math></li>
+    <li>Mantisse = <math><mn>111</mn></math> → <math><mover><mn>11100000000000000000000</mn><mtext>23 bits</mtext></mover></math></li>
+    <li>Résultat : <math><mn>0</mn><mover><mn>10000001</mn><mtext>8 bits</mtext></mover><mover><mn>11100000000000000000000</mn><mtext>23 bits</mtext></mover></math></li>
   </ol>
   <div class="formule"><math display="block"><mrow><mtext>IEEE&#x000A0;754</mtext><mo stretchy="false">&#x00028;</mo><mn>7.5</mn><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mn>0</mn><mspace width="0.278em" /><mn>10000001</mn><mspace width="0.278em" /><mn>11100000000000000000000</mn></mrow></math></div>
 </div>
@@ -926,7 +961,7 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
     <style>.box{font-family:monospace;font-size:11px;fill:#1e293b;}.lbl{font-size:10px;fill:#64748b;}</style>
     <rect x="10" y="10" width="400" height="140" fill="#f8fafc" stroke="#cbd5e1" rx="8"/>
     <!-- 32 bits boxes -->
-    <g id="bits">
+    <g id="bits2">
       <rect x="20" y="30" width="40" height="50" fill="#dbeafe" stroke="#3b82f6" rx="4"/>
       <text x="40" y="60" class="box" text-anchor="middle">s</text>
       <text x="40" y="95" class="lbl" text-anchor="middle">1 bit</text>
@@ -1232,7 +1267,7 @@ print(f"zéro = {zero:.6f}, f(zéro) = {f(zero):.2e}")</code></pre>
 
 <div class="card theo-def">
   <h3><span class="badge b-def">Définition</span>Dérivée avant (méthode de la limite)</h3>
-  <p>D'après la définition <math><mi>f</mi><mo>′</mo><mo>(</mo><mi>x</mi><mn>0</mn><mo>)</mo><mo>=</mo><mstyle><mfrac><mrow><mi>f</mi><mo>(</mo><mi>x</mi><mn>0</mn><mo>+</mo><mi>h</mi><mo>)</mo><mo>−</mo><mi>f</mi><mo>(</mo><mi>x</mi><mn>0</mn><mo>)</mo></mrow><mi>h</mi></mfrac></mstyle> avec </math><math><mi>h</mi><mo>→</mo><mn>0</mn></math>, on approxime :</p>
+  <p>D'après la définition <math><mi>f</mi><mo>′</mo><mo>(</mo><mi>x</mi><mn>0</mn><mo>)</mo><mo>=</mo><mstyle><mfrac><mrow><mi>f</mi><mo>(</mo><mi>x</mi><mn>0</mn><mo>+</mo><mi>h</mi><mo>)</mo><mo>−</mo><mi>f</mi><mo>(</mo><mi>x</mi><mn>0</mn><mo>)</mo></mrow><mi>h</mi></mfrac></mstyle><mtext> avec </mtext></math><math><mi>h</mi><mo>→</mo><mn>0</mn></math>, on approxime :</p>
   <div class="formule"><math display="block"><mrow><msup><mi>f</mi><mi>&#x02032;</mi></msup><mo stretchy="false">&#x00028;</mo><msub><mi>x</mi><mn>0</mn></msub><mo stretchy="false">&#x00029;</mo><mo>&#x02243;</mo><mfrac><mrow><mi>f</mi><mo stretchy="false">&#x00028;</mo><msub><mi>x</mi><mn>0</mn></msub><mo>&#x0002B;</mo><mi>h</mi><mo stretchy="false">&#x00029;</mo><mo>&#x02212;</mo><mi>f</mi><mo stretchy="false">&#x00028;</mo><msub><mi>x</mi><mn>0</mn></msub><mo stretchy="false">&#x00029;</mo></mrow><mrow><mi>h</mi></mrow></mfrac><mspace width="2em" /><mo stretchy="false">&#x00028;</mo><mi>h</mi><mo>&#x0003E;</mo><mn>0</mn><mo stretchy="false">&#x00029;</mo></mrow></math></div>
   <p>C'est une méthode d'<strong>ordre 1</strong> : l'erreur est proportionnelle à <math><mi>h</mi></math>.</p>
 </div>
@@ -1853,11 +1888,11 @@ C[1:-1, 1:-1] = 0</code></pre>
 
 <div class="card theo-def">
   <h3><span class="badge b-def">Définition</span>Décomposition de A</h3>
-  <p>Pour <math><mi>A</mi><mo>=</mo><mo>(</mo><msub><mi>a</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>)</mo> :</math> :</p>
+  <p>Pour <math><mi>A</mi><mo>=</mo><mo>(</mo><msub><mi>a</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>)</mo></math> :</p>
   <ul>
-    <li><math><mi>D</mi></math> = diagonale : <math><msub><mi>d</mi><mrow><mi>i</mi><mi>i</mi></mrow></msub><mo>=</mo><msub><mi>a</mi><mrow><mi>i</mi><mi>i</mi></mrow></msub></math>, <math><msub><mi>d</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>=</mo><mn>0</mn> pour </math><math><mi>i</mi><mo>≠</mo><mi>j</mi></math></li>
-    <li><math><mo>−</mo><mi>E</mi></math> = triangulaire inférieure stricte : <math><msub><mi>e</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>=</mo><msub><mi>a</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub> si </math><math><mi>i</mi><mo>></mo><mi>j</mi></math>, 0 sinon</li>
-    <li><math><mo>−</mo><mi>F</mi></math> = triangulaire supérieure stricte : <math><msub><mi>f</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>=</mo><msub><mi>a</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub> si </math><math><mi>i</mi><mo><</mo><mi>j</mi></math>, 0 sinon</li>
+    <li><math><mi>D</mi></math> = diagonale : <math><msub><mi>d</mi><mrow><mi>i</mi><mi>i</mi></mrow></msub><mo>=</mo><msub><mi>a</mi><mrow><mi>i</mi><mi>i</mi></mrow></msub></math>, <math><msub><mi>d</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>=</mo><mn>0</mn><mtext> pour </mtext></math><math><mi>i</mi><mo>≠</mo><mi>j</mi></math></li>
+    <li><math><mo>−</mo><mi>E</mi></math> = triangulaire inférieure stricte : <math><msub><mi>e</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>=</mo><msub><mi>a</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mtext> si </mtext></math><math><mi>i</mi><mo>></mo><mi>j</mi></math>, 0 sinon</li>
+    <li><math><mo>−</mo><mi>F</mi></math> = triangulaire supérieure stricte : <math><msub><mi>f</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>=</mo><msub><mi>a</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mtext> si </mtext></math><math><mi>i</mi><mo><</mo><mi>j</mi></math>, 0 sinon</li>
   </ul>
   <p>Alors <math><mi>A</mi><mo>=</mo><mi>D</mi><mo>−</mo><mi>E</mi><mo>−</mo><mi>F</mi></math>.</p>
 
@@ -2251,20 +2286,19 @@ img[rows > cols] = 0</code></pre>
 
 <div class="card exercise">
   <h3><span class="badge b-ex">Exercice 37</span>Annale type — Sujet complet (Synthèse S1–S14)</h3>
-  <p><strong>Énoncé.</strong> 1. Coder −87 en C2 sur 12 bits. 2. Coder 87.25 en IEEE 754. 3. Résoudre AX=B par Jacobi avec A tridiagonale (2 sur diag, −1 sur sous/sup-diag), B=(1,…,1)ᵀ. 4. Approcher ∫₀¹ e^(−x²)dx par Simpson n=10. 5. Résoudre y' = −2ty, y(0)=1 sur [0;2] par Euler h=0.1.</p>
+  <p><strong>Énoncé.</strong> 1. Coder −87 en C2 sur 12 bits. 2. Coder 87.25 en IEEE 754. 3. Résoudre AX=B par Jacobi avec A tridiagonale (2 sur diag, −1 sur sous/sup-diag), B=(1,…,1)ᵀ. 4. Approcher ∫₀¹ e<sup>−x²</sup>dx par Simpson n=10. 5. Résoudre y' = −2ty, y(0)=1 sur [0;2] par Euler h=0.1.</p>
   <div class="corr">
     <p class="corr-titre">Corrigé</p>
     <p><span class="etape">1.</span> 87 = 000001010111₂ (12 bits). C2 : 111110101000₂ + 1 = <strong>111110101001₂</strong>.</p>
     <p><span class="etape">2.</span> 87.25 = 1010111.01₂ = 1.01011101×2⁶. s=0, E=6+127=133=10000101₂, M=010111010…0 → <strong>0 10000101 01011101000000000000000</strong>.</p>
     <p><span class="etape">3.</span> A tridiagonale SDD (|2| > |−1|+|−1| = 2 ? Non, égalité ! Pas SDD stricte. Jacobi converge mais lentement). D=2I, J a 0.5 sur sous/sup-diag. ρ(J)=cos(π/(n+1))≈1 pour n=100. Très lent.</p>
-    <p><span class="etape">4.</span> Simpson n=10 : h=0.1. ∫₀¹ e^(−x²) ≈ 0.746824 (exact 0.74682413...). Erreur ~10⁻⁷.</p>
-    <p><span class="etape">5.</span> y' = −2ty, y(0)=1. Exact : y(t)=e^(−t²). Euler h=0.1 : y₁=1, y₂=0.98, y₃≈0.9412... y(2)≈e^(−4)≈0.0183. Euler approxime 0.017.</p>
+    <p><span class="etape">4.</span> Simpson n=10 : h=0.1. ∫₀¹ e<sup>−x²</sup> ≈ 0.746824 (exact 0.74682413...). Erreur ~10⁻⁷.</p>
+    <p><span class="etape">5.</span> y' = −2ty, y(0)=1. Exact : y(t)=e<sup>−t²</sup>. Euler h=0.1 : y₁=1, y₂=0.98, y₃≈0.9412... y(2)≈e<sup>−4</sup>≈0.0183. Euler approxime 0.017.</p>
     <p><strong>Réponse.</strong> Voir calculs détaillés.</p>
   </div>
 </div>
 
 <!-- SUITE : PARTIE III — SYNTHÈSE -->
-<div style="display:contents"><div style="display:contents"><div style="display:contents"><div style="display:contents"><div style="display:contents"><div style="display:contents"><div style="display:contents"><div style="display:contents"><div style="display:contents"><div style="display:contents"><div style="display:contents"><div style="display:contents"><div style="display:contents">
 
 
 
@@ -2274,7 +2308,7 @@ img[rows > cols] = 0</code></pre>
 
 <div class="card exercise">
   <h3><span class="badge b-ex">Exercice 30</span>Systeme Shadok — conversion generale (TD 01 facultatif)</h3>
-  <p><strong>Enonce.</strong> Le systeme Shadok utilise 4 mots : GA=0, BU=1, ZO=2, MEU=3 (base 4). Exemple : MEU ZO BU GA = 3210_4 = 216_10. Implementer bShadock_to_b10() et b10_to_bShadock().</p>
+  <p><strong>Enonce.</strong> Le systeme Shadok utilise 4 mots : GA=0, BU=1, ZO=2, MEU=3 (base 4). Exemple : MEU ZO BU GA = 3210<sub>4</sub> = 216<sub>10</sub>. Implementer bShadock_to_b10() et b10_to_bShadock().</p>
   <div class="corr">
     <p class="corr-titre">Corrige</p>
     <pre style="background:#f8fafc;padding:10px;border-radius:6px;font-size:12px;overflow:auto"><code>def bShadock_to_b10(n_bShadock: str) -> str:
@@ -2335,7 +2369,7 @@ print(bA_to_bB("CAFE", "0123456789ABCDEF", "0123456789")) # 51966</code></pre>
   <p><strong>Enonce.</strong> Rappeler la factorisation d'Horner. Implementer base10H(a, B) qui evalue la chaine a en base B sans utiliser de puissances.</p>
   <div class="corr">
     <p class="corr-titre">Corrige</p>
-    <p><span class="etape">1.</span> Factorisation : P(X) = a_n X^n + ... + a_1 X + a_0 = (...(a_n X + a_{n-1})X + ... + a_1)X + a_0.</p>
+    <p><span class="etape">1.</span> Factorisation : P(X) = a<sub>n</sub> X<sup>n</sup> + ... + a<sub>1</sub> X + a<sub>0</sub> = (...(a<sub>n</sub> X + a<sub>n-1</sub>)X + ... + a<sub>1</sub>)X + a<sub>0</sub>.</p>
     <p><span class="etape">2.</span> Implementation :</p>
     <pre style="background:#f8fafc;padding:10px;border-radius:6px;font-size:12px;overflow:auto"><code>def base10H(a: str, B: int) -> int:
     chiffres = "0123456789ABCDEF"
@@ -2355,10 +2389,10 @@ print(base10H("10000", 2))  # 16</code></pre>
   <p><strong>Enonce.</strong> Sur 8 bits : calculer 120 + 50 ; 120 - 50 ; -120 + 50 ; -120 - 50. Indiquer s'il y a overflow.</p>
   <div class="corr">
     <p class="corr-titre">Corrige</p>
-    <p><span class="etape">1.</span> 120 = 01111000_2, 50 = 00110010_2. 120+50 = 10101010_2 = -86 (overflow ! 120+50=170 > 127).</p>
-    <p><span class="etape">2.</span> 120-50 = 120 + (-50). -50 = C2(00110010) = 11001110_2. 01111000 + 11001110 = 101000110_2 -> 9 bits, retenue abandonnee -> 01000110_2 = 70 (OK).</p>
-    <p><span class="etape">3.</span> -120 = C2(01111000) = 10001000_2. -120+50 = 10001000 + 00110010 = 10111010_2 = -70 (OK, pas d'overflow, signes differents).</p>
-    <p><span class="etape">4.</span> -120-50 = 10001000 + 11001110 = 101010110_2 -> 01010110_2 = 86 (overflow ! -170 < -128).</p>
+    <p><span class="etape">1.</span> 120 = 01111000<sub>2</sub>, 50 = 00110010<sub>2</sub>. 120+50 = 10101010<sub>2</sub> = -86 (overflow ! 120+50=170 > 127).</p>
+    <p><span class="etape">2.</span> 120-50 = 120 + (-50). -50 = C2(00110010) = 11001110<sub>2</sub>. 01111000 + 11001110 = 101000110<sub>2</sub> -> 9 bits, retenue abandonnee -> 01000110<sub>2</sub> = 70 (OK).</p>
+    <p><span class="etape">3.</span> -120 = C2(01111000) = 10001000<sub>2</sub>. -120+50 = 10001000 + 00110010 = 10111010<sub>2</sub> = -70 (OK, pas d'overflow, signes differents).</p>
+    <p><span class="etape">4.</span> -120-50 = 10001000 + 11001110 = 101010110<sub>2</sub> -> 01010110<sub>2</sub> = 86 (overflow ! -170 < -128).</p>
     <p><strong>Reponse.</strong> 120+50: overflow ; 120-50: 70 ; -120+50: -70 ; -120-50: overflow.</p>
   </div>
 </div>
@@ -2382,21 +2416,21 @@ print(base10H("10000", 2))  # 16</code></pre>
 
 <div class="card exercise">
   <h3><span class="badge b-ex">Exercice 35</span>Dichotomie vs Newton — f(x) = cos(x) - x (TD 04)</h3>
-  <p><strong>Enonce.</strong> Approcher le zero de f(x)=cos(x)-x sur [0; 1] par dichotomie (epsilon=10^-6) et Newton (x0=0.5, epsilon=10^-6). Comparer le nombre d'iterations.</p>
+  <p><strong>Enonce.</strong> Approcher le zero de f(x)=cos(x)-x sur [0; 1] par dichotomie (epsilon=10<sup>-6</sup>) et Newton (x0=0.5, epsilon=10<sup>-6</sup>). Comparer le nombre d'iterations.</p>
   <div class="corr">
     <p class="corr-titre">Corrige</p>
-    <p><span class="etape">1.</span> Dichotomie : f(0)=1>0, f(1)=cos(1)-1<0. Iterations : ~log2(1/10^-6) ≈ 20 iterations.</p>
+    <p><span class="etape">1.</span> Dichotomie : f(0)=1>0, f(1)=cos(1)-1<0. Iterations : ~log2(1/10<sup>-6</sup>) ≈ 20 iterations.</p>
     <p><span class="etape">2.</span> Newton : f'(x) = -sin(x)-1. x0=0.5 -> x1 = 0.5 - (cos0.5-0.5)/(-sin0.5-1) ≈ 0.755 ; x2 ≈ 0.7391 ; x3 ≈ 0.739085. Convergence en ~4 iterations (ordre 2).</p>
     <p><strong>Reponse.</strong> Dichotomie ~20 iterations, Newton ~4 iterations. Newton est 5x plus rapide ici.</p>
   </div>
 </div>
 
 <div class="card exercise">
-  <h3><span class="badge b-ex">Exercice 36</span>Secante sur f(x) = x^3 - 2 (TD 04)</h3>
-  <p><strong>Enonce.</strong> Approcher cbrt(2) par la methode de la secante avec x0=1, x1=2, epsilon=10^-6.</p>
+  <h3><span class="badge b-ex">Exercice 36</span>Secante sur f(x) = x<sup>3</sup> - 2 (TD 04)</h3>
+  <p><strong>Enonce.</strong> Approcher cbrt(2) par la methode de la secante avec x0=1, x1=2, epsilon=10<sup>-6</sup>.</p>
   <div class="corr">
     <p class="corr-titre">Corrige</p>
-    <p><span class="etape">1.</span> f(x)=x^3-2. x2 = 2 - 6*(2-1)/(6-(-1)) = 2 - 6/7 = 8/7 ≈ 1.1429.</p>
+    <p><span class="etape">1.</span> f(x)=x<sup>3</sup>-2. x2 = 2 - 6*(2-1)/(6-(-1)) = 2 - 6/7 = 8/7 ≈ 1.1429.</p>
     <p><span class="etape">2.</span> x3 = x2 - f(x2)(x2-x1)/(f(x2)-f(x1)) ≈ 1.260.</p>
     <p><span class="etape">3.</span> Convergence vers 1.259921... en ~7 iterations (ordre ~1.618).</p>
     <p><strong>Reponse.</strong> cbrt(2) ≈ 1.259921 apres 7 iterations.</p>
@@ -2405,14 +2439,14 @@ print(base10H("10000", 2))  # 16</code></pre>
 
 <div class="card exercise">
   <h3><span class="badge b-ex">Exercice 37</span>Annale type — Sujet complet (Synthese S1-S14)</h3>
-  <p><strong>Enonce.</strong> 1. Coder -87 en C2 sur 12 bits. 2. Coder 87.25 en IEEE 754. 3. Resoudre AX=B par Jacobi avec A tridiagonale (2 sur diag, -1 sur sous/sup-diag), B=(1,...,1)^T. 4. Approcher int_0^1 e^(-x^2)dx par Simpson n=10. 5. Resoudre y' = -2ty, y(0)=1 sur [0;2] par Euler h=0.1.</p>
+  <p><strong>Enonce.</strong> 1. Coder -87 en C2 sur 12 bits. 2. Coder 87.25 en IEEE 754. 3. Resoudre AX=B par Jacobi avec A tridiagonale (2 sur diag, -1 sur sous/sup-diag), B=(1,...,1)<sup>T</sup>. 4. Approcher ∫<sub>0</sub><sup>1</sup> e<sup>−x²</sup> dx par Simpson n=10. 5. Resoudre y' = -2ty, y(0)=1 sur [0;2] par Euler h=0.1.</p>
   <div class="corr">
     <p class="corr-titre">Corrige</p>
-    <p><span class="etape">1.</span> 87 = 000001010111_2 (12 bits). C2 : 111110101000_2 + 1 = <strong>111110101001_2</strong>.</p>
-    <p><span class="etape">2.</span> 87.25 = 1010111.01_2 = 1.01011101*2^6. s=0, E=6+127=133=10000101_2, M=010111010...0 -> <strong>0 10000101 01011101000000000000000</strong>.</p>
+    <p><span class="etape">1.</span> 87 = 000001010111<sub>2</sub> (12 bits). C2 : 111110101000<sub>2</sub> + 1 = <strong>111110101001<sub>2</sub></strong>.</p>
+    <p><span class="etape">2.</span> 87.25 = 1010111.01<sub>2</sub> = 1.01011101*2<sup>6</sup>. s=0, E=6+127=133=10000101<sub>2</sub>, M=010111010...0 -> <strong>0 10000101 01011101000000000000000</strong>.</p>
     <p><span class="etape">3.</span> A tridiagonale SDD (|2| > |-1|+|-1| = 2 ? Non, egalite ! Pas SDD stricte. Jacobi converge mais lentement). D=2I, J a 0.5 sur sous/sup-diag. rho(J)=cos(pi/(n+1))≈1 pour n=100. Tres lent.</p>
-    <p><span class="etape">4.</span> Simpson n=10 : h=0.1. int_0^1 e^(-x^2) ≈ 0.746824 (exact 0.74682413...). Erreur ~10^-7.</p>
-    <p><span class="etape">5.</span> y' = -2ty, y(0)=1. Exact : y(t)=e^(-t^2). Euler h=0.1 : y1=1, y2=0.98, y3≈0.9412... y(2)≈e^(-4)≈0.0183. Euler approxime 0.017.</p>
+    <p><span class="etape">4.</span> Simpson n=10 : h=0.1. ∫<sub>0</sub><sup>1</sup> e<sup>−x²</sup> ≈ 0.746824 (exact 0.74682413...). Erreur ~10<sup>-7</sup>.</p>
+    <p><span class="etape">5.</span> y' = -2ty, y(0)=1. Exact : y(t)=e<sup>−t²</sup>. Euler h=0.1 : y1=1, y2=0.98, y3≈0.9412... y(2)≈e<sup>−4</sup>≈0.0183. Euler approxime 0.017.</p>
     <p><strong>Reponse.</strong> Voir calculs detailles.</p>
   </div>
 </div>
@@ -2496,51 +2530,51 @@ print(base10H("10000", 2))  # 16</code></pre>
 <h3 class="sous-section" id="synth-2">16.2 Pièges classiques et réflexes</h3>
 
 <div class="card tip-ce">
-  <h3><span class="badge b-tip">Piège 1</span>Base 10 → base B : lire les restes <strong>dans le sens inverse</strong> (du dernier au premier).</div>
+  <h3><span class="badge b-tip">Piège 1</span>Base 10 → base B : lire les restes <strong>dans le sens inverse</strong> (du dernier au premier).</h3>
 </div>
 
 <div class="card tip-ce">
-  <h3><span class="badge b-tip">Piège 2</span>Complément à 2 : la retenue sortante est <strong>abandonnée</strong>. Overflow signé ≠ retenue sortante.</div>
+  <h3><span class="badge b-tip">Piège 2</span>Complément à 2 : la retenue sortante est <strong>abandonnée</strong>. Overflow signé ≠ retenue sortante.</h3>
 </div>
 
 <div class="card tip-ce">
-  <h3><span class="badge b-tip">Piège 3</span>IEEE 754 : l'exposant stocké E est en <strong>excès-127</strong> (E = e + 127). La mantisse ne stocke <strong>pas</strong> le 1 initial (implicite).</div>
+  <h3><span class="badge b-tip">Piège 3</span>IEEE 754 : l'exposant stocké E est en <strong>excès-127</strong> (E = e + 127). La mantisse ne stocke <strong>pas</strong> le 1 initial (implicite).</h3>
 </div>
 
 <div class="card tip-ce">
-  <h3><span class="badge b-tip">Piège 4</span>Dichotomie : il faut <strong>f(a)f(b) ≤ 0</strong> au départ. Si f(a)f(m) > 0, c'est a qui bouge (pas b).</div>
+  <h3><span class="badge b-tip">Piège 4</span>Dichotomie : il faut <strong>f(a)f(b) ≤ 0</strong> au départ. Si f(a)f(m) > 0, c'est a qui bouge (pas b).</h3>
 </div>
 
 <div class="card tip-ce">
-  <h3><span class="badge b-tip">Piège 5</span>Newton : peut diverger si x₀ mal choisi ou f'(xₖ)=0. Toujours mettre un <strong>max iterations</strong>.</div>
+  <h3><span class="badge b-tip">Piège 5</span>Newton : peut diverger si x₀ mal choisi ou f'(xₖ)=0. Toujours mettre un <strong>max iterations</strong>.</h3>
 </div>
 
 <div class="card tip-ce">
-  <h3><span class="badge b-tip">Piège 6</span>Dérivation : h trop petit → erreurs d'arrondi (annulation). h optimal ≈ √ε_machine ≈ 10⁻⁸.</div>
+  <h3><span class="badge b-tip">Piège 6</span>Dérivation : h trop petit → erreurs d'arrondi (annulation). h optimal ≈ √ε<sub>machine</sub> ≈ 10⁻⁸.</h3>
 </div>
 
 <div class="card tip-ce">
-  <h3><span class="badge b-tip">Piège 7</span>Interpolation : les abscisses xᵢ doivent être <strong>deux à deux distinctes</strong> (sinon matrice de Vandermonde singulière).</div>
+  <h3><span class="badge b-tip">Piège 7</span>Interpolation : les abscisses xᵢ doivent être <strong>deux à deux distinctes</strong> (sinon matrice de Vandermonde singulière).</h3>
 </div>
 
 <div class="card tip-ce">
-  <h3><span class="badge b-tip">Piège 8</span>Régression : le système normal XᵀX peut être mal conditionné. Préférer <code>np.linalg.lstsq</code>.</div>
+  <h3><span class="badge b-tip">Piège 8</span>Régression : le système normal XᵀX peut être mal conditionné. Préférer <code>np.linalg.lstsq</code>.</h3>
 </div>
 
 <div class="card tip-ce">
-  <h3><span class="badge b-tip">Piège 9</span>Intégration : Simpson nécessite n <strong>pair</strong> (nb d'intervalles pairs).</div>
+  <h3><span class="badge b-tip">Piège 9</span>Intégration : Simpson nécessite n <strong>pair</strong> (nb d'intervalles pairs).</h3>
 </div>
 
 <div class="card tip-ce">
-  <h3><span class="badge b-tip">Piège 10</span>Euler explicite sur y' = λy (λ<0) : instable si h > 2/|λ|. Utiliser Euler implicite ou symplectique pour la stabilité.</div>
+  <h3><span class="badge b-tip">Piège 10</span>Euler explicite sur y' = λy (λ<0) : instable si h > 2/|λ|. Utiliser Euler implicite ou symplectique pour la stabilité.</h3>
 </div>
 
 <div class="card tip-ce">
-  <h3><span class="badge b-tip">Piège 11</span>Jacobi : convergence <strong>seulement si A à diagonale strictement dominante</strong> (sinon non garanti). Gauss-Seidel converge plus vite.</div>
+  <h3><span class="badge b-tip">Piège 11</span>Jacobi : convergence <strong>seulement si A à diagonale strictement dominante</strong> (sinon non garanti). Gauss-Seidel converge plus vite.</h3>
 </div>
 
 <div class="card tip-ce">
-  <h3><span class="badge b-tip">Piège 12</span>EDO ordre 2 → système d'ordre 1 : poser Y = (y, y') correctement. Vérifier les dimensions.</div>
+  <h3><span class="badge b-tip">Piège 12</span>EDO ordre 2 → système d'ordre 1 : poser Y = (y, y') correctement. Vérifier les dimensions.</h3>
 </div>
 
 <h3 class="sous-section" id="synth-3">16.3 Check-list avant l'examen</h3>
@@ -2561,8 +2595,6 @@ print(base10H("10000", 2))  # 16</code></pre>
   Fiche de révision IAN (Introduction à l'analyse numérique) — IngéSpé S1 2026–2027 — 100 % hors-ligne
 </footer>
 
-</div>
-<title>Introduction à l'analyse numérique (IAN) — Fiche de révision (suite)</title>
 <!-- Début de la Partie II : Exercices corrigés -->
 
 <h2 class="section" id="ex1">Exercices S1 — Systèmes de numération</h2>
@@ -2632,9 +2664,9 @@ print(base10H("10000", 2))  # 16</code></pre>
   <p><strong>Énoncé.</strong> Donner les compléments à 1 sur 8 bits de <math><mover><mn>10101110</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub></math>, <math><mover><mn>00011100</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub></math>, <math><mover><mn>00110110</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub></math>.</p>
   <div class="corr">
     <p class="corr-titre">Corrigé</p>
-    <p><span class="etape">1.</span> <math><mover><mn>10101110</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub> → inversion des bits → </math><math><mover><mn>01010001</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub></math>.</p>
-    <p><span class="etape">2.</span> <math><mover><mn>00011100</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub> → </math><math><mover><mn>11100011</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub></math>.</p>
-    <p><span class="etape">3.</span> <math><mover><mn>00110110</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub> → </math><math><mover><mn>11001001</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub></math>.</p>
+    <p><span class="etape">1.</span> <math><mover><mn>10101110</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext> → inversion des bits → </mtext></math><math><mover><mn>01010001</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub></math>.</p>
+    <p><span class="etape">2.</span> <math><mover><mn>00011100</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext> → </mtext></math><math><mover><mn>11100011</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub></math>.</p>
+    <p><span class="etape">3.</span> <math><mover><mn>00110110</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext> → </mtext></math><math><mover><mn>11001001</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub></math>.</p>
     <p><strong>Réponse.</strong> <math><mover><mn>01010001</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub></math>, <math><mover><mn>11100011</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub></math>, <math><mover><mn>11001001</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub></math>.</p>
   </div>
 </div>
@@ -2644,9 +2676,9 @@ print(base10H("10000", 2))  # 16</code></pre>
   <p><strong>Énoncé.</strong> Donner les compléments à 1 sur 8 bits de 19, 42 et 103.</p>
   <div class="corr">
     <p class="corr-titre">Corrigé</p>
-    <p><span class="etape">1.</span> <math><mn>19</mn><mo>=</mo><mover><mn>00010011</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub> → C1 = </math><math><mover><mn>11101100</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mo>=</mo><mn>236</mn></math></p>
-    <p><span class="etape">2.</span> <math><mn>42</mn><mo>=</mo><mover><mn>00101010</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub> → C1 = </math><math><mover><mn>11010101</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mo>=</mo><mn>213</mn></math></p>
-    <p><span class="etape">3.</span> <math><mn>103</mn><mo>=</mo><mover><mn>01100111</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub> → C1 = </math><math><mover><mn>10011000</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mo>=</mo><mn>152</mn></math></p>
+    <p><span class="etape">1.</span> <math><mn>19</mn><mo>=</mo><mover><mn>00010011</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext> → C1 = </mtext></math><math><mover><mn>11101100</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mo>=</mo><mn>236</mn></math></p>
+    <p><span class="etape">2.</span> <math><mn>42</mn><mo>=</mo><mover><mn>00101010</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext> → C1 = </mtext></math><math><mover><mn>11010101</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mo>=</mo><mn>213</mn></math></p>
+    <p><span class="etape">3.</span> <math><mn>103</mn><mo>=</mo><mover><mn>01100111</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext> → C1 = </mtext></math><math><mover><mn>10011000</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mo>=</mo><mn>152</mn></math></p>
     <p><strong>Réponse.</strong> 236, 213, 152.</p>
   </div>
 </div>
@@ -2656,9 +2688,9 @@ print(base10H("10000", 2))  # 16</code></pre>
   <p><strong>Énoncé.</strong> Donner les compléments à 2 sur 6 bits de <math><mover><mn>101011</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub></math>, <math><mover><mn>011101</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub></math>, <math><mover><mn>010101</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub></math>. Exprimer en complément à 2 sur 4 bits : −4, −6, 5. Intervalle d'entiers sur 6 bits et <math><mi>n</mi></math> bits.</p>
   <div class="corr">
     <p class="corr-titre">Corrigé</p>
-    <p><span class="etape">1.</span> C2(<math><mover><mn>101011</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub>) = C1(</math><math><mover><mn>101011</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub>) + 1 = </math><math><mover><mn>010100</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub> + 1 = </math><math><mover><mn>010101</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub></math>.</p>
-    <p><span class="etape">2.</span> C2(<math><mover><mn>011101</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub>) = </math><math><mover><mn>100010</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub> + 1 = </math><math><mover><mn>100011</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub></math>.</p>
-    <p><span class="etape">3.</span> C2(<math><mover><mn>010101</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub>) = </math><math><mover><mn>101010</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub> + 1 = </math><math><mover><mn>101011</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub></math>.</p>
+    <p><span class="etape">1.</span> C2(<math><mover><mn>101011</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext>) = C1(</mtext></math><math><mover><mn>101011</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext>) + 1 = </mtext></math><math><mover><mn>010100</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext> + 1 = </mtext></math><math><mover><mn>010101</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub></math>.</p>
+    <p><span class="etape">2.</span> C2(<math><mover><mn>011101</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext>) = </mtext></math><math><mover><mn>100010</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext> + 1 = </mtext></math><math><mover><mn>100011</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub></math>.</p>
+    <p><span class="etape">3.</span> C2(<math><mover><mn>010101</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext>) = </mtext></math><math><mover><mn>101010</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext> + 1 = </mtext></math><math><mover><mn>101011</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub></math>.</p>
     <p><span class="etape">4.</span> −4 = <math><mover><mn>1100</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub></math>, −6 = <math><mover><mn>1010</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub></math>, 5 = <math><mover><mn>0101</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub></math>.</p>
     <p><span class="etape">5.</span> 6 bits : <math><mo>[</mo><mo>−</mo><msup><mn>2</mn><mn>5</mn></msup><mo>;</mo><msup><mn>2</mn><mn>5</mn></msup><mo>−</mo><mn>1</mn><mo>]</mo><mo>=</mo><mo>[</mo><mo>−</mo><mn>32</mn><mo>;</mo><mn>31</mn><mo>]</mo></math>. <math><mi>n</mi></math> bits : <math><mo>[</mo><mo>−</mo><msup><mn>2</mn><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msup><mo>;</mo><msup><mn>2</mn><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msup><mo>−</mo><mn>1</mn><mo>]</mo></math>.</p>
     <p><strong>Réponse.</strong> Voir calculs.</p>
@@ -2670,9 +2702,9 @@ print(base10H("10000", 2))  # 16</code></pre>
   <p><strong>Énoncé.</strong> Additionner <math><mover><mn>0011</mn><mo>¯</mo></mover><msub><mo>+</mo><mover><mn>1100</mn><mo>¯</mo></mover></msub></math> (complément à 2). Soustraire <math><mover><mn>0010</mn><mo>¯</mo></mover><msub><mo>−</mo><mover><mn>0110</mn><mo>¯</mo></mover></msub></math>. Tester la parité d'un nombre binaire.</p>
   <div class="corr">
     <p class="corr-titre">Corrigé</p>
-    <p><span class="etape">1.</span> <math><mover><mn>0011</mn><mo>¯</mo></mover><msub><mo>+</mo><mover><mn>1100</mn><mo>¯</mo></mover><mo>=</mo><mover><mn>1111</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mo>=</mo><mo>−</mo><mover><mn>0001</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mo>=</mo><mo>−</mo><mn>1</mn>.</msub></math>.</p>
-    <p><span class="etape">2.</span> Méthode 1 : opposé de <math><mover><mn>0110</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub> = C2 = </math><math><mover><mn>1001</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mo>+</mo><mn>1</mn><mo>=</mo><mover><mn>1010</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub>. </math><math><mover><mn>0010</mn><mo>¯</mo></mover><msub><mo>+</mo><mover><mn>1010</mn><mo>¯</mo></mover><mo>=</mo><mover><mn>1100</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mo>=</mo><mo>−</mo><mn>4</mn>.</msub></math>.</p>
-    <p><span class="etape">3.</span> Méthode 2 : pose <math><mover><mn>0010</mn><mo>¯</mo></mover><mo>−</mo><mover><mn>0110</mn><mo>¯</mo></mover><mo>=</mo><mover><mn>1100</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub> (ret. sortante abandonnée).</math> (ret. sortante abandonnée).</p>
+    <p><span class="etape">1.</span> <math><mover><mn>0011</mn><mo>¯</mo></mover><msub><mo>+</mo><mover><mn>1100</mn><mo>¯</mo></mover><mo>=</mo><mover><mn>1111</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mo>=</mo><mo>−</mo><mover><mn>0001</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mo>=</mo><mo>−</mo><mn>1</mn><mtext>.</mtext></msub></math>.</p>
+    <p><span class="etape">2.</span> Méthode 1 : opposé de <math><mover><mn>0110</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext> = C2 = </mtext></math><math><mover><mn>1001</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mo>+</mo><mn>1</mn><mo>=</mo><mover><mn>1010</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext>. </mtext></math><math><mover><mn>0010</mn><mo>¯</mo></mover><msub><mo>+</mo><mover><mn>1010</mn><mo>¯</mo></mover><mo>=</mo><mover><mn>1100</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mo>=</mo><mo>−</mo><mn>4</mn><mtext>.</mtext></msub></math>.</p>
+    <p><span class="etape">3.</span> Méthode 2 : pose <math><mover><mn>0010</mn><mo>¯</mo></mover><mo>−</mo><mover><mn>0110</mn><mo>¯</mo></mover><mo>=</mo><mover><mn>1100</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext> (ret. sortante abandonnée).</mtext></math></p>
     <p><span class="etape">4.</span> Test de parité : un nombre <math><mi>A</mi></math> de <math><mi>n</mi></math> bits est pair si son bit de poids faible <math><msub><mi>a</mi><mn>0</mn></msub><mo>=</mo><mn>0</mn></math>.</p>
     <p><strong>Réponse.</strong> Somme = −1, Soustraction = −4, Pair si LSB = 0.</p>
   </div>
@@ -2683,12 +2715,12 @@ print(base10H("10000", 2))  # 16</code></pre>
   <p><strong>Énoncé.</strong> Quels entiers relatifs représentent : <math><mover><mn>10001101</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub></math>, <math><mover><mn>01010100</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub></math>, <math><mover><mn>01111100</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub></math>, <math><mover><mn>01111001</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub></math>, <math><mover><mn>10010001</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub></math>, <math><mover><mn>10100101</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub></math> ?</p>
   <div class="corr">
     <p class="corr-titre">Corrigé</p>
-    <p><span class="etape">1.</span> <math><mover><mn>10001101</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub> → C2 = </math><math><mover><mn>01110010</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub> + 1 = </math><math><mover><mn>01110011</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub> = 115 → −115.</math> = 115 → −115.</p>
-    <p><span class="etape">2.</span> <math><mover><mn>01010100</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub> = 84.</math> = 84.</p>
-    <p><span class="etape">3.</span> <math><mover><mn>01111100</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub> = 124.</math> = 124.</p>
-    <p><span class="etape">4.</span> <math><mover><mn>01111001</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub> = 121.</math> = 121.</p>
-    <p><span class="etape">5.</span> <math><mover><mn>10010001</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub> → C2 = </math><math><mover><mn>01101110</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub> + 1 = </math><math><mover><mn>01101111</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub> = 111 → −111.</math> = 111 → −111.</p>
-    <p><span class="etape">6.</span> <math><mover><mn>10100101</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub> → C2 = </math><math><mover><mn>01011010</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub> + 1 = </math><math><mover><mn>01011011</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub> = 91 → −91.</math> = 91 → −91.</p>
+    <p><span class="etape">1.</span> <math><mover><mn>10001101</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext> → C2 = </mtext></math><math><mover><mn>01110010</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext> + 1 = </mtext></math><math><mover><mn>01110011</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext> = 115 → −115.</mtext></math></p>
+    <p><span class="etape">2.</span> <math><mover><mn>01010100</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext> = 84.</mtext></math></p>
+    <p><span class="etape">3.</span> <math><mover><mn>01111100</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext> = 124.</mtext></math></p>
+    <p><span class="etape">4.</span> <math><mover><mn>01111001</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext> = 121.</mtext></math></p>
+    <p><span class="etape">5.</span> <math><mover><mn>10010001</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext> → C2 = </mtext></math><math><mover><mn>01101110</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext> + 1 = </mtext></math><math><mover><mn>01101111</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext> = 111 → −111.</mtext></math></p>
+    <p><span class="etape">6.</span> <math><mover><mn>10100101</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext> → C2 = </mtext></math><math><mover><mn>01011010</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext> + 1 = </mtext></math><math><mover><mn>01011011</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext> = 91 → −91.</mtext></math></p>
     <p><strong>Réponse.</strong> −115, 84, 124, 121, −111, −91.</p>
   </div>
 </div>
@@ -2748,7 +2780,7 @@ print(base10H("10000", 2))  # 16</code></pre>
 <h2 class="section" id="ex4">Exercices S4 — Zéros de fonctions</h2>
 
 <div class="card exercise" id="ex4-1">
-  <h3><span class="badge b-ex">Exercice 4.1</span>Dichotomie sur <math><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>5</mn><mi>x</mi><mo>−</mo><mn>4</mn></math></p>
+  <h3><span class="badge b-ex">Exercice 4.1</span>Dichotomie sur <math><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>5</mn><mi>x</mi><mo>−</mo><mn>4</mn></math></h3>
   <p><strong>Énoncé.</strong> Implémenter la dichotomie pour trouver une racine de <math><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>5</mn><mi>x</mi><mo>−</mo><mn>4</mn></math> sur <math><mo>[</mo><mn>0</mn><mo>;</mo><mn>10</mn><mo>]</mo></math> avec précision <math><mi>p</mi><mo>=</mo><mn>10</mn><msup><mo>−</mo><mn>4</mn></msup></math>.</p>
   <div class="corr">
     <p class="corr-titre">Corrigé détaillé</p>
@@ -2760,7 +2792,7 @@ print(base10H("10000", 2))  # 16</code></pre>
 </div>
 
 <div class="card exercise" id="ex4-2">
-  <h3><span class="badge b-ex">Exercice 4.2</span>Méthode de Newton sur <math><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>5</mn><mi>x</mi><mo>−</mo><mn>4</mn></math></p>
+  <h3><span class="badge b-ex">Exercice 4.2</span>Méthode de Newton sur <math><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>5</mn><mi>x</mi><mo>−</mo><mn>4</mn></math></h3>
   <p><strong>Énoncé.</strong> Appliquer Newton avec <math><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>5</mn><mi>x</mi><mo>−</mo><mn>4</mn></math>, <math><mi>f</mi><mo>'</mo><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>2</mn><mi>x</mi><mo>−</mo><mn>5</mn></math>, <math><msub><mi>x</mi><mn>0</mn></msub><mo>=</mo><mn>0</mn></math>, précision <math><mn>10</mn><msup><mo>−</mo><mn>4</mn></msup></math>.</p>
   <div class="corr">
     <p class="corr-titre">Corrigé</p>
@@ -2776,7 +2808,7 @@ print(base10H("10000", 2))  # 16</code></pre>
   <p><strong>Énoncé.</strong> Pour <math><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>2</mn></math> sur <math><mo>[</mo><mn>1</mn><mo>;</mo><mn>2</mn><mo>]</mo></math>, combien d'itérations pour atteindre <math><mi>ε</mi><mo>=</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>6</mn></mrow></msup></math> avec chaque méthode ?</p>
   <div class="corr">
     <p class="corr-titre">Corrigé</p>
-    <p><span class="etape">1.</span> Dichotomie : <math><mi>b</mi><mo>−</mo><mi>a</mi><mo>=</mo><mn>1</mn></math>, besoin <math><mn>2</mn><msup><mo>−</mo><mi>n</mi></msup><mo>&lt;</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>6</mn></mrow></msup></math> ⇒ <math><mi>n</mi><mo>&gt;</mo><msup><mn>2</mn><mi>n</mi></msup><mo>&gt;</mo><msup><mn>10</mn><mn>6</mn></msup> ⇒ <mi>n</mi><mo>≈</mo><mn>20</mn></math> itérations.</p>
+    <p><span class="etape">1.</span> Dichotomie : <math><mi>b</mi><mo>−</mo><mi>a</mi><mo>=</mo><mn>1</mn></math>, besoin <math><mn>2</mn><msup><mo>−</mo><mi>n</mi></msup><mo>&lt;</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>6</mn></mrow></msup></math> ⇒ <math><mi>n</mi><mo>&gt;</mo><msup><mn>2</mn><mi>n</mi></msup><mo>&gt;</mo><msup><mn>10</mn><mn>6</mn></msup><mtext> ⇒ </mtext><mi>n</mi><mo>≈</mo><mn>20</mn></math> itérations.</p>
     <p><span class="etape">2.</span> Newton : convergence quadratique, <math><msub><mi>x</mi><mn>0</mn></msub><mo>=</mo><mn>1</mn></math> → <math><msub><mi>x</mi><mn>1</mn></msub><mo>=</mo><mn>1,5</mn></math>, <math><msub><mi>x</mi><mn>2</mn></msub><mo>≈</mo><mn>1,4167</mn></math>, <math><msub><mi>x</mi><mn>3</mn></msub><mo>≈</mo><mn>1,414215</mn></math>, <math><msub><mi>x</mi><mn>4</mn></msub><mo>≈</mo><mn>1,41421356</mn></math> → 4 itérations.</p>
     <p><strong>Réponse.</strong> Dichotomie : ~20 itérations, Newton : 4 itérations.</p>
   </div>
@@ -2785,11 +2817,11 @@ print(base10H("10000", 2))  # 16</code></pre>
 <h2 class="section" id="ex5">Exercices S5 — Dérivation numérique</h2>
 
 <div class="card exercise" id="ex5-1">
-  <h3><span class="badge b-ex">Exercice 5.1</span>Dérivée de <math><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mfrac><mi>ln</mi><mo>(</mo><mi>x</mi><mo>)</mo><msup><mi>x</mi><mn>2</mn></msup></mfrac> en </math><math><mi>x</mi><mo>=</mo><mn>10</mn></math></p>
+  <h3><span class="badge b-ex">Exercice 5.1</span>Dérivée de <math><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mfrac><mi>ln</mi><mo>(</mo><mi>x</mi><mo>)</mo><msup><mi>x</mi><mn>2</mn></msup></mfrac><mtext> en </mtext></math><math><mi>x</mi><mo>=</mo><mn>10</mn></math></h3>
   <p><strong>Énoncé.</strong> Approximer <math><mi>f</mi><mo>'</mo><mo>(</mo><mn>10</mn><mo>)</mo></math> par la méthode de la limite (<math><mi>h</mi><mo>=</mo><mn>0,125</mn></math>) et la méthode centrée. Calculer l'erreur exacte.</p>
   <div class="corr">
     <p class="corr-titre">Corrigé</p>
-    <p><span class="etape">1.</span> Dérivée exacte : <math><mi>f</mi><mo>'</mo><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>1</mn><mo>−</mo><mn>2</mn><mi>ln</mi><mo>(</mo><mi>x</mi><mo>)</mo></mrow><msup><mi>x</mi><mn>3</mn></msup></mfrac> ⇒ </math><math><mi>f</mi><mo>'</mo><mo>(</mo><mn>10</mn><mo>)</mo><mo>≈</mo><mo>−</mo><mn>0,0042</mn></math>.</p>
+    <p><span class="etape">1.</span> Dérivée exacte : <math><mi>f</mi><mo>'</mo><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mfrac><mrow><mn>1</mn><mo>−</mo><mn>2</mn><mi>ln</mi><mo>(</mo><mi>x</mi><mo>)</mo></mrow><msup><mi>x</mi><mn>3</mn></msup></mfrac><mtext> ⇒ </mtext></math><math><mi>f</mi><mo>'</mo><mo>(</mo><mn>10</mn><mo>)</mo><mo>≈</mo><mo>−</mo><mn>0,0042</mn></math>.</p>
     <p><span class="etape">2.</span> Méthode limite : <math><mfrac><mrow><mi>f</mi><mo>(</mo><mn>10,125</mn><mo>)</mo><mo>−</mo><mi>f</mi><mo>(</mo><mn>10</mn><mo>)</mo></mrow><mn>0,125</mn></mfrac></math> ≈ <math><mo>−</mo><mn>0,0048</mn></math>.</p>
     <p><span class="etape">3.</span> Méthode centrée : <math><mfrac><mrow><mi>f</mi><mo>(</mo><mn>10,125</mn><mo>)</mo><mo>−</mo><mi>f</mi><mo>(</mo><mn>9,875</mn><mo>)</mo></mrow><mn>0,25</mn></mfrac></math> ≈ <math><mo>−</mo><mn>0,0042</mn></math>.</p>
     <p><span class="etape">4.</span> Erreur limite ≈ 6×10⁻⁴, erreur centrée ≈ 2×10⁻⁶ (100× meilleure).</p>
@@ -2819,7 +2851,7 @@ print(base10H("10000", 2))  # 16</code></pre>
     <p><span class="etape">1.</span> <math><mi>A</mi></math> décale les lignes vers le bas (permutation cyclique).</p>
     <p><span class="etape">2.</span> <math><msup><mi>A</mi><mn>5</mn></msup><mo>=</mo><mi>I</mi></math> (identité) après 5 décalages.</p>
     <p><span class="etape">3.</span> <math><msup><mi>A</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo>=</mo><msup><mi>A</mi><mn>4</mn></msup></math> (puisque <math><mi>A</mi><msup><mi>A</mi><mn>4</mn></msup><mo>=</mo><msup><mi>A</mi><mn>5</mn></msup><mo>=</mo><mi>I</mi></math>).</p>
-    <p><span class="etape">4.</span> <math><msup><mi>A</mi><mi>p</mi></msup><mo>=</mo><msup><mi>A</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup> ⇔ </math><math><mi>p</mi><mo>=</mo><mn>4</mn></math> (car <math><msup><mi>A</mi><mn>4</mn></msup><mo>=</mo><msup><mi>A</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></math>).</p>
+    <p><span class="etape">4.</span> <math><msup><mi>A</mi><mi>p</mi></msup><mo>=</mo><msup><mi>A</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mtext> ⇔ </mtext></math><math><mi>p</mi><mo>=</mo><mn>4</mn></math> (car <math><msup><mi>A</mi><mn>4</mn></msup><mo>=</mo><msup><mi>A</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></math>).</p>
     <p><strong>Réponse.</strong> <math><msup><mi>A</mi><mn>5</mn></msup><mo>=</mo><mi>I</mi></math>, <math><msup><mi>A</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mo>=</mo><msup><mi>A</mi><mn>4</mn></msup></math>, <math><mi>p</mi><mo>=</mo><mn>4</mn></math>.</p>
   </div>
 </div>
@@ -2843,7 +2875,7 @@ print(X)  # [2. 1.]
 <h2 class="section" id="ex7">Exercices S7 — Interpolation de Lagrange</h2>
 
 <div class="card exercise" id="ex7-1">
-  <h3><span class="badge b-ex">Exercice 7.1</span>Polynômes de Lagrange pour <math><mi>x</mi><mn>0</mn><mo>=</mo><mn>1</mn></math>, <math><mi>x</mi><mn>1</mn><mo>=</mo><mn>2</mn></math>, <math><mi>x</mi><mn>2</mn><mo>=</mo><mn>3</mn></math></p>
+  <h3><span class="badge b-ex">Exercice 7.1</span>Polynômes de Lagrange pour <math><mi>x</mi><mn>0</mn><mo>=</mo><mn>1</mn></math>, <math><mi>x</mi><mn>1</mn><mo>=</mo><mn>2</mn></math>, <math><mi>x</mi><mn>2</mn><mo>=</mo><mn>3</mn></math></h3>
   <p><strong>Énoncé.</strong> Écrire <math><mi>L</mi><mn>0</mn><mo>(</mo><mi>X</mi><mo>)</mo></math>, <math><mi>L</mi><mn>1</mn><mo>(</mo><mi>X</mi><mo>)</mo></math>, <math><mi>L</mi><mn>2</mn><mo>(</mo><mi>X</mi><mo>)</mo></math>. Tracer <math><mi>L</mi><mn>0</mn></math> sur <math><mo>[−</mo><mn>1</mn><mo>;</mo><mn>4</mn><mo>]</mo></math>. Par quels points passe le graphe ?</p>
   <div class="corr">
     <p class="corr-titre">Corrigé</p>
@@ -2856,7 +2888,7 @@ print(X)  # [2. 1.]
 </div>
 
 <div class="card exercise" id="ex7-2">
-  <h3><span class="badge b-ex">Exercice 7.2</span>Interpolation par <math><mo>(−</mo><mn>2</mn><mo>,</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>)</mo></math>, <math><mo>(</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo>)</mo></math>, <math><mo>(</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>)</mo></math></p>
+  <h3><span class="badge b-ex">Exercice 7.2</span>Interpolation par <math><mo>(−</mo><mn>2</mn><mo>,</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>)</mo></math>, <math><mo>(</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo>)</mo></math>, <math><mo>(</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>)</mo></math></h3>
   <p><strong>Énoncé.</strong> Trouver le polynôme d'interpolation de Lagrange passant par ces 3 points.</p>
   <div class="corr">
     <p class="corr-titre">Corrigé</p>
@@ -2901,7 +2933,7 @@ print(X)  # [2. 1.]
 <h2 class="section" id="ex11">Exercices S11 — Équations différentielles (Euler 1)</h2>
 
 <div class="card exercise" id="ex11-1">
-  <h3><span class="badge b-ex">Exercice 11.1</span>Euler explicite sur <math><mi>y</mi><mo>'</mo><mo>=</mo><mo>−</mo><mi>y</mi></math></p>
+  <h3><span class="badge b-ex">Exercice 11.1</span>Euler explicite sur <math><mi>y</mi><mo>'</mo><mo>=</mo><mo>−</mo><mi>y</mi></math></h3>
   <p><strong>Énoncé.</strong> Résoudre <math><mi>y</mi><mo>'</mo><mo>=</mo><mo>−</mo><mi>y</mi></math>, <math><mi>y</mi><mo>(</mo><mn>0</mn><mo>)</mo><mo>=</mo><mn>1</mn></math> par Euler explicite avec <math><mi>h</mi><mo>=</mo><mn>0,5</mn></math> jusqu'à <math><mi>t</mi><mo>=</mo><mn>2</mn></math>. Comparer à l'exacte <math><mi>y</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><msup><mi>e</mi><mrow><mo>−</mo><mi>t</mi></mrow></msup></math>.</p>
   <div class="corr">
     <p class="corr-titre">Corrigé</p>
@@ -2977,7 +3009,7 @@ print(X)  # [2. 1.]
     <li>Exprimer −55 et 0 en binaire 8 bits complément à 2.</li>
     <li>Décoder un réel IEEE 754 donné en binaire.</li>
     <li>Approcher <math><msqrt><mn>3</mn></msqrt></math> par dichotomie sur <math><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>3</mn></math>.</li>
-    <li>Dérivée de <math><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mfrac><mi>ln</mi><mo>(</mo><mi>x</mi><mo>)</mo><msup><mi>x</mi><mn>2</mn></msup></mfrac> en </math><math><mi>x</mi><mo>=</mo><mn>10</mn></math> (méthode limite <math><mi>h</mi><mo>=</mo><mn>0,125</mn></math>).</li>
+    <li>Dérivée de <math><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mfrac><mi>ln</mi><mo>(</mo><mi>x</mi><mo>)</mo><msup><mi>x</mi><mn>2</mn></msup></mfrac><mtext> en </mtext></math><math><mi>x</mi><mo>=</mo><mn>10</mn></math> (méthode limite <math><mi>h</mi><mo>=</mo><mn>0,125</mn></math>).</li>
     <li>Inverser matrice de permutation 5×5 avec NumPy.</li>
     <li>Polynôme de Lagrange passant par (−2, 0,5), (1, 1), (2, 3).</li>
   </ul>
@@ -3037,8 +3069,8 @@ print(X)  # [2. 1.]
   <h3><span class="badge b-def">Formules</span></h3>
   <ul>
     <li>C1(n) : inversion des bits</li>
-    <li>C2(n) = C1(n) + 1 (mod <math><msup><mn>2</mn><mi>n</mi></msup>)</math>)</li>
-    <li>C1(n)(N) + N = <math><mover><mn>11</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub> = </math><math><msup><mn>2</mn><mi>n</mi></msup>−1</math></li>
+    <li>C2(n) = C1(n) + 1 (mod <math><msup><mn>2</mn><mi>n</mi></msup></math>)</li>
+    <li>C1(n)(N) + N = <math><mover><mn>11</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext> = </mtext></math><math><msup><mn>2</mn><mi>n</mi></msup><mtext>−1</mtext></math></li>
     <li>C2(n)(N) + N = 0 (sur n bits)</li>
     <li>Intervalle signé : <math><mo>[−</mo><msup><mn>2</mn><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msup><mo>;</mo><msup><mn>2</mn><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msup><mo>−</mo><mn>1</mn><mo>]</mo></math></li>
     <li>Addition : retenue sortante abandonnée</li>
@@ -3172,7 +3204,7 @@ print(X)  # [2. 1.]
 
 <div class="card tip-ce">
   <h3><span class="badge b-tip">Piège 2</span>Complément à 2 : intervalle</h3>
-  <p>Sur 8 bits : <math><mo>[−</mo><mn>128</mn><mo>;</mo><mn>127</mn><mo>]</mo></math>. <math><mover><mn>10000000</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub> = −128, </math><math><mover><mn>01111111</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub> = 127.</math> = 127.</p>
+  <p>Sur 8 bits : <math><mo>[−</mo><mn>128</mn><mo>;</mo><mn>127</mn><mo>]</mo></math>. <math><mover><mn>10000000</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext> = −128, </mtext></math><math><mover><mn>01111111</mn><mo>¯</mo></mover><msub><mo>)</mo><mn>2</mn></msub><mtext> = 127.</mtext></math></p>
 </div>
 
 <div class="card tip-ce">
@@ -3222,7 +3254,7 @@ print(X)  # [2. 1.]
 
 <div class="card tip-ce">
   <h3><span class="badge b-tip">Piège 12</span>Dérivation : choix de h</h3>
-  <p>Trop grand h → erreur troncature. Trop petit h → erreur arrondi. Optimal h ≈ √ε_machine pour méthode centrée.</p>
+  <p>Trop grand h → erreur troncature. Trop petit h → erreur arrondi. Optimal h ≈ √ε<sub>machine</sub> pour méthode centrée.</p>
 </div>
 
 <div class="card tip-ce">
@@ -3261,6 +3293,198 @@ print(X)  # [2. 1.]
   </tbody>
 </table>
 </div>
+
+<h2 class="section" id="s17">17. Interpolation &amp; Approximation</h2>
+<h3 class="sous-section" id="s17-1">17.1 Lagrange</h3>
+<div class="formule"><math><mrow><msub><mi>P</mi><mi>n</mi></msub><mo stretchy="false">&#x00028;</mo><mi>x</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><msubsup><mi>Σ</mi><mrow><mi>i</mi><mo>&#x0003D;</mo><mn>0</mn></mrow><mi>n</mi></msubsup><msub><mi>y</mi><mi>i</mi></msub><msub><mi>L</mi><mi>i</mi></msub><mo stretchy="false">&#x00028;</mo><mi>x</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002C;</mo><msub><mi>L</mi><mi>i</mi></msub><mo stretchy="false">&#x00028;</mo><mi>x</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><msub><mi>Π</mi><mrow><mi>j</mi><mi>≠</mi><mi>i</mi></mrow></msub><mo stretchy="false">&#x00028;</mo><mi>x</mi><mo>&#x02212;</mo><msub><mi>x</mi><mi>j</mi></msub><mo stretchy="false">&#x00029;</mo><mo>&#x0002F;</mo><mo stretchy="false">&#x00028;</mo><msub><mi>x</mi><mi>i</mi></msub><mo>&#x02212;</mo><msub><mi>x</mi><mi>j</mi></msub><mo stretchy="false">&#x00029;</mo></mrow></math></div>
+<div class="formule"><math><mrow><mtext>Erreur&#x00A0;:&#x00A0;</mtext><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>−</mo><msub><mi>P</mi><mi>n</mi></msub><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mfrac><mrow><msup><mi>f</mi><mrow><mo>(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow></msup><mo>(</mo><mi>ξ</mi><mo>)</mo></mrow><mrow><mo>(</mo><mi>n</mi><mo>+</mo><mn>1</mn><mo>)</mo><mo>!</mo></mrow></mfrac><mi>Π</mi><mo>(</mo><mi>x</mi><mo>−</mo><msub><mi>x</mi><mi>i</mi></msub><mo>)</mo></mrow></math></div>
+<h3 class="sous-section" id="s17-2">17.2 Newton (différences divisées)</h3>
+<div class="formule"><math><mrow><msub><mi>P</mi><mi>n</mi></msub><mo stretchy="false">&#x00028;</mo><mi>x</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mi>f</mi><mo stretchy="false">[</mo><mi>x</mi><mi>₀</mi><mo stretchy="false">]</mo><mo>&#x0002B;</mo><mi>f</mi><mo stretchy="false">[</mo><mi>x</mi><mi>₀</mi><mo>&#x0002C;</mo><mi>x</mi><mi>₁</mi><mo stretchy="false">]</mo><mo stretchy="false">&#x00028;</mo><mi>x</mi><mo>&#x02212;</mo><mi>x</mi><mi>₀</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002B;</mo><mi>f</mi><mo stretchy="false">[</mo><mi>x</mi><mi>₀</mi><mo>&#x0002C;</mo><mi>x</mi><mi>₁</mi><mo>&#x0002C;</mo><mi>x</mi><mi>₂</mi><mo stretchy="false">]</mo><mo stretchy="false">&#x00028;</mo><mi>x</mi><mo>&#x02212;</mo><mi>x</mi><mi>₀</mi><mo stretchy="false">&#x00029;</mo><mo stretchy="false">&#x00028;</mo><mi>x</mi><mo>&#x02212;</mo><mi>x</mi><mi>₁</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002B;</mo><mo>&#x0002E;</mo><mo>&#x0002E;</mo><mo>&#x0002E;</mo></mrow></math></div>
+<ul class="propre">
+<li><strong>Ajout point</strong> : facile (incrémental)</li>
+<li><strong>Différences divisées</strong>&#x00A0;<math><mrow><mtext>&#x00A0;:&#x00A0;</mtext><mi>f</mi><mo stretchy="false">[</mo><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="false">]</mo><mo>&#x0003D;</mo><mi>f</mi><mo stretchy="false">&#x00028;</mo><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="false">&#x00029;</mo><mo>&#x0002C;</mo><mi>f</mi><mo stretchy="false">[</mo><msub><mi>x</mi><mi>i</mi></msub><mo>&#x0002C;</mo><msub><mi>x</mi><mrow><mi>i</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></msub><mo stretchy="false">]</mo><mo>&#x0003D;</mo><mo stretchy="false">&#x00028;</mo><mi>f</mi><mo stretchy="false">[</mo><msub><mi>x</mi><mrow><mi>i</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></msub><mo stretchy="false">]</mo><mo>&#x02212;</mo><mi>f</mi><mo stretchy="false">[</mo><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="false">]</mo><mo stretchy="false">&#x00029;</mo><mo>&#x0002F;</mo><mo stretchy="false">&#x00028;</mo><msub><mi>x</mi><mrow><mi>i</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></msub><mo>&#x02212;</mo><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="false">&#x00029;</mo></mrow></math></li>
+</ul>
+<h3 class="sous-section" id="s17-3">17.3 Splines cubiques</h3>
+<ul class="propre">
+<li><math><mrow><msup><mi>C</mi><mn>2</mn></msup><mtext>&#x00A0;par&#x00A0;morceaux,&#x00A0;degré&#x00A0;</mtext><mn>3</mn><mtext>&#x00A0;sur&#x00A0;chaque&#x00A0;</mtext><mo>[</mo><msub><mi>x</mi><mi>i</mi></msub><mo>,</mo><msub><mi>x</mi><mrow><mi>i</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>]</mo></mrow></math></li>
+<li><strong>Naturelles</strong>&#x00A0;<math><mrow><mtext>&#x00A0;:&#x00A0;</mtext><msup><mi>S</mi><mi>&#x02033;</mi></msup><mo stretchy="false">&#x00028;</mo><mi>x</mi><mi>₀</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><msup><mi>S</mi><mi>&#x02033;</mi></msup><mo stretchy="false">&#x00028;</mo><msub><mi>x</mi><mi>n</mi></msub><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mn>0</mn></mrow></math></li>
+<li><strong>Périodiques</strong>&#x00A0;<math><mrow><mtext>&#x00A0;:&#x00A0;</mtext><msup><mi>S</mi><mrow><mo stretchy="false">&#x00028;</mo><mi>k</mi><mo stretchy="false">&#x00029;</mo></mrow></msup><mo stretchy="false">&#x00028;</mo><mi>x</mi><mi>₀</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><msup><mi>S</mi><mrow><mo stretchy="false">&#x00028;</mo><mi>k</mi><mo stretchy="false">&#x00029;</mo></mrow></msup><mo stretchy="false">&#x00028;</mo><msub><mi>x</mi><mi>n</mi></msub><mo stretchy="false">&#x00029;</mo><mo>&#x0002C;</mo><mi>k</mi><mo>&#x0003D;</mo><mn>0</mn><mo>&#x0002C;</mo><mn>1</mn><mo>&#x0002C;</mo><mn>2</mn></mrow></math></li>
+<li><strong>Système tridiagonal</strong>&#x00A0;<math><mrow><mtext>&#x00A0;pour&#x00A0;moments&#x00A0;</mtext><msub><mi>M</mi><mi>i</mi></msub><mo>=</mo><msup><mi>S</mi><mo>″</mo></msup><mo>(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>)</mo></mrow></math></li>
+</ul>
+<h3 class="sous-section" id="s17-4">17.4 Moindres carrés</h3>
+<ul class="propre">
+<li><strong>Polynôme degré m</strong>&#x00A0;<math><mrow><mtext>:&#x00A0;minimiser&#x00A0;</mtext><mi>Σ</mi><mo>(</mo><msub><mi>y</mi><mi>i</mi></msub><mo>−</mo><mi>P</mi><mo>(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>)</mo><msup><mo>)</mo><mn>2</mn></msup><mo>→</mo><mtext>&#x00A0;système&#x00A0;normal&#x00A0;</mtext><msup><mi>A</mi><mi>T</mi></msup><mi>A</mi><mi>c</mi><mo>=</mo><msup><mi>A</mi><mi>T</mi></msup><mi>y</mi></mrow></math></li>
+<li><strong><math><mrow><mtext>Fonctions&#x00A0;de&#x00A0;base&#x00A0;</mtext><msub><mi>φ</mi><mi>k</mi></msub></mrow></math></strong>&#x00A0;<math><mrow><mtext>:&#x00A0;minimiser&#x00A0;</mtext><mo>‖</mo><mi>y</mi><mo>−</mo><mi>Σ</mi><msub><mi>c</mi><mi>k</mi></msub><msub><mi>φ</mi><mi>k</mi></msub><msup><mo>‖</mo><mn>2</mn></msup></mrow></math></li>
+<li><strong>Orthogonaux</strong>&#x00A0;<math><mrow><mtext>&#x00A0;:&#x00A0;</mtext><mi>s</mi><mi>i</mi><mi>∫</mi><msub><mi>φ</mi><mi>i</mi></msub><msub><mi>φ</mi><mi>j</mi></msub><mo>&#x0003D;</mo><mn>0</mn><mo stretchy="false">&#x00028;</mo><mi>i</mi><mi>≠</mi><mi>j</mi><mo stretchy="false">&#x00029;</mo><mi>→</mi><msub><mi>c</mi><mi>k</mi></msub><mo>&#x0003D;</mo><mi>⟨</mi><mi>y</mi><mo>&#x0002C;</mo><msub><mi>φ</mi><mi>k</mi></msub><mi>⟩</mi><mo>&#x0002F;</mo><mi>⟨</mi><msub><mi>φ</mi><mi>k</mi></msub><mo>&#x0002C;</mo><msub><mi>φ</mi><mi>k</mi></msub><mi>⟩</mi></mrow></math></li>
+</ul>
+<h3 class="sous-section" id="s17-5">17.5 Phénomène de Runge</h3>
+<ul class="propre"><li><math><mrow><mtext>Interpolation&#x00A0;équidistante&#x00A0;de&#x00A0;degré&#x00A0;élevé&#x00A0;→&#x00A0;oscillations&#x00A0;aux&#x00A0;bords</mtext></mrow></math></li><li><strong>Remède</strong>&#x00A0;<math><mrow><mtext>:&#x00A0;nœuds&#x00A0;de&#x00A0;Tchebychev&#x00A0;</mtext><msub><mi>x</mi><mi>i</mi></msub><mo>=</mo><mi>cos</mi><mo>(</mo><mo>(</mo><mn>2</mn><mi>i</mi><mo>+</mo><mn>1</mn><mo>)</mo><mi>π</mi><mo>/</mo><mo>(</mo><mn>2</mn><mi>n</mi><mo>+</mo><mn>2</mn><mo>)</mo><mo>)</mo></mrow></math></li></ul>
+<h2 class="section" id="s18">18. Intégration Numérique</h2>
+<h3 class="sous-section" id="s18-1">18.1 Formules de base ([a,b], h = (b-a)/n)</h3>
+<table>
+<thead><tr><th>Méthode</th><th>Formule</th><th>Ordre</th><th>Erreur</th></tr></thead>
+<tbody>
+<tr><td>Rectangles</td><td><math><mrow><mi>h</mi><mi>Σ</mi><mi>f</mi><mo stretchy="false">&#x00028;</mo><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="false">&#x00029;</mo></mrow></math></td><td class="centre">1</td><td>O(h)</td></tr>
+<tr><td>Point milieu</td><td><math><mrow><mi>h</mi><mi>Σ</mi><mi>f</mi><mo stretchy="false">&#x00028;</mo><mo stretchy="false">&#x00028;</mo><msub><mi>x</mi><mi>i</mi></msub><mo>&#x0002B;</mo><msub><mi>x</mi><mrow><mi>i</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></msub><mo stretchy="false">&#x00029;</mo><mo>&#x0002F;</mo><mn>2</mn><mo stretchy="false">&#x00029;</mo></mrow></math></td><td class="centre">2</td><td><math><mrow><mo>&#x02212;</mo><mi>h</mi><mi>²</mi><mo>&#x0002F;</mo><mn>24</mn><msup><mi>f</mi><mi>&#x02033;</mi></msup><mo stretchy="false">&#x00028;</mo><mi>ξ</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td></tr>
+<tr><td>Trapèzes</td><td><math><mrow><mi>h</mi><mo stretchy="false">[</mo><mi>½</mi><mi>f</mi><mi>₀</mi><mo>&#x0002B;</mo><mi>Σ</mi><msub><mi>f</mi><mi>i</mi></msub><mo>&#x0002B;</mo><mi>½</mi><msub><mi>f</mi><mi>n</mi></msub><mo stretchy="false">]</mo></mrow></math></td><td class="centre">2</td><td><math><mrow><mo>&#x02212;</mo><mi>h</mi><mi>²</mi><mo>&#x0002F;</mo><mn>12</mn><msup><mi>f</mi><mi>&#x02033;</mi></msup><mo stretchy="false">&#x00028;</mo><mi>ξ</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td></tr>
+<tr><td>Simpson</td><td><math><mrow><mi>h</mi><mo>&#x0002F;</mo><mn>3</mn><mo stretchy="false">[</mo><mi>f</mi><mi>₀</mi><mo>&#x0002B;</mo><mn>4</mn><mi>f</mi><mi>₁</mi><mo>&#x0002B;</mo><mn>2</mn><mi>f</mi><mi>₂</mi><mo>&#x0002B;</mo><mn>4</mn><mi>f</mi><mi>₃</mi><mo>&#x0002B;</mo><mo>&#x0002E;</mo><mo>&#x0002E;</mo><mo>&#x0002E;</mo><mo>&#x0002B;</mo><mn>4</mn><msub><mi>f</mi><mrow><mi>n</mi><mo>&#x02212;</mo><mn>1</mn></mrow></msub><mo>&#x0002B;</mo><msub><mi>f</mi><mi>n</mi></msub><mo stretchy="false">]</mo></mrow></math></td><td class="centre">4</td><td><math><mrow><mo>&#x02212;</mo><mi>h</mi><mi>⁴</mi><mo>&#x0002F;</mo><mn>180</mn><mi>f</mi><mi>⁽</mi><mi>⁴</mi><mi>⁾</mi><mo stretchy="false">&#x00028;</mo><mi>ξ</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td></tr>
+<tr><td>Gauss-Legendre (n pts)</td><td><math><mrow><mi>Σ</mi><msub><mi>w</mi><mi>i</mi></msub><mi>f</mi><mo stretchy="false">&#x00028;</mo><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="false">&#x00029;</mo></mrow></math></td><td class="centre">2n</td><td>Optimal</td></tr>
+</tbody>
+</table>
+<h3 class="sous-section" id="s18-2">18.2 Composite (n sous-intervalles)</h3>
+<ul class="propre">
+<li><math><mrow><mtext>Erreur&#x00A0;globale</mtext><mo>=</mo><mi>n</mi><mo>×</mo><mtext>erreur&#x00A0;locale</mtext><mo>=</mo><mi>O</mi><mo>(</mo><msup><mi>h</mi><mi>p</mi></msup><mo>)</mo><mtext>&#x00A0;avec&#x00A0;</mtext><mi>p</mi><mo>=</mo><mtext>ordre&#x00A0;local</mtext></mrow></math></li>
+<li><strong>Trapèzes composite</strong>&#x00A0;<math><mrow><mtext>&#x00A0;:&#x00A0;</mtext><mi>E</mi><mo>&#x0003D;</mo><mo>&#x02212;</mo><mo stretchy="false">&#x00028;</mo><mi>b</mi><mo>&#x02212;</mo><mi>a</mi><mo stretchy="false">&#x00029;</mo><mi>h</mi><mi>²</mi><mo>&#x0002F;</mo><mn>12</mn><msup><mi>f</mi><mi>&#x02033;</mi></msup><mo stretchy="false">&#x00028;</mo><mi>η</mi><mo stretchy="false">&#x00029;</mo></mrow></math></li>
+<li><strong>Simpson composite</strong>&#x00A0;<math><mrow><mtext>:&#x00A0;</mtext><mi>E</mi><mo>=</mo><mo>−</mo><mfrac><mrow><mo>(</mo><mi>b</mi><mo>−</mo><mi>a</mi><mo>)</mo><msup><mi>h</mi><mn>4</mn></msup></mrow><mn>180</mn></mfrac><msup><mi>f</mi><mrow><mo>(</mo><mn>4</mn><mo>)</mo></mrow></msup><mo>(</mo><mi>η</mi><mo>)</mo><mtext>&#x00A0;(pour&#x00A0;</mtext><mi>n</mi><mtext>&#x00A0;pair)</mtext></mrow></math></li>
+</ul>
+<h3 class="sous-section" id="s18-3">18.3 Richardson &amp; Romberg</h3>
+<ul class="propre">
+<li><strong>Richardson</strong>&#x00A0;<math><mrow><mtext>:&#x00A0;extrapolation&#x00A0;</mtext><mi>T</mi><mo>(</mo><mi>h</mi><mo>)</mo><mo>,</mo><mi>T</mi><mo>(</mo><mi>h</mi><mo>/</mo><mn>2</mn><mo>)</mo><mo>→</mo><msub><mi>T</mi><mn>2</mn></msub><mo>=</mo><mfrac><mrow><mn>4</mn><mi>T</mi><mo>(</mo><mi>h</mi><mo>/</mo><mn>2</mn><mo>)</mo><mo>−</mo><mi>T</mi><mo>(</mo><mi>h</mi><mo>)</mo></mrow><mn>3</mn></mfrac><mtext>&#x00A0;(ordre&#x00A0;4)</mtext></mrow></math></li>
+<li><strong>Romberg</strong>&#x00A0;<math><mrow><mtext>:&#x00A0;</mtext><msub><mi>T</mi><mrow><mi>k</mi><mo>,</mo><mn>0</mn></mrow></msub><mo>=</mo><mtext>trapèzes</mtext><mo>(</mo><mi>h</mi><mo>/</mo><msup><mn>2</mn><mi>k</mi></msup><mo>)</mo><mo>,</mo><msub><mi>T</mi><mrow><mi>k</mi><mo>,</mo><mi>j</mi></mrow></msub><mo>=</mo><mfrac><mrow><msup><mn>4</mn><mi>j</mi></msup><msub><mi>T</mi><mrow><mi>k</mi><mo>,</mo><mi>j</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>−</mo><msub><mi>T</mi><mrow><mi>k</mi><mo>−</mo><mn>1</mn><mo>,</mo><mi>j</mi><mo>−</mo><mn>1</mn></mrow></msub></mrow><mrow><msup><mn>4</mn><mi>j</mi></msup><mo>−</mo><mn>1</mn></mrow></mfrac></mrow></math></li>
+</ul>
+<h3 class="sous-section" id="s18-4">18.4 Intégrales généralisées</h3>
+<ul class="propre">
+<li><strong>Singularité en a</strong>&#x00A0;<math><mrow><mtext>:&#x00A0;changement&#x00A0;de&#x00A0;variable&#x00A0;</mtext><mi>x</mi><mo>=</mo><mi>a</mi><mo>+</mo><msup><mi>t</mi><mi>p</mi></msup><mtext>,&#x00A0;ou&#x00A0;soustraction&#x00A0;de&#x00A0;singularité</mtext></mrow></math></li>
+<li><strong>Intervalle infini</strong> : changement x = 1/t, ou troncature + estimation queue</li>
+<li><strong>Gauss-Laguerre</strong>&#x00A0;<math><mrow><mo stretchy="false">&#x00028;</mo><msup><mi>e</mi><mrow><mo>&#x02212;</mo><mi>x</mi></mrow></msup><mo stretchy="false">&#x00029;</mo><mo>&#x0002C;</mo></mrow></math><strong>Gauss-Hermite</strong>&#x00A0;<math><mrow><mo stretchy="false">&#x00028;</mo><msup><mi>e</mi><mrow><mo>&#x02212;</mo><mi>x</mi><mi>²</mi></mrow></msup><mo stretchy="false">&#x00029;</mo></mrow></math></li>
+</ul>
+<h2 class="section" id="s19">19. Résolution Numérique d'EDO</h2>
+<h3 class="sous-section" id="s19-1">19.1 Problème de Cauchy</h3>
+<div class="formule"><math><mtext>y' = f(t,y), y(t₀) = y₀</mtext></math></div>
+<h3 class="sous-section" id="s19-2">19.2 Méthodes un pas</h3>
+<table>
+<thead><tr><th>Méthode</th><th>Formule</th><th>Ordre</th><th>Explicite</th></tr></thead>
+<tbody>
+<tr><td>Euler explicite</td><td><math><mrow><msub><mi>y</mi><mrow><mi>n</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></msub><mo>&#x0003D;</mo><msub><mi>y</mi><mi>n</mi></msub><mo>&#x0002B;</mo><mi>h</mi><mi>f</mi><mo stretchy="false">&#x00028;</mo><msub><mi>t</mi><mi>n</mi></msub><mo>&#x0002C;</mo><msub><mi>y</mi><mi>n</mi></msub><mo stretchy="false">&#x00029;</mo></mrow></math></td><td class="centre">1</td><td class="centre">Oui</td></tr>
+<tr><td>Euler implicite</td><td><math><mrow><msub><mi>y</mi><mrow><mi>n</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></msub><mo>&#x0003D;</mo><msub><mi>y</mi><mi>n</mi></msub><mo>&#x0002B;</mo><mi>h</mi><mi>f</mi><mo stretchy="false">&#x00028;</mo><msub><mi>t</mi><mrow><mi>n</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></msub><mo>&#x0002C;</mo><msub><mi>y</mi><mrow><mi>n</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></msub><mo stretchy="false">&#x00029;</mo></mrow></math></td><td class="centre">1</td><td class="centre">Non (A-stable)</td></tr>
+<tr><td>Point milieu</td><td><math><mrow><msub><mi>y</mi><mrow><mi>n</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></msub><mo>&#x0003D;</mo><msub><mi>y</mi><mi>n</mi></msub><mo>&#x0002B;</mo><mi>h</mi><mi>f</mi><mo stretchy="false">&#x00028;</mo><msub><mi>t</mi><mi>n</mi></msub><mo>&#x0002B;</mo><mi>h</mi><mo>&#x0002F;</mo><mn>2</mn><mo>&#x0002C;</mo><msub><mi>y</mi><mi>n</mi></msub><mo>&#x0002B;</mo><mi>h</mi><mo>&#x0002F;</mo><mn>2</mn><mi>f</mi><mo stretchy="false">&#x00028;</mo><msub><mi>t</mi><mi>n</mi></msub><mo>&#x0002C;</mo><msub><mi>y</mi><mi>n</mi></msub><mo stretchy="false">&#x00029;</mo><mo stretchy="false">&#x00029;</mo></mrow></math></td><td class="centre">2</td><td class="centre">Oui</td></tr>
+<tr><td>Heun</td><td><math><mrow><msub><mi>y</mi><mrow><mi>n</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></msub><mo>&#x0003D;</mo><msub><mi>y</mi><mi>n</mi></msub><mo>&#x0002B;</mo><mi>h</mi><mo>&#x0002F;</mo><mn>2</mn><mo stretchy="false">[</mo><mi>f</mi><mo stretchy="false">&#x00028;</mo><msub><mi>t</mi><mi>n</mi></msub><mo>&#x0002C;</mo><msub><mi>y</mi><mi>n</mi></msub><mo stretchy="false">&#x00029;</mo><mo>&#x0002B;</mo><mi>f</mi><mo stretchy="false">&#x00028;</mo><msub><mi>t</mi><mrow><mi>n</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></msub><mo>&#x0002C;</mo><msub><mi>y</mi><mi>n</mi></msub><mo>&#x0002B;</mo><mi>h</mi><mi>f</mi><mo stretchy="false">&#x00028;</mo><msub><mi>t</mi><mi>n</mi></msub><mo>&#x0002C;</mo><msub><mi>y</mi><mi>n</mi></msub><mo stretchy="false">&#x00029;</mo><mo stretchy="false">&#x00029;</mo><mo stretchy="false">]</mo></mrow></math></td><td class="centre">2</td><td class="centre">Oui</td></tr>
+<tr><td>RK4</td><td><math display="block"><mrow><mi>k</mi><mi>₁</mi><mo>&#x0003D;</mo><mi>f</mi><mo stretchy="false">&#x00028;</mo><msub><mi>t</mi><mi>n</mi></msub><mo>&#x0002C;</mo><msub><mi>y</mi><mi>n</mi></msub><mo stretchy="false">&#x00029;</mo><mo>&#x0002C;</mo><mi>k</mi><mi>₂</mi><mo>&#x0003D;</mo><mi>f</mi><mo stretchy="false">&#x00028;</mo><msub><mi>t</mi><mi>n</mi></msub><mo>&#x0002B;</mo><mi>h</mi><mo>&#x0002F;</mo><mn>2</mn><mo>&#x0002C;</mo><msub><mi>y</mi><mi>n</mi></msub><mo>&#x0002B;</mo><mi>h</mi><mi>k</mi><mi>₁</mi><mo>&#x0002F;</mo><mn>2</mn><mo stretchy="false">&#x00029;</mo><mo>&#x0002C;</mo><mi>k</mi><mi>₃</mi><mo>&#x0003D;</mo><mi>f</mi><mo stretchy="false">&#x00028;</mo><msub><mi>t</mi><mi>n</mi></msub><mo>&#x0002B;</mo><mi>h</mi><mo>&#x0002F;</mo><mn>2</mn><mo>&#x0002C;</mo><msub><mi>y</mi><mi>n</mi></msub><mo>&#x0002B;</mo><mi>h</mi><mi>k</mi><mi>₂</mi><mo>&#x0002F;</mo><mn>2</mn><mo stretchy="false">&#x00029;</mo><mo>&#x0002C;</mo><mi>k</mi><mi>₄</mi><mo>&#x0003D;</mo><mi>f</mi><mo stretchy="false">&#x00028;</mo><msub><mi>t</mi><mi>n</mi></msub><mo>&#x0002B;</mo><mi>h</mi><mo>&#x0002C;</mo><msub><mi>y</mi><mi>n</mi></msub><mo>&#x0002B;</mo><mi>h</mi><mi>k</mi><mi>₃</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002C;</mo><msub><mi>y</mi><mrow><mi>n</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></msub><mo>&#x0003D;</mo><msub><mi>y</mi><mi>n</mi></msub><mo>&#x0002B;</mo><mi>h</mi><mo>&#x0002F;</mo><mn>6</mn><mo stretchy="false">&#x00028;</mo><mi>k</mi><mi>₁</mi><mo>&#x0002B;</mo><mn>2</mn><mi>k</mi><mi>₂</mi><mo>&#x0002B;</mo><mn>2</mn><mi>k</mi><mi>₃</mi><mo>&#x0002B;</mo><mi>k</mi><mi>₄</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td><td class="centre">4</td><td class="centre">Oui</td></tr>
+</tbody>
+</table>
+<h3 class="sous-section" id="s19-3">19.3 Méthodes multipas (Adams)</h3>
+<ul class="propre">
+<li><strong>Adams-Bashforth</strong>&#x00A0;<math display="block"><mrow><mtext>(explicite,&#x00A0;ordre&#x00A0;4)&#x00A0;:&#x00A0;</mtext><msub><mi>y</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><msub><mi>y</mi><mi>n</mi></msub><mo>+</mo><mfrac><mi>h</mi><mn>24</mn></mfrac><mo>[</mo><mn>55</mn><msub><mi>f</mi><mi>n</mi></msub><mo>−</mo><mn>59</mn><msub><mi>f</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><mn>37</mn><msub><mi>f</mi><mrow><mi>n</mi><mo>−</mo><mn>2</mn></mrow></msub><mo>−</mo><mn>9</mn><msub><mi>f</mi><mrow><mi>n</mi><mo>−</mo><mn>3</mn></mrow></msub><mo>]</mo></mrow></math></li>
+<li><strong>Adams-Moulton</strong>&#x00A0;<math display="block"><mrow><mtext>(implicite,&#x00A0;ordre&#x00A0;4)&#x00A0;:&#x00A0;</mtext><msub><mi>y</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><msub><mi>y</mi><mi>n</mi></msub><mo>+</mo><mfrac><mi>h</mi><mn>24</mn></mfrac><mo>[</mo><mn>9</mn><msub><mi>f</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>+</mo><mn>19</mn><msub><mi>f</mi><mi>n</mi></msub><mo>−</mo><mn>5</mn><msub><mi>f</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>+</mo><msub><mi>f</mi><mrow><mi>n</mi><mo>−</mo><mn>2</mn></mrow></msub><mo>]</mo></mrow></math></li>
+<li><strong>Prédicteur-Correcteur</strong> : Adams-Bashforth (prédict) + Adams-Moulton (correct)</li>
+</ul>
+<h3 class="sous-section" id="s19-4">19.4 Stabilité &amp; Raideur</h3>
+<ul class="propre">
+<li><strong>Domaine de stabilité</strong>&#x00A0;<math><mrow><mtext>Domaine&#x00A0;de&#x00A0;stabilité&#x00A0;:&#x00A0;</mtext><mi>h</mi><mi>λ</mi><mo>∈</mo><mi>ℂ</mi><mtext>&#x00A0;:&#x00A0;méthodes&#x00A0;stables&#x00A0;pour&#x00A0;</mtext><msup><mi>y</mi><mo>′</mo></msup><mo>=</mo><mi>λ</mi><mi>y</mi></mrow></math></li>
+<li><strong>A-stable</strong> : ℂ⁻ inclus dans domaine stabilité (Euler implicite, Trapèzes, Gauss)</li>
+<li><strong>Raideur</strong>&#x00A0;<math><mrow><mtext>:&#x00A0;</mtext><mo>|</mo><msub><mi>λ</mi><mtext>max</mtext></msub><mo>/</mo><msub><mi>λ</mi><mtext>min</mtext></msub><mo>|</mo><mo>≫</mo><mn>1</mn><mo>→</mo><mtext>&#x00A0;méthodes&#x00A0;explicites&#x00A0;nécessitent&#x00A0;</mtext><mi>h</mi><mtext>&#x00A0;tiny</mtext></mrow></math></li>
+<li><strong>Remède raideur</strong> : méthodes implicites (BDF, Radau, Rosenbrock)</li>
+</ul>
+<h3 class="sous-section" id="s19-5">19.5 Erreur locale &amp; globale</h3>
+<ul class="propre">
+<li><strong>Locale</strong>&#x00A0;<math><mrow><mtext>:&#x00A0;</mtext><msub><mi>τ</mi><mi>n</mi></msub><mo>=</mo><mi>y</mi><mo>(</mo><msub><mi>t</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>)</mo><mo>−</mo><msub><mi>y</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><mtext>&#x00A0;(solution&#x00A0;exacte&#x00A0;vs&#x00A0;un&#x00A0;pas)</mtext></mrow></math></li>
+<li><strong>Globale</strong>&#x00A0;<math><mrow><mtext>:&#x00A0;</mtext><msub><mi>e</mi><mi>n</mi></msub><mo>=</mo><mi>y</mi><mo>(</mo><msub><mi>t</mi><mi>n</mi></msub><mo>)</mo><mo>−</mo><msub><mi>y</mi><mi>n</mi></msub><mtext>&#x00A0;(accumulation)&#x00A0;→&#x00A0;</mtext><mi>O</mi><mo>(</mo><msup><mi>h</mi><mi>p</mi></msup><mo>)</mo><mtext>&#x00A0;si&#x00A0;méthode&#x00A0;d'ordre&#x00A0;</mtext><mi>p</mi></mrow></math></li>
+</ul>
+<h2 class="section" id="s20">20. Systèmes Linéaires</h2>
+<h3 class="sous-section" id="s20-1">20.1 Méthodes directes</h3>
+<table>
+<thead><tr><th>Méthode</th><th>Complexité</th><th>Usage</th></tr></thead>
+<tbody>
+<tr><td>Gauss (pivot partiel)</td><td class="centre"><math><mtext>O(n³/3)</mtext></math></td><td>Général</td></tr>
+<tr><td><math><mtext>LU (A = LU)</mtext></math></td><td class="centre"><math><mtext>O(n³/3) + O(n²)</mtext></math></td><td>Multiples seconds membres</td></tr>
+<tr><td>Cholesky (A sym. pos. déf.)</td><td class="centre"><math><mtext>O(n³/6)</mtext></math></td><td><math><mrow><mi>A</mi><mo>&#x0003D;</mo><mi>L</mi><msup><mi>L</mi><mi>T</mi></msup></mrow></math></td></tr>
+<tr><td>QR</td><td class="centre"><math><mtext>O(2n³/3)</mtext></math></td><td>Moindres carrés, valeurs propres</td></tr>
+</tbody>
+</table>
+<h3 class="sous-section" id="s20-2">20.2 Méthodes itératives</h3>
+<ul class="propre">
+<li><strong>Jacobi</strong>&#x00A0;<math><mrow><mtext>&#x00A0;:&#x00A0;</mtext><msup><mi>x</mi><mrow><mo stretchy="false">&#x00028;</mo><mi>k</mi><mo>&#x0002B;</mo><mn>1</mn><mo stretchy="false">&#x00029;</mo></mrow></msup><mo>&#x0003D;</mo><mi>D</mi><mi>⁻</mi><mi>¹</mi><mo stretchy="false">&#x00028;</mo><mi>b</mi><mo>&#x02212;</mo><mo stretchy="false">&#x00028;</mo><mi>L</mi><mo>&#x0002B;</mo><mi>U</mi><mo stretchy="false">&#x00029;</mo><msup><mi>x</mi><mrow><mo stretchy="false">&#x00028;</mo><mi>k</mi><mo stretchy="false">&#x00029;</mo></mrow></msup><mo stretchy="false">&#x00029;</mo></mrow></math></li>
+<li><strong>Gauss-Seidel</strong>&#x00A0;<math><mrow><mtext>&#x00A0;:&#x00A0;</mtext><msup><mi>x</mi><mrow><mo stretchy="false">&#x00028;</mo><mi>k</mi><mo>&#x0002B;</mo><mn>1</mn><mo stretchy="false">&#x00029;</mo></mrow></msup><mo>&#x0003D;</mo><mo stretchy="false">&#x00028;</mo><mi>D</mi><mo>&#x0002B;</mo><mi>L</mi><mo stretchy="false">&#x00029;</mo><mi>⁻</mi><mi>¹</mi><mo stretchy="false">&#x00028;</mo><mi>b</mi><mo>&#x02212;</mo><mi>U</mi><msup><mi>x</mi><mrow><mo stretchy="false">&#x00028;</mo><mi>k</mi><mo stretchy="false">&#x00029;</mo></mrow></msup><mo stretchy="false">&#x00029;</mo></mrow></math></li>
+<li><strong>Relaxation (SOR)</strong>&#x00A0;<math><mrow><mtext>&#x00A0;:&#x00A0;</mtext><msup><mi>x</mi><mrow><mo stretchy="false">&#x00028;</mo><mi>k</mi><mo>&#x0002B;</mo><mn>1</mn><mo stretchy="false">&#x00029;</mo></mrow></msup><mo>&#x0003D;</mo><mo stretchy="false">&#x00028;</mo><mi>D</mi><mo>&#x0002B;</mo><mi>ω</mi><mi>L</mi><mo stretchy="false">&#x00029;</mo><mi>⁻</mi><mi>¹</mi><mo stretchy="false">&#x00028;</mo><mi>ω</mi><mi>b</mi><mo>&#x02212;</mo><mo stretchy="false">[</mo><mi>ω</mi><mi>U</mi><mo>&#x0002B;</mo><mo stretchy="false">&#x00028;</mo><mi>ω</mi><mo>&#x02212;</mo><mn>1</mn><mo stretchy="false">&#x00029;</mo><mi>D</mi><mo stretchy="false">]</mo><msup><mi>x</mi><mrow><mo stretchy="false">&#x00028;</mo><mi>k</mi><mo stretchy="false">&#x00029;</mo></mrow></msup><mo stretchy="false">&#x00029;</mo></mrow></math></li>
+<li><strong>Convergence</strong> : ρ(B) &lt; 1 (rayon spectral matrice itération)</li>
+<li><strong>Gradient conjugué</strong>&#x00A0;<math><mrow><mtext>:&#x00A0;</mtext><mi>A</mi><mtext>&#x00A0;sym.&#x00A0;pos.&#x00A0;déf.&#x00A0;—&#x00A0;converge&#x00A0;en&#x00A0;</mtext><mo>≤</mo><mi>n</mi><mtext>&#x00A0;itérations&#x00A0;exactes</mtext></mrow></math></li>
+</ul>
+<h3 class="sous-section" id="s20-3">20.3 Conditionnement</h3>
+<ul class="propre">
+<li><strong>Nombre de condition</strong> : cond(A) = ‖A‖‖A⁻¹‖</li>
+<li><strong>Erreur relative</strong>&#x00A0;<math><mrow><mtext>:&#x00A0;</mtext><mfrac><mrow><mo>‖</mo><mi>Δ</mi><mi>x</mi><mo>‖</mo></mrow><mrow><mo>‖</mo><mi>x</mi><mo>‖</mo></mrow></mfrac><mo>≤</mo><mi>cond</mi><mo>(</mo><mi>A</mi><mo>)</mo><mfrac><mrow><mo>‖</mo><mi>Δ</mi><mi>b</mi><mo>‖</mo></mrow><mrow><mo>‖</mo><mi>b</mi><mo>‖</mo></mrow></mfrac></mrow></math></li>
+<li><strong>Mal conditionné</strong> : cond(A) &gt;&gt; 1 (ex: Hilbert, Vandermonde)</li>
+</ul>
+<h2 class="section" id="s21">21. Valeurs Propres</h2>
+<table>
+<thead><tr><th>Méthode</th><th>Cible</th><th>Complexité</th></tr></thead>
+<tbody>
+<tr><td>Puissance</td><td><math><mrow><msub><mi>λ</mi><mtext>max</mtext></msub><mtext>&#x00A0;(module&#x00A0;max)</mtext></mrow></math></td><td class="centre"><math><mtext>O(n²) / it</mtext></math></td></tr>
+<tr><td>Puissance inverse</td><td><math><mrow><msub><mi>λ</mi><mtext>min</mtext></msub><mtext>&#x00A0;(ou&#x00A0;proche&#x00A0;de&#x00A0;</mtext><mi>μ</mi><mtext>)</mtext></mrow></math></td><td class="centre"><math><mtext>O(n³) fact + O(n²)/it</mtext></math></td></tr>
+<tr><td>QR</td><td>Toutes</td><td class="centre"><math><mtext>O(n³)</mtext></math></td></tr>
+<tr><td><math><mtext>Lanczos/Arnoldi</mtext></math></td><td>Grandes matrices creuses</td><td class="centre">Itératif</td></tr>
+</tbody>
+</table>
+<h3 class="sous-section" id="s21-1">21.1 Puissance (λ₁ dominant, |λ₁| &gt; |λ₂|)</h3>
+<ul class="propre">
+<li><math><mrow><msup><mi>x</mi><mrow><mo stretchy="false">&#x00028;</mo><mi>k</mi><mo>&#x0002B;</mo><mn>1</mn><mo stretchy="false">&#x00029;</mo></mrow></msup><mo>&#x0003D;</mo><mi>A</mi><msup><mi>x</mi><mrow><mo stretchy="false">&#x00028;</mo><mi>k</mi><mo stretchy="false">&#x00029;</mo></mrow></msup><mo>&#x0002F;</mo><mi>‖</mi><mi>A</mi><msup><mi>x</mi><mrow><mo stretchy="false">&#x00028;</mo><mi>k</mi><mo stretchy="false">&#x00029;</mo></mrow></msup><mi>‖</mi></mrow></math></li>
+<li><math><mrow><msup><mi>λ</mi><mrow><mo>(</mo><mi>k</mi><mo>)</mo></mrow></msup><mo>=</mo><mfrac><mrow><msup><mrow><mo>(</mo><msup><mi>x</mi><mrow><mo>(</mo><mi>k</mi><mo>)</mo></mrow></msup><mo>)</mo></mrow><mi>T</mi></msup><mi>A</mi><msup><mi>x</mi><mrow><mo>(</mo><mi>k</mi><mo>)</mo></mrow></msup></mrow><mrow><msup><mrow><mo>(</mo><msup><mi>x</mi><mrow><mo>(</mo><mi>k</mi><mo>)</mo></mrow></msup><mo>)</mo></mrow><mi>T</mi></msup><msup><mi>x</mi><mrow><mo>(</mo><mi>k</mi><mo>)</mo></mrow></msup></mrow></mfrac><mtext>&#x00A0;(Rayleigh)</mtext></mrow></math></li>
+<li><math><mrow><mtext>Convergence&#x00A0;:&#x00A0;</mtext><msup><mrow><mo>|</mo><msub><mi>λ</mi><mn>2</mn></msub><mo>/</mo><msub><mi>λ</mi><mn>1</mn></msub><mo>|</mo></mrow><mi>k</mi></msup></mrow></math></li>
+</ul>
+<h2 class="section" id="s22">22. Optimisation Numérique</h2>
+<h3 class="sous-section" id="s22-1">22.1 Sans contrainte</h3>
+<ul class="propre">
+<li><strong>Gradient</strong>&#x00A0;<math><mrow><mtext>&#x00A0;:&#x00A0;</mtext><msub><mi>x</mi><mrow><mi>k</mi><mo>&#x0002B;</mo><mn>1</mn></mrow></msub><mo>&#x0003D;</mo><msub><mi>x</mi><mi>k</mi></msub><mo>&#x02212;</mo><msub><mi>α</mi><mi>k</mi></msub><mi>∇</mi><mi>f</mi><mo stretchy="false">&#x00028;</mo><msub><mi>x</mi><mi>k</mi></msub><mo stretchy="false">&#x00029;</mo></mrow></math></li>
+<li><strong>Newton</strong>&#x00A0;<math><mrow><mtext>:&#x00A0;</mtext><msub><mi>x</mi><mrow><mi>k</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><msub><mi>x</mi><mi>k</mi></msub><mo>−</mo><msup><mi>H</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup><mi>∇</mi><mi>f</mi><mtext>&#x00A0;(&#x00A0;</mtext><mi>H</mi><mo>=</mo><mtext>Hessienne)</mtext></mrow></math></li>
+<li><strong>Quasi-Newton (BFGS)</strong> : approx H⁻¹ par mises à jour rang 1</li>
+<li><strong>Conjugué (CG)</strong>&#x00A0;<math><mrow><mtext>:&#x00A0;si&#x00A0;</mtext><mi>f</mi><mtext>&#x00A0;quadratique&#x00A0;</mtext><mo>→</mo><mi>n</mi><mtext>&#x00A0;itérations&#x00A0;exactes</mtext></mrow></math></li>
+</ul>
+<h3 class="sous-section" id="s22-2">22.2 Avec contraintes</h3>
+<ul class="propre">
+<li><strong>Lagrange</strong>&#x00A0;<math><mrow><mtext>:&#x00A0;</mtext><mi>∇</mi><mi>f</mi><mo>=</mo><mi>Σ</mi><msub><mi>λ</mi><mi>i</mi></msub><mi>∇</mi><msub><mi>g</mi><mi>i</mi></msub><mtext>&#x00A0;(égalité),&#x00A0;KKT&#x00A0;(inégalité)</mtext></mrow></math></li>
+<li><strong>Point intérieur</strong> : barrière logarithmique</li>
+<li><strong>Pénalité</strong>&#x00A0;<math><mrow><mtext>:&#x00A0;min&#x00A0;</mtext><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>+</mo><mi>μ</mi><mi>Σ</mi><mi>max</mi><mo>(</mo><mn>0</mn><mo>,</mo><msub><mi>g</mi><mi>i</mi></msub><mo>(</mo><mi>x</mi><mo>)</mo><msup><mo>)</mo><mn>2</mn></msup></mrow></math></li>
+</ul>
+<h3 class="sous-section" id="s22-3">22.3 Recherche linéaire</h3>
+<ul class="propre">
+<li><strong>Armijo</strong>&#x00A0;<math><mrow><mtext>(backtracking)&#x00A0;:&#x00A0;</mtext><mi>f</mi><mo>(</mo><mi>x</mi><mo>+</mo><mi>α</mi><mi>d</mi><mo>)</mo><mo>≤</mo><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>+</mo><msub><mi>c</mi><mn>1</mn></msub><mi>α</mi><mi>∇</mi><mi>f</mi><mo>·</mo><mi>d</mi></mrow></math></li>
+<li><strong>Wolfe</strong>&#x00A0;<math><mrow><mtext>:&#x00A0;Armijo&#x00A0;+&#x00A0;</mtext><mo>|</mo><mi>∇</mi><mi>f</mi><mo>(</mo><mi>x</mi><mo>+</mo><mi>α</mi><mi>d</mi><mo>)</mo><mo>·</mo><mi>d</mi><mo>|</mo><mo>≤</mo><msub><mi>c</mi><mn>2</mn></msub><mo>|</mo><mi>∇</mi><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>·</mo><mi>d</mi><mo>|</mo></mrow></math></li>
+</ul>
+<h2 class="section" id="s23">23. Formulaire "Mémo" — Constantes &amp; Règles</h2>
+<h3 class="sous-section" id="s23-1">23.1 Ordres de convergence</h3>
+<table>
+<thead><tr><th>Méthode</th><th>Ordre</th></tr></thead>
+<tbody>
+<tr><td>Dichotomie</td><td class="centre"><math><mtext>1 (facteur 1/2)</mtext></math></td></tr>
+<tr><td>Point fixe</td><td class="centre"><math><mtext>1 si |g'|&lt;1</mtext></math></td></tr>
+<tr><td>Newton</td><td class="centre">2 (quadratique)</td></tr>
+<tr><td>Sécante</td><td class="centre"><math><mrow><mi>φ</mi><mo>&#x0003D;</mo><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x0002B;</mo><mi>√</mi><mn>5</mn><mo stretchy="false">&#x00029;</mo><mo>&#x0002F;</mo><mn>2</mn><mi>≈</mi><mn>1.618</mn></mrow></math></td></tr>
+<tr><td>RK4</td><td class="centre">4</td></tr>
+<tr><td>Adams-Bashforth k pas</td><td class="centre">k</td></tr>
+<tr><td>Adams-Moulton k pas</td><td class="centre"><math><mtext>k+1</mtext></math></td></tr>
+<tr><td>Simpson</td><td class="centre">4</td></tr>
+<tr><td>Gauss n points</td><td class="centre">2n</td></tr>
+</tbody>
+</table>
+<h3 class="sous-section" id="s23-2">23.2 Stabilité A-stable</h3>
+<ul class="propre">
+<li>Euler implicite ✓</li>
+<li>Trapèzes ✓</li>
+<li>Méthodes de Gauss (RK implicites) ✓</li>
+<li>Euler explicite ✗</li>
+<li>RK explicites ✗</li>
+<li>Adams-Bashforth ✗</li>
+</ul>
+<h3 class="sous-section" id="s23-3">23.3 Erreurs types</h3>
+<ul class="propre">
+<li><math><mrow><mtext>Arrondi&#x00A0;machine&#x00A0;:&#x00A0;</mtext><mi>ε</mi><mo>≈</mo><mn>2.2</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>16</mn></mrow></msup><mtext>&#x00A0;(double)</mtext></mrow></math></li>
+<li><math><mrow><mtext>Troncature&#x00A0;:&#x00A0;</mtext><mi>O</mi><mo>(</mo><msup><mi>h</mi><mi>p</mi></msup><mo>)</mo></mrow></math></li>
+<li><math><mrow><mtext>Totale&#x00A0;:&#x00A0;</mtext><mfrac><mi>ε</mi><mi>h</mi></mfrac><mo>+</mo><msup><mi>h</mi><mi>p</mi></msup><mtext>&#x00A0;(minimum&#x00A0;pour&#x00A0;</mtext><msub><mi>h</mi><mtext>opt</mtext></msub><mo>=</mo><msup><mi>ε</mi><mrow><mn>1</mn><mo>/</mo><mo>(</mo><mi>p</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow></msup><mo>)</mo></mrow></math></li>
+</ul>
+<h2 class="section" id="s24">24. Pièges complémentaires — Réflexes</h2>
+<table>
+<thead><tr><th>Piège</th><th>Réflexe</th></tr></thead>
+<tbody>
+<tr><td>Newton divergence</td><td><math><mrow><mtext>Vérifier&#x00A0;</mtext><msup><mi>f</mi><mo>′</mo></msup><mo>(</mo><msub><mi>x</mi><mn>0</mn></msub><mo>)</mo><mo>≠</mo><mn>0</mn><mtext>,&#x00A0;</mtext><msub><mi>x</mi><mn>0</mn></msub><mtext>&#x00A0;proche&#x00A0;racine,&#x00A0;</mtext><msup><mi>f</mi><mo>″</mo></msup><mtext>&#x00A0;borné</mtext></mrow></math></td></tr>
+<tr><td>Interpolation équidistante degré &gt; 10</td><td><strong>Runge</strong>&#x00A0;<math><mrow><mo>→</mo><mtext>&#x00A0;Tchebychev&#x00A0;ou&#x00A0;splines</mtext></mrow></math></td></tr>
+<tr><td>Simpson n impair</td><td><strong>Impossible</strong> (nécessite n pair)</td></tr>
+<tr><td>Euler explicite EDO raide</td><td><math><mrow><mi>h</mi><mo>&lt;</mo><mo>&lt;</mo><mn>2</mn><mo>&#x0002F;</mo><mo stretchy="false">&#x0007C;</mo><msub><mi>λ</mi><mi>m</mi></msub><mi>a</mi><mi>x</mi><mo stretchy="false">&#x0007C;</mo><mi>→</mi></mrow></math><strong>impraticable</strong>&#x00A0;<math><mrow><mo>→</mo><mtext>&#x00A0;implicite</mtext></mrow></math></td></tr>
+<tr><td>Gauss-Seidel divergence</td><td><math><mrow><mtext>Matrice&#x00A0;pas&#x00A0;diag.&#x00A0;dominante&#x00A0;→&#x00A0;Jacobi&#x00A0;ou&#x00A0;SOR&#x00A0;(</mtext><mi>ω</mi><mtext>&#x00A0;optimal)</mtext></mrow></math></td></tr>
+<tr><td>Conditionnement</td><td><math><mrow><mtext>cond</mtext><mo>(</mo><mi>A</mi><mo>)</mo><mo>&gt;</mo><mn>1</mn><mo>/</mo><mi>ε</mi><mo>→</mo><mtext>&#x00A0;perte&#x00A0;précision&#x00A0;significative</mtext></mrow></math></td></tr>
+<tr><td>QR vs LU</td><td>LU plus rapide, QR plus stable (moindres carrés)</td></tr>
+<tr><td>Intégrale singularité</td><td>Changement variable ou soustraction avant méthode standard</td></tr>
+</tbody>
+</table>
 
 <footer class="pied">Fiche de révision IAN (Introduction à l'analyse numérique) — IngéSpé S1 2026–2027 — 100 % hors-ligne — MathML natif, sans JavaScript — Contenu fondé sur les cours, TD et annales réels</footer>
 </div>

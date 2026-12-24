@@ -90,7 +90,7 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
 <table>
 <thead><tr><th>Dipôle</th><th>Relation u(i) ou i(u)</th><th>Unité</th></tr></thead>
 <tbody>
-<tr><td>Résistance R</td><td><math><mrow><mi>u</mi><mo>&#x0003D;</mo><mi>R</mi><mi>·</mi><mi>i</mi></mrow></math></td><td class="centre"><math>Ω</math></td></tr>
+<tr><td>Résistance R</td><td><math><mrow><mi>u</mi><mo>&#x0003D;</mo><mi>R</mi><mi>·</mi><mi>i</mi></mrow></math></td><td class="centre"><math><mtext>Ω</mtext></math></td></tr>
 <tr><td>Condensateur C</td><td><math><mrow><mi>i</mi><mo>&#x0003D;</mo><mi>C</mi><mi>·</mi><mi>d</mi><mi>u</mi><mo>&#x0002F;</mo><mi>d</mi><mi>t</mi><mo>&#x0002F;</mo><mi>u</mi><mo>&#x0003D;</mo><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x0002F;</mo><mi>C</mi><mo stretchy="false">&#x00029;</mo><mi>∫</mi><mi>i</mi><mi>d</mi><mi>t</mi></mrow></math></td><td class="centre">F</td></tr>
 <tr><td>Bobine L</td><td><math><mrow><mi>u</mi><mo>&#x0003D;</mo><mi>L</mi><mi>·</mi><mi>d</mi><mi>i</mi><mo>&#x0002F;</mo><mi>d</mi><mi>t</mi><mo>&#x0002F;</mo><mi>i</mi><mo>&#x0003D;</mo><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x0002F;</mo><mi>L</mi><mo stretchy="false">&#x00029;</mo><mi>∫</mi><mi>u</mi><mi>d</mi><mi>t</mi></mrow></math></td><td class="centre">H</td></tr>
 <tr><td>Gén. tension E</td><td>u = E (imposé)</td><td class="centre">V</td></tr>
@@ -113,13 +113,13 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
 <li><strong>L</strong> → court-circuit (u=0, i=cste) </li>
 <li><strong>R</strong> → résistance R </li>
 </ul>
-<div class="note rouge"><strong>Piège :</strong> u_C(0⁺)=u_C(0⁻), i_L(0⁺)=i_L(0⁻)</div>
+<div class="note rouge"><strong>Piège :</strong> u<sub>C</sub>(0⁺)=u<sub>C</sub>(0⁻), i<sub>L</sub>(0⁺)=i<sub>L</sub>(0⁻)</div>
 <h3>1.4 Théorèmes</h3>
 <table>
 <thead><tr><th>Théorème</th><th>Formule</th></tr></thead>
 <tbody>
-<tr><td>Thévenin</td><td> E_Th = u_AB (circuit ouvert), R_Th = u_AB / i_cc (sources annulées) </td></tr>
-<tr><td>Norton</td><td><math>I_N = i_cc (court-circuit), R_N = R_Th</math></td></tr>
+<tr><td>Thévenin</td><td> E<sub>Th</sub> = u<sub>AB</sub> (circuit ouvert), R<sub>Th</sub> = u<sub>AB</sub> / i<sub>cc</sub> (sources annulées) </td></tr>
+<tr><td>Norton</td><td><math><mrow><msub><mi>I</mi><mi>N</mi></msub><mo>=</mo><msub><mi>i</mi><mtext>cc</mtext></msub><mspace width="0.4em"/><mtext>(court-circuit),</mtext><mspace width="0.4em"/><msub><mi>R</mi><mi>N</mi></msub><mo>=</mo><msub><mi>R</mi><mtext>Th</mtext></msub></mrow></math></td></tr>
 <tr><td>Millman</td><td><math><mrow><msub><mi>u</mi><mi>A</mi></msub><mi>B</mi><mo>&#x0003D;</mo><mi>Σ</mi><mo stretchy="false">&#x00028;</mo><msub><mi>E</mi><mi>k</mi></msub><mo>&#x0002F;</mo><msub><mi>R</mi><mi>k</mi></msub><mo stretchy="false">&#x00029;</mo><mo>&#x0002F;</mo><mi>Σ</mi><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x0002F;</mo><msub><mi>R</mi><mi>k</mi></msub><mo stretchy="false">&#x00029;</mo></mrow></math></td></tr>
 <tr><td>Superposition</td><td>Réponse = Σ réponses (autres sources annulées : E→cc, I→co)</td></tr>
 </tbody>
@@ -129,59 +129,59 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
 <h3>2.1 SLCI</h3>
 <ul class="propre">
 <li><strong>Linéaire</strong> : EDO à coeff constants → proportionnalité + additivité </li>
-<li><math><strong>Invariant</strong> : s[e(t-τ)] = s(t-τ)</math></li>
+<li><strong>Invariant</strong> : s[e(t-τ)] = s(t-τ)</li>
 <li><strong>Continu</strong> : signal fonction continue du temps</li>
 </ul>
 <h3>2.2 Ordre 1 — Forme canonique</h3>
-<div class="formule"><math>dy/dt + (1/τ)y = c(t)  —  τ = constante de temps (s)</math></div>
+<div class="formule"><math><mtext>dy/dt + (1/τ)y = c(t)  —  τ = constante de temps (s)</mtext></math></div>
 <div class="card">
 <h3><span class="badge b-meth">Méthode</span>Résolution complète ordre 1</h3>
 <p><span class="etape">1.</span> Forme canonique → identifier τ, c(t) </p>
-<p><span class="etape">2.</span> Homogène : y_h = A·e⁻ᵗ/ᵀ </p>
-<p><span class="etape">3.</span> Particulière y_p selon c(t) : </p>
+<p><span class="etape">2.</span> Homogène : y<sub>h</sub> = A·e⁻ᵗ/ᵀ </p>
+<p><span class="etape">3.</span> Particulière y<sub>p</sub> selon c(t) : </p>
 <ul>
-<li> cste → y_p = c·τ </li>
-<li> Polynôme P_n(t) → Q_n(t) même degré </li>
+<li> cste → y<sub>p</sub> = c·τ </li>
+<li> Polynôme P<sub>n</sub>(t) → Q<sub>n</sub>(t) même degré </li>
 <li><math><mrow><mi>A</mi><mi>·</mi><mi>c</mi><mi>o</mi><mi>s</mi><mo stretchy="false">&#x00028;</mo><mi>ω</mi><mi>t</mi><mo>&#x0002B;</mo><mi>φ</mi><mo stretchy="false">&#x00029;</mo><mi>→</mi><mi>C</mi><mi>·</mi><mi>c</mi><mi>o</mi><mi>s</mi><mo stretchy="false">&#x00028;</mo><mi>ω</mi><mi>t</mi><mo>&#x0002B;</mo><mi>φ</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002B;</mo><mi>D</mi><mi>·</mi><mi>s</mi><mi>i</mi><mi>n</mi><mo stretchy="false">&#x00028;</mo><mi>ω</mi><mi>t</mi><mo>&#x0002B;</mo><mi>φ</mi><mo stretchy="false">&#x00029;</mo></mrow></math></li>
-<li> P_n(t)e^αt → Q_n(t)e^αt (k=n si α≠-1/τ, k=n+1 sinon) </li>
+<li> P<sub>n</sub>(t)e<sup>αt</sup> → Q<sub>n</sub>(t)e<sup>αt</sup> (k=n si α≠-1/τ, k=n+1 sinon) </li>
 </ul>
 <p><span class="etape">4.</span><math><mrow><mi>y</mi><mo>&#x0003D;</mo><msub><mi>y</mi><mi>h</mi></msub><mo>&#x0002B;</mo><msub><mi>y</mi><mi>p</mi></msub></mrow></math></p>
-<p><span class="etape">5.</span> A par condition initiale : y(0) = A + y_p(0) </p>
+<p><span class="etape">5.</span> A par condition initiale : y(0) = A + y<sub>p</sub>(0) </p>
 </div>
-<div class="formule vert"><math>Exemple RC charge : τ = RC, u_C(t) = E(1 - e⁻ᵗ/ᴿᶜ)</math></div>
+<div class="formule vert"><math><mrow><mtext>Exemple RC charge :</mtext><mspace width="0.4em"/><mi>τ</mi><mo>=</mo><mi>R</mi><mi>C</mi><mo>,</mo><mspace width="0.4em"/><msub><mi>u</mi><mi>C</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mi>E</mi><mo>(</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mo>−</mo><mi>t</mi><mo>/</mo><mi>R</mi><mi>C</mi></mrow></msup><mo>)</mo></mrow></math></div>
 <h3>2.3 Ordre 2 — Forme canonique</h3>
 <div class="formule"><math><mrow><msup><mi>y</mi><mi>&#x02033;</mi></msup><mo>&#x0002B;</mo><mn>2</mn><mi>ξ</mi><mi>ω</mi><mi>₀</mi><msup><mi>y</mi><mi>&#x02032;</mi></msup><mo>&#x0002B;</mo><mi>ω</mi><mi>₀</mi><mi>²</mi><mi>y</mi><mo>&#x0003D;</mo><mi>ω</mi><mi>₀</mi><mi>²</mi><msub><mi>y</mi><mi>e</mi></msub><mi>q</mi></mrow></math></div>
 <table>
 <thead><tr><th>Paramètre</th><th>Expression</th></tr></thead>
 <tbody>
-<tr><td><math><mrow><mi>ω</mi><mi>₀</mi></mrow></math></td><td><math>pulsation propre (rad/s)</math></td></tr>
+<tr><td><math><mrow><mi>ω</mi><mi>₀</mi></mrow></math></td><td><math><mtext>pulsation propre (rad/s)</mtext></math></td></tr>
 <tr><td>ξ</td><td>coefficient amortissement</td></tr>
 <tr><td>Q</td><td> 1/(2ξ) = facteur qualité </td></tr>
-<tr><td>τ</td><td><math>1/(ξω₀) = 2Q/ω₀ = temps relaxation</math></td></tr>
+<tr><td>τ</td><td><math><mtext>1/(ξω₀) = 2Q/ω₀ = temps relaxation</mtext></math></td></tr>
 </tbody>
 </table>
-<div class="formule"><math>Discriminant Δ = 4ω₀²(ξ²-1), Ω = ω₀√|ξ²-1|</math></div>
+<div class="formule"><math><mtext>Discriminant Δ = 4ω₀²(ξ²-1), Ω = ω₀√|ξ²-1|</mtext></math></div>
 <table>
-<thead><tr><th>ξ</th><th>Régime</th><th> Solution homogène y_h(t) </th></tr></thead>
+<thead><tr><th>ξ</th><th>Régime</th><th> Solution homogène y<sub>h</sub>(t) </th></tr></thead>
 <tbody>
 <tr><td>0</td><td class="centre">Périodique</td><td><math><mrow><mi>A</mi><mi>·</mi><mi>c</mi><mi>o</mi><mi>s</mi><mo stretchy="false">&#x00028;</mo><mi>ω</mi><mi>₀</mi><mi>t</mi><mo>&#x0002B;</mo><mi>φ</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td></tr>
 <tr><td><math><mrow><mn>0</mn><mo>&#x0003C;</mo><mi>ξ</mi><mo>&#x0003C;</mo><mn>1</mn></mrow></math></td><td class="centre">Pseudo-périodique</td><td><math><mrow><mi>e</mi><mi>⁻</mi><mi>ᵗ</mi><mo>&#x0002F;</mo><mi>ᵀ</mi><mo stretchy="false">[</mo><mi>A</mi><mi>·</mi><mi>c</mi><mi>o</mi><mi>s</mi><mo stretchy="false">&#x00028;</mo><mi>Ω</mi><mi>t</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002B;</mo><mi>B</mi><mi>·</mi><mi>s</mi><mi>i</mi><mi>n</mi><mo stretchy="false">&#x00028;</mo><mi>Ω</mi><mi>t</mi><mo stretchy="false">&#x00029;</mo><mo stretchy="false">]</mo></mrow></math></td></tr>
-<tr><td>1</td><td class="centre">Critique</td><td><math>(A + Bt)e⁻ᵗ/ᵀ</math></td></tr>
-<tr><td><math>&gt;1</math></td><td class="centre">Apériodique</td><td><math><mrow><mi>A</mi><mi>e</mi><mi>⁻</mi><mi>ᵖ</mi><mi>¹</mi><mi>ᵗ</mi><mo>&#x0002B;</mo><mi>B</mi><mi>e</mi><mi>⁻</mi><mi>ᵖ</mi><mi>²</mi><mi>ᵗ</mi><mo>&#x0002C;</mo><mi>p</mi><mi>₁</mi><mo>&#x0002C;</mo><mi>₂</mi><mo>&#x0003D;</mo><mi>ω</mi><mi>₀</mi><mo stretchy="false">&#x00028;</mo><mo>&#x02212;</mo><mi>ξ</mi><mi>±</mi><mi>√</mi><mo stretchy="false">&#x00028;</mo><mi>ξ</mi><mi>²</mi><mo>&#x02212;</mo><mn>1</mn><mo stretchy="false">&#x00029;</mo><mo stretchy="false">&#x00029;</mo></mrow></math></td></tr>
+<tr><td>1</td><td class="centre">Critique</td><td><math><mtext>(A + Bt)e⁻ᵗ/ᵀ</mtext></math></td></tr>
+<tr><td><math><mtext>&gt;1</mtext></math></td><td class="centre">Apériodique</td><td><math><mrow><mi>A</mi><mi>e</mi><mi>⁻</mi><mi>ᵖ</mi><mi>¹</mi><mi>ᵗ</mi><mo>&#x0002B;</mo><mi>B</mi><mi>e</mi><mi>⁻</mi><mi>ᵖ</mi><mi>²</mi><mi>ᵗ</mi><mo>&#x0002C;</mo><mi>p</mi><mi>₁</mi><mo>&#x0002C;</mo><mi>₂</mi><mo>&#x0003D;</mo><mi>ω</mi><mi>₀</mi><mo stretchy="false">&#x00028;</mo><mo>&#x02212;</mo><mi>ξ</mi><mi>±</mi><mi>√</mi><mo stretchy="false">&#x00028;</mo><mi>ξ</mi><mi>²</mi><mo>&#x02212;</mo><mn>1</mn><mo stretchy="false">&#x00029;</mo><mo stretchy="false">&#x00029;</mo></mrow></math></td></tr>
 </tbody>
 </table>
 <h3>2.4 Transformée de Laplace — Propriétés clés</h3>
 <table>
 <thead><tr><th>Propriété</th><th>Formule</th></tr></thead>
 <tbody>
-<tr><td>Linéarité</td><td><math>ℒ{af+bg} = aF+bG</math></td></tr>
-<tr><td>Retard t</td><td><math>ℒ{f(t-τ)} = e⁻ᵖᵀF(p)</math></td></tr>
-<tr><td>Amortissement</td><td><math>ℒ{e⁻ᵃᵗf(t)} = F(p+a)</math></td></tr>
-<tr><td>Dérivation</td><td><math>ℒ{f⁽ⁿ⁾} = pⁿF(p) - pⁿ⁻¹f(0) - ... - f⁽ⁿ⁻¹⁾(0)</math></td></tr>
+<tr><td>Linéarité</td><td><math><mtext>ℒ{af+bg} = aF+bG</mtext></math></td></tr>
+<tr><td>Retard t</td><td><math><mtext>ℒ{f(t-τ)} = e⁻ᵖᵀF(p)</mtext></math></td></tr>
+<tr><td>Amortissement</td><td><math><mtext>ℒ{e⁻ᵃᵗf(t)} = F(p+a)</mtext></math></td></tr>
+<tr><td>Dérivation</td><td><math><mtext>ℒ{f⁽ⁿ⁾} = pⁿF(p) - pⁿ⁻¹f(0) - ... - f⁽ⁿ⁻¹⁾(0)</mtext></math></td></tr>
 <tr><td>Intégration</td><td><math><mrow><mi>ℒ</mi><mrow><mi>∫</mi><mi>₀</mi><mi>ᵗ</mi><mi>f</mi></mrow><mo>&#x0003D;</mo><mi>F</mi><mo stretchy="false">&#x00028;</mo><mi>p</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002F;</mo><mi>p</mi><mo>&#x0002B;</mo><mi>f</mi><mo stretchy="false">&#x00028;</mo><mn>0</mn><mo stretchy="false">&#x00029;</mo><mo>&#x0002F;</mo><mi>p</mi></mrow></math></td></tr>
-<tr><td>Convolution</td><td><math>ℒ{h*e} = H(p)E(p)</math></td></tr>
+<tr><td>Convolution</td><td><math><mtext>ℒ{h*e} = H(p)E(p)</mtext></math></td></tr>
 <tr><td>Valeur initiale</td><td><math><mrow><mi>f</mi><mo stretchy="false">&#x00028;</mo><mn>0</mn><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mi>l</mi><mi>i</mi><mi>m</mi><mi>p</mi><mi>→</mi><mi>∞</mi><mi>p</mi><mi>F</mi><mo stretchy="false">&#x00028;</mo><mi>p</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td></tr>
-<tr><td>Valeur finale</td><td><math>f(∞) = lim p→0 pF(p) (si stable)</math></td></tr>
+<tr><td>Valeur finale</td><td><math><mtext>f(∞) = lim p→0 pF(p) (si stable)</mtext></math></td></tr>
 </tbody>
 </table>
 <h3>Table TL</h3>
@@ -189,9 +189,9 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
 <thead><tr><th>f(t)</th><th>F(p)</th></tr></thead>
 <tbody>
 <tr><td><math><mrow><mi>δ</mi><mo stretchy="false">&#x00028;</mo><mi>t</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td><td>1</td></tr>
-<tr><td>u(t)</td><td><math>1/p</math></td></tr>
-<tr><td>tⁿu(t)</td><td><math>n!/pⁿ⁺¹</math></td></tr>
-<tr><td>e⁻ᵃᵗu(t)</td><td><math>1/(p+a)</math></td></tr>
+<tr><td>u(t)</td><td><math><mtext>1/p</mtext></math></td></tr>
+<tr><td>tⁿu(t)</td><td><math><mtext>n!/pⁿ⁺¹</mtext></math></td></tr>
+<tr><td>e⁻ᵃᵗu(t)</td><td><math><mtext>1/(p+a)</mtext></math></td></tr>
 <tr><td><math><mrow><mi>s</mi><mi>i</mi><mi>n</mi><mo stretchy="false">&#x00028;</mo><mi>ω</mi><mi>t</mi><mo stretchy="false">&#x00029;</mo><mi>u</mi><mo stretchy="false">&#x00028;</mo><mi>t</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td><td><math><mrow><mi>ω</mi><mo>&#x0002F;</mo><mo stretchy="false">&#x00028;</mo><mi>p</mi><mi>²</mi><mo>&#x0002B;</mo><mi>ω</mi><mi>²</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td></tr>
 <tr><td><math><mrow><mi>c</mi><mi>o</mi><mi>s</mi><mo stretchy="false">&#x00028;</mo><mi>ω</mi><mi>t</mi><mo stretchy="false">&#x00029;</mo><mi>u</mi><mo stretchy="false">&#x00028;</mo><mi>t</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td><td><math><mrow><mi>p</mi><mo>&#x0002F;</mo><mo stretchy="false">&#x00028;</mo><mi>p</mi><mi>²</mi><mo>&#x0002B;</mo><mi>ω</mi><mi>²</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td></tr>
 <tr><td><math><mrow><mi>e</mi><mi>⁻</mi><mi>ᵃ</mi><mi>ᵗ</mi><mi>s</mi><mi>i</mi><mi>n</mi><mo stretchy="false">&#x00028;</mo><mi>ω</mi><mi>t</mi><mo stretchy="false">&#x00029;</mo><mi>u</mi><mo stretchy="false">&#x00028;</mo><mi>t</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td><td><math><mrow><mi>ω</mi><mo>&#x0002F;</mo><mo stretchy="false">&#x00028;</mo><mo stretchy="false">&#x00028;</mo><mi>p</mi><mo>&#x0002B;</mo><mi>a</mi><mo stretchy="false">&#x00029;</mo><mi>²</mi><mo>&#x0002B;</mo><mi>ω</mi><mi>²</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td></tr>
@@ -209,37 +209,37 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
 <table>
 <thead><tr><th>Puissance</th><th>Formule</th><th>Unité</th></tr></thead>
 <tbody>
-<tr><td>Instantanée</td><td><math>p(t) = u(t)i(t)</math></td><td>W</td></tr>
+<tr><td>Instantanée</td><td><math><mtext>p(t) = u(t)i(t)</mtext></math></td><td>W</td></tr>
 <tr><td>Active (moyenne)</td><td><math><mrow><mi>P</mi><mo>&#x0003D;</mo><msub><mi>U</mi><mi>r</mi></msub><mi>m</mi><mi>s</mi><mi>·</mi><msub><mi>I</mi><mi>r</mi></msub><mi>m</mi><mi>s</mi><mi>·</mi><mi>c</mi><mi>o</mi><mi>s</mi><mo stretchy="false">&#x00028;</mo><msub><mi>φ</mi><mi>u</mi></msub><mo>&#x02212;</mo><msub><mi>φ</mi><mi>i</mi></msub><mo stretchy="false">&#x00029;</mo></mrow></math></td><td>W</td></tr>
 <tr><td>Réactive</td><td><math><mrow><mi>Q</mi><mo>&#x0003D;</mo><msub><mi>U</mi><mi>r</mi></msub><mi>m</mi><mi>s</mi><mi>·</mi><msub><mi>I</mi><mi>r</mi></msub><mi>m</mi><mi>s</mi><mi>·</mi><mi>s</mi><mi>i</mi><mi>n</mi><mo stretchy="false">&#x00028;</mo><msub><mi>φ</mi><mi>u</mi></msub><mo>&#x02212;</mo><msub><mi>φ</mi><mi>i</mi></msub><mo stretchy="false">&#x00029;</mo></mrow></math></td><td>var</td></tr>
 <tr><td>Apparente</td><td><math><mrow><mi>S</mi><mo>&#x0003D;</mo><msub><mi>U</mi><mi>r</mi></msub><mi>m</mi><mi>s</mi><mi>·</mi><msub><mi>I</mi><mi>r</mi></msub><mi>m</mi><mi>s</mi><mo>&#x0003D;</mo><mi>√</mi><mo stretchy="false">&#x00028;</mo><mi>P</mi><mi>²</mi><mo>&#x0002B;</mo><mi>Q</mi><mi>²</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td><td>VA</td></tr>
 <tr><td>Facteur puissance</td><td><math><mrow><mi>c</mi><mi>o</mi><mi>s</mi><mi>φ</mi><mo>&#x0003D;</mo><mi>P</mi><mo>&#x0002F;</mo><mi>S</mi></mrow></math></td><td>—</td></tr>
 </tbody>
 </table>
-<div class="formule"><math>Triangle des puissances : S² = P² + Q², φ = arctan(Q/P)</math></div>
-<div class="formule"><math>Correction FP : C en // pour charge inductive (Q&gt;0) → Q_C = -Q_charge</math></div>
+<div class="formule"><math><mtext>Triangle des puissances : S² = P² + Q², φ = arctan(Q/P)</mtext></math></div>
+<div class="formule"><math><mrow><mtext>Correction FP : C en // pour charge inductive</mtext><mspace width="0.4em"/><mo>(</mo><mi>Q</mi><mo>&gt;</mo><mn>0</mn><mo>)</mo><mo>→</mo><mspace width="0.3em"/><msub><mi>Q</mi><mi>C</mi></msub><mo>=</mo><mo>−</mo><msub><mi>Q</mi><mtext>charge</mtext></msub></mrow></math></div>
 <!-- 4. FILTRAGE & FOURIER -->
 <h2>4. Filtrage &amp; Fourier (Chap. 3)</h2>
 <h3>4.1 Fonction de transfert</h3>
 <div class="formule"><math><mrow><mi>H</mi><mo stretchy="false">&#x00028;</mo><mi>j</mi><mi>ω</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mi>S</mi><mo stretchy="false">&#x00028;</mo><mi>j</mi><mi>ω</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002F;</mo><mi>E</mi><mo stretchy="false">&#x00028;</mo><mi>j</mi><mi>ω</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mi>G</mi><mo stretchy="false">&#x00028;</mo><mi>ω</mi><mo stretchy="false">&#x00029;</mo><msup><mi>e</mi><mrow><mi>j</mi><mi>φ</mi><mo stretchy="false">&#x00028;</mo><mi>ω</mi><mo stretchy="false">&#x00029;</mo></mrow></msup></mrow></math></div>
 <ul class="propre">
-<li><math><strong>Gain</strong> : G(ω) = |H(jω)|, en dB : G_dB = 20 log₁₀ G</math></li>
+<li><strong>Gain</strong> : G(ω) = |H(jω)|, en dB : G<sub>dB</sub> = 20 log₁₀ G </li>
 <li><strong>Phase</strong><math><mrow><mi>:</mi><mi>φ</mi><mo stretchy="false">&#x00028;</mo><mi>ω</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mi>a</mi><mi>r</mi><mi>g</mi><mi>H</mi><mo stretchy="false">&#x00028;</mo><mi>j</mi><mi>ω</mi><mo stretchy="false">&#x00029;</mo></mrow></math></li>
 </ul>
 <h3>4.2 Filtres ordre 1</h3>
 <table>
 <thead><tr><th>Type</th><th>H(p)</th><th>Forme canonique</th><th>Fréquence coupure</th></tr></thead>
 <tbody>
-<tr><td>Passe-bas</td><td><math>1/(1+τp)</math></td><td><math>G₀/(1+τp)</math></td><td><math><mrow><msub><mi>f</mi><mi>c</mi></msub><mo>&#x0003D;</mo><mn>1</mn><mo>&#x0002F;</mo><mo stretchy="false">&#x00028;</mo><mn>2</mn><mi>π</mi><mi>τ</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002C;</mo><mi>G</mi><mo>&#x0003D;</mo><mo>&#x02212;</mo><mn>3</mn><mi>d</mi><mi>B</mi></mrow></math></td></tr>
-<tr><td>Passe-haut</td><td><math>τp/(1+τp)</math></td><td><math><mrow><mi>G</mi><mi>₀</mi><mi>·</mi><mi>τ</mi><mi>p</mi><mo>&#x0002F;</mo><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x0002B;</mo><mi>τ</mi><mi>p</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td><td><math><mrow><msub><mi>f</mi><mi>c</mi></msub><mo>&#x0003D;</mo><mn>1</mn><mo>&#x0002F;</mo><mo stretchy="false">&#x00028;</mo><mn>2</mn><mi>π</mi><mi>τ</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td></tr>
+<tr><td>Passe-bas</td><td><math><mtext>1/(1+τp)</mtext></math></td><td><math><mtext>G₀/(1+τp)</mtext></math></td><td><math><mrow><msub><mi>f</mi><mi>c</mi></msub><mo>&#x0003D;</mo><mn>1</mn><mo>&#x0002F;</mo><mo stretchy="false">&#x00028;</mo><mn>2</mn><mi>π</mi><mi>τ</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002C;</mo><mi>G</mi><mo>&#x0003D;</mo><mo>&#x02212;</mo><mn>3</mn><mi>d</mi><mi>B</mi></mrow></math></td></tr>
+<tr><td>Passe-haut</td><td><math><mtext>τp/(1+τp)</mtext></math></td><td><math><mrow><mi>G</mi><mi>₀</mi><mi>·</mi><mi>τ</mi><mi>p</mi><mo>&#x0002F;</mo><mo stretchy="false">&#x00028;</mo><mn>1</mn><mo>&#x0002B;</mo><mi>τ</mi><mi>p</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td><td><math><mrow><msub><mi>f</mi><mi>c</mi></msub><mo>&#x0003D;</mo><mn>1</mn><mo>&#x0002F;</mo><mo stretchy="false">&#x00028;</mo><mn>2</mn><mi>π</mi><mi>τ</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td></tr>
 </tbody>
 </table>
-<div class="note bleu"><strong>Bode asymptotes :</strong> PB : 0 dB avant f_c, -20 dB/déc après | PH : +20 dB/déc avant f_c, 0 dB après | Phase : 0° → -90° (PB) / +90° → 0° (PH), -45° à f_c</div>
+<div class="note bleu"><strong>Bode asymptotes :</strong> PB : 0 dB avant f<sub>c</sub>, -20 dB/déc après | PH : +20 dB/déc avant f<sub>c</sub>, 0 dB après | Phase : 0° → -90° (PB) / +90° → 0° (PH), -45° à f<sub>c</sub></div>
 <h3>4.3 Filtres ordre 2</h3>
 <div class="formule"><math><mrow><mi>H</mi><mo stretchy="false">&#x00028;</mo><mi>p</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mi>G</mi><mi>₀</mi><mi>·</mi><mi>ω</mi><mi>₀</mi><mi>²</mi><mo>&#x0002F;</mo><mo stretchy="false">&#x00028;</mo><mi>p</mi><mi>²</mi><mo>&#x0002B;</mo><mn>2</mn><mi>ξ</mi><mi>ω</mi><mi>₀</mi><mi>p</mi><mo>&#x0002B;</mo><mi>ω</mi><mi>₀</mi><mi>²</mi><mo stretchy="false">&#x00029;</mo><mo stretchy="false">&#x00028;</mo><mi>P</mi><mi>B</mi><mo stretchy="false">&#x00029;</mo></mrow></math></div>
 <ul class="propre">
 <li><strong>Q</strong><math><mrow><mo>&#x0003D;</mo><mn>1</mn><mo>&#x0002F;</mo><mo stretchy="false">&#x00028;</mo><mn>2</mn><mi>ξ</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002C;</mo><mi>σ</mi><mo>&#x0003D;</mo><mi>ξ</mi><mi>ω</mi><mi>₀</mi><mo>&#x0002C;</mo></mrow></math><strong>Bande passante</strong><math><mrow><mi>≈</mi><mi>ω</mi><mi>₀</mi><mo>&#x0002F;</mo><mi>Q</mi><mo stretchy="false">&#x00028;</mo><mi>ξ</mi><mo>&#x0003C;</mo><mn>1</mn><mo>&#x0002F;</mo><mi>√</mi><mn>2</mn><mo stretchy="false">&#x00029;</mo></mrow></math></li>
-<li><strong>Résonance</strong> : si ξ &lt; 1/√2 → G_max = G₀/(2ξ√(1-ξ²)) à ω_r = ω₀√(1-2ξ²) </li>
+<li><strong>Résonance</strong> : si ξ &lt; 1/√2 → G<sub>max</sub> = G₀/(2ξ√(1-ξ²)) à ω<sub>r</sub> = ω₀√(1-2ξ²) </li>
 </ul>
 <table>
 <thead><tr><th>Type</th><th>H(p)</th></tr></thead>
@@ -254,13 +254,13 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
 <div class="formule"><math><mrow><mi>s</mi><mo stretchy="false">&#x00028;</mo><mi>t</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mi>a</mi><mi>₀</mi><mo>&#x0002F;</mo><mn>2</mn><mo>&#x0002B;</mo><mi>Σ</mi><mo stretchy="false">[</mo><msub><mi>a</mi><mi>n</mi></msub><mi>c</mi><mi>o</mi><mi>s</mi><mo stretchy="false">&#x00028;</mo><mi>n</mi><mi>ω</mi><mi>₀</mi><mi>t</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002B;</mo><msub><mi>b</mi><mi>n</mi></msub><mi>s</mi><mi>i</mi><mi>n</mi><mo stretchy="false">&#x00028;</mo><mi>n</mi><mi>ω</mi><mi>₀</mi><mi>t</mi><mo stretchy="false">&#x00029;</mo><mo stretchy="false">]</mo><mi>—</mi><mi>ω</mi><mi>₀</mi><mo>&#x0003D;</mo><mn>2</mn><mi>π</mi><mo>&#x0002F;</mo><mi>T</mi></mrow></math></div>
 <ul class="propre">
 <li><math display="block"><mrow><mi>a</mi><mi>₀</mi><mo>&#x0003D;</mo><mo stretchy="false">&#x00028;</mo><mn>2</mn><mo>&#x0002F;</mo><mi>T</mi><mo stretchy="false">&#x00029;</mo><mi>∫</mi><mi>₀</mi><mi>ᵀ</mi><mi>s</mi><mo stretchy="false">&#x00028;</mo><mi>t</mi><mo stretchy="false">&#x00029;</mo><mi>d</mi><mi>t</mi><mo>&#x0002C;</mo><msub><mi>a</mi><mi>n</mi></msub><mo>&#x0003D;</mo><mo stretchy="false">&#x00028;</mo><mn>2</mn><mo>&#x0002F;</mo><mi>T</mi><mo stretchy="false">&#x00029;</mo><mi>∫</mi><mi>₀</mi><mi>ᵀ</mi><mi>s</mi><mo stretchy="false">&#x00028;</mo><mi>t</mi><mo stretchy="false">&#x00029;</mo><mi>c</mi><mi>o</mi><mi>s</mi><mo stretchy="false">&#x00028;</mo><mi>n</mi><mi>ω</mi><mi>₀</mi><mi>t</mi><mo stretchy="false">&#x00029;</mo><mi>d</mi><mi>t</mi><mo>&#x0002C;</mo><msub><mi>b</mi><mi>n</mi></msub><mo>&#x0003D;</mo><mo stretchy="false">&#x00028;</mo><mn>2</mn><mo>&#x0002F;</mo><mi>T</mi><mo stretchy="false">&#x00029;</mo><mi>∫</mi><mi>₀</mi><mi>ᵀ</mi><mi>s</mi><mo stretchy="false">&#x00028;</mo><mi>t</mi><mo stretchy="false">&#x00029;</mo><mi>s</mi><mi>i</mi><mi>n</mi><mo stretchy="false">&#x00028;</mo><mi>n</mi><mi>ω</mi><mi>₀</mi><mi>t</mi><mo stretchy="false">&#x00029;</mo><mi>d</mi><mi>t</mi></mrow></math></li>
-<li><strong>Spectre</strong> : raies à nω₀, amplitude C_n = √(a_n²+b_n²) </li>
+<li><strong>Spectre</strong> : raies à nω₀, amplitude C<sub>n</sub> = √(a<sub>n</sub>²+b<sub>n</sub>²) </li>
 </ul>
 <table>
-<thead><tr><th>Signal</th><th><math>a₀</math></th><th><math><mrow><msub><mi>a</mi><mi>n</mi></msub></mrow></math></th><th><math><mrow><msub><mi>b</mi><mi>n</mi></msub></mrow></math></th></tr></thead>
+<thead><tr><th>Signal</th><th><math><mtext>a₀</mtext></math></th><th><math><mrow><msub><mi>a</mi><mi>n</mi></msub></mrow></math></th><th><math><mrow><msub><mi>b</mi><mi>n</mi></msub></mrow></math></th></tr></thead>
 <tbody>
-<tr><td>Carré (amplitude A, 50%)</td><td>0</td><td>0</td><td><math>4A/(nπ) pour n impair</math></td></tr>
-<tr><td>Triangulaire (amplitude A)</td><td>0</td><td><math>8A/(π²n²) (-1)^((n-1)/2) (n impair)</math></td><td>0</td></tr>
+<tr><td>Carré (amplitude A, 50%)</td><td>0</td><td>0</td><td><math><mtext>4A/(nπ) pour n impair</mtext></math></td></tr>
+<tr><td>Triangulaire (amplitude A)</td><td>0</td><td><math><mrow><mfrac><mrow><mn>8</mn><mi>A</mi></mrow><mrow><msup><mi>π</mi><mn>2</mn></msup><msup><mi>n</mi><mn>2</mn></msup></mrow></mfrac><msup><mrow><mo>(</mo><mo>−</mo><mn>1</mn><mo>)</mo></mrow><mrow><mo>(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo>)</mo><mo>/</mo><mn>2</mn></mrow></msup><mspace width="0.4em"/><mtext>(n impair)</mtext></mrow></math></td><td>0</td></tr>
 </tbody>
 </table>
 <!-- 5. AOP -->
@@ -268,16 +268,16 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
 <h3>5.1 AOP idéal</h3>
 <ul class="propre">
 <li><strong>Modèle</strong><math><mrow><mi>:</mi><msub><mi>A</mi><mi>o</mi></msub><mi>l</mi><mi>→</mi><mi>∞</mi><mo>&#x0002C;</mo><msub><mi>Z</mi><mi>e</mi></msub><mi>n</mi><mi>t</mi><mi>r</mi><mi>é</mi><mi>e</mi><mi>→</mi><mi>∞</mi><mo>&#x0002C;</mo><msub><mi>Z</mi><mi>s</mi></msub><mi>o</mi><mi>r</mi><mi>t</mi><mi>i</mi><mi>e</mi><mo>&#x0003D;</mo><mn>0</mn></mrow></math></li>
-<li><strong>Mode linéaire</strong> : u_+ = u_- (contre-réaction négative), i_+ = i_- = 0</li>
-<li><strong>Mode saturé</strong> : |u_s| = V_sat (alimentation) </li>
+<li><strong>Mode linéaire</strong> : u<sub>+</sub> = u<sub>-</sub> (contre-réaction négative), i<sub>+</sub> = i<sub>-</sub> = 0</li>
+<li><strong>Mode saturé</strong> : |u<sub>s</sub>| = V<sub>sat</sub> (alimentation) </li>
 </ul>
 <h3>5.2 Montages de base</h3>
 <table>
 <thead><tr><th>Montage</th><th>Gain</th><th>Phase</th></tr></thead>
 <tbody>
-<tr><td><math>Suiveur (s = e)</math></td><td class="centre">1</td><td class="centre"><math>0°</math></td></tr>
-<tr><td><math>Inverseur (s = -(R₂/R₁)e)</math></td><td class="centre"><math>-R₂/R₁</math></td><td class="centre"><math>180°</math></td></tr>
-<tr><td><math>Non-inverseur (s = (1+R₂/R₁)e)</math></td><td class="centre"><math>1+R₂/R₁</math></td><td class="centre"><math>0°</math></td></tr>
+<tr><td><math><mtext>Suiveur (s = e)</mtext></math></td><td class="centre">1</td><td class="centre"><math><mtext>0°</mtext></math></td></tr>
+<tr><td><math><mtext>Inverseur (s = -(R₂/R₁)e)</mtext></math></td><td class="centre"><math><mtext>-R₂/R₁</mtext></math></td><td class="centre"><math><mtext>180°</mtext></math></td></tr>
+<tr><td><math><mtext>Non-inverseur (s = (1+R₂/R₁)e)</mtext></math></td><td class="centre"><math><mtext>1+R₂/R₁</mtext></math></td><td class="centre"><math><mtext>0°</mtext></math></td></tr>
 </tbody>
 </table>
 <h3>5.3 Filtres actifs</h3>
@@ -290,19 +290,19 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
 <h2>6. Formulaire Synthèse Rapide</h2>
 <h3>EDO — Solution particulière type</h3>
 <table>
-<thead><tr><th>Forçage c(t)</th><th> Solution particulière y_p </th></tr></thead>
+<thead><tr><th>Forçage c(t)</th><th> Solution particulière y<sub>p</sub> </th></tr></thead>
 <tbody>
-<tr><td>Cste K</td><td><math>K·τ (ordre 1), K (ordre 2)</math></td></tr>
-<tr><td><math><mrow><msub><mi>P</mi><mi>n</mi></msub><mo stretchy="false">&#x00028;</mo><mi>t</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td><td> Q_n(t) même degré </td></tr>
+<tr><td>Cste K</td><td><math><mtext>K·τ (ordre 1), K (ordre 2)</mtext></math></td></tr>
+<tr><td><math><mrow><msub><mi>P</mi><mi>n</mi></msub><mo stretchy="false">&#x00028;</mo><mi>t</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td><td> Q<sub>n</sub>(t) même degré </td></tr>
 <tr><td><math><mrow><mi>A</mi><mi>c</mi><mi>o</mi><mi>s</mi><mo stretchy="false">&#x00028;</mo><mi>ω</mi><mi>t</mi><mo>&#x0002B;</mo><mi>φ</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td><td><math><mrow><mi>C</mi><mi>c</mi><mi>o</mi><mi>s</mi><mo stretchy="false">&#x00028;</mo><mi>ω</mi><mi>t</mi><mo>&#x0002B;</mo><mi>φ</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0002B;</mo><mi>D</mi><mi>s</mi><mi>i</mi><mi>n</mi><mo stretchy="false">&#x00028;</mo><mi>ω</mi><mi>t</mi><mo>&#x0002B;</mo><mi>φ</mi><mo stretchy="false">&#x00029;</mo></mrow></math></td></tr>
-<tr><td><math><mrow><msub><mi>P</mi><mi>n</mi></msub><mo stretchy="false">&#x00028;</mo><mi>t</mi><mo stretchy="false">&#x00029;</mo><msup><mi>e</mi><mi>α</mi></msup><mi>t</mi></mrow></math></td><td> Q_n(t)e^αt (k=n si α≠pôle, k=n+1 si α=pôle) </td></tr>
+<tr><td><math><mrow><msub><mi>P</mi><mi>n</mi></msub><mo stretchy="false">&#x00028;</mo><mi>t</mi><mo stretchy="false">&#x00029;</mo><msup><mi>e</mi><mi>α</mi></msup><mi>t</mi></mrow></math></td><td> Q<sub>n</sub>(t)e<sup>αt</sup> (k=n si α≠pôle, k=n+1 si α=pôle) </td></tr>
 </tbody>
 </table>
 <h3>Bode — Règles</h3>
 <ul class="propre">
 <li><strong>Pente</strong> : ±20 dB/déc par ordre (1er ordre), ±40 dB/déc (2nd ordre) </li>
-<li><strong>Fréquence -3dB</strong> : f_c = 1/(2πτ) (ordre 1), f_0 = ω₀/(2π) (ordre 2) </li>
-<li><strong> Phase à f_c/f_0 </strong> : -45° (ordre 1), -90° (ordre 2, ξ=1/√2) </li>
+<li><strong>Fréquence -3dB</strong> : f<sub>c</sub> = 1/(2πτ) (ordre 1), f<sub>0</sub> = ω₀/(2π) (ordre 2) </li>
+<li><strong> Phase à f<sub>c</sub>/f<sub>0</sub> </strong> : -45° (ordre 1), -90° (ordre 2, ξ=1/√2) </li>
 </ul>
 <h3>Puissances</h3>
 <ul class="propre">
@@ -314,13 +314,13 @@ nav.fiches-nav a.fiches-swap:hover{background:#0a5c54}
 <table>
 <thead><tr><th>Piège</th><th>Réflexe</th></tr></thead>
 <tbody>
-<tr><td>Conditions initiales 0⁻ vs 0⁺</td><td><math>u_C et i_L continus → valeurs 0⁻ = 0⁺</math></td></tr>
-<tr><td>Régime permanent</td><td><math>C→circuit ouvert, L→court-circuit</math></td></tr>
-<tr><td>Formalisme complexe</td><td><math>Conventions : U = ZI, φ = arg(U)-arg(I)</math></td></tr>
-<tr><td><math>Bode : -3dB vs f_c</math></td><td> f_c = 1/(2πτ) seulement si gain 0dB à BF </td></tr>
-<tr><td>AOP : contre-réaction</td><td>Vérifier u_+ = u_- (linéaire) ou saturation</td></tr>
+<tr><td>Conditions initiales 0⁻ vs 0⁺</td><td><math><mrow><msub><mi>u</mi><mi>C</mi></msub><mspace width="0.3em"/><mtext>et</mtext><mspace width="0.3em"/><msub><mi>i</mi><mi>L</mi></msub><mspace width="0.3em"/><mtext>continus → valeurs</mtext><mspace width="0.3em"/><msup><mn>0</mn><mo>−</mo></msup><mo>=</mo><msup><mn>0</mn><mo>+</mo></msup></mrow></math></td></tr>
+<tr><td>Régime permanent</td><td><math><mtext>C→circuit ouvert, L→court-circuit</mtext></math></td></tr>
+<tr><td>Formalisme complexe</td><td><math><mtext>Conventions : U = ZI, φ = arg(U)-arg(I)</mtext></math></td></tr>
+<tr><td><math><mrow><mtext>Bode : -3dB vs</mtext><mspace width="0.4em"/><msub><mi>f</mi><mi>c</mi></msub></mrow></math></td><td> f<sub>c</sub> = 1/(2πτ) seulement si gain 0dB à BF </td></tr>
+<tr><td>AOP : contre-réaction</td><td>Vérifier u<sub>+</sub> = u<sub>-</sub> (linéaire) ou saturation</td></tr>
 <tr><td> Ordre 2 : Q et ξ </td><td> Q = 1/(2ξ), résonance seulement si ξ &lt; 1/√2 </td></tr>
-<tr><td><math>Fourier : signaux pairs/impairs</math></td><td><math>Pair → b_n=0, Impair → a_n=0</math></td></tr>
+<tr><td><math><mtext>Fourier : signaux pairs/impairs</mtext></math></td><td><math><mrow><mtext>Pair →</mtext><mspace width="0.3em"/><msub><mi>b</mi><mi>n</mi></msub><mo>=</mo><mn>0</mn><mo>,</mo><mspace width="0.4em"/><mtext>Impair →</mtext><mspace width="0.3em"/><msub><mi>a</mi><mi>n</mi></msub><mo>=</mo><mn>0</mn></mrow></math></td></tr>
 </tbody>
 </table>
 <footer>Généré depuis revisions_signaux_complet.html — Version compacte pour révision express</footer>

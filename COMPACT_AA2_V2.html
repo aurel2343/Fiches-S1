@@ -96,7 +96,7 @@ L.append(x) # ajoute à la fin (in-place)
 L + M       # concaténation (nouvelle liste)
 L * k       # répétition k fois
 </code></pre>
-<div class="formule"><math><strong>Astuces :</strong> <code>L[-1]</code> dernier, <code>L[::-1]</code> inverse, <code>L[a:]</code> debut/fin si omis</math></div>
+<div class="formule"><strong>Astuces :</strong> <code>L[-1]</code> dernier, <code>L[::-1]</code> inverse, <code>L[a:]</code> debut/fin si omis</div>
 <h3>1.2 Fonctions utiles</h3>
 <pre><code> len(L), min(L), max(L), sum(L)
 list(range(debut, fin, pas))  # ex: list(range(0,100,10)) -&gt; [0,10,...,90] </code></pre>
@@ -160,10 +160,10 @@ add5(3)  # 8
 <table>
 <thead><tr><th>Fonction</th><th>Récursive</th><th>Itérative préférée</th></tr></thead>
 <tbody>
-<tr><td>Factorielle</td><td><math><code>n * fact(n-1)</code></math></td><td>boucle for</td></tr>
-<tr><td>Fibonacci</td><td><math><code>fib(n-1)+fib(n-2)</code></math></td><td><strong>exponentielle !</strong> → DP/mémoïsation </td></tr>
-<tr><td>Puissance</td><td><math><code>x * pow(x,n-1)</code></math></td><td><math><code>x**n</code> ou exponentiation rapide</math></td></tr>
-<tr><td>PGCD (Euclide)</td><td><math><code>pgcd(b, a%b)</code></math></td><td><math><code>while b: a,b = b,a%b</code></math></td></tr>
+<tr><td>Factorielle</td><td><code>n * fact(n-1)</code></td><td>boucle for</td></tr>
+<tr><td>Fibonacci</td><td><code>fib(n-1)+fib(n-2)</code></td><td><strong>exponentielle !</strong> → DP/mémoïsation </td></tr>
+<tr><td>Puissance</td><td><code>x * pow(x,n-1)</code></td><td><code>x**n</code> ou exponentiation rapide</td></tr>
+<tr><td>PGCD (Euclide)</td><td><code>pgcd(b, a%b)</code></td><td><code>while b: a,b = b,a%b</code></td></tr>
 </tbody>
 </table>
 <h3>4.4 Récursion sur listes</h3>
@@ -187,7 +187,7 @@ def somme_idx(L, i=0):
 <tr><td> O(log n) </td><td>Logarithmique</td><td>recherche dichotomique, heap</td></tr>
 <tr><td>O(n)</td><td>Linéaire</td><td>parcours liste, recherche séquentielle</td></tr>
 <tr><td> O(n log n) </td><td>Linéarithmique</td><td>tri fusion, tri rapide (moyen), heap sort</td></tr>
-<tr><td><math>O(n²)</math></td><td>Quadratique</td><td>tri bulle/insertion/selection, boucles imbriquées</td></tr>
+<tr><td><math><mtext>O(n²)</mtext></math></td><td>Quadratique</td><td>tri bulle/insertion/selection, boucles imbriquées</td></tr>
 <tr><td>O(2ⁿ)</td><td>Exponentielle</td><td>récursif naive fib, sous-ensembles</td></tr>
 <tr><td>O(n!)</td><td>Factorielle</td><td>permutations, TSP brute force</td></tr>
 </tbody>
@@ -199,7 +199,7 @@ def somme_idx(L, i=0):
 <li><strong>Parcours liste</strong> : O(n) tous cas</li>
 </ul>
 <h3>5.4 Master Theorem</h3>
-<div class="formule"><math>T(n) = a·T(n/b) + f(n), a ≥ 1, b > 1</math></div>
+<div class="formule"><math><mtext>T(n) = a·T(n/b) + f(n), a ≥ 1, b > 1</mtext></math></div>
 <table>
 <thead><tr><th>Cas</th><th>Condition</th><th>T(n)</th></tr></thead>
 <tbody>
@@ -208,21 +208,21 @@ def somme_idx(L, i=0):
 <tr><td>3</td><td><math><mrow><mi>f</mi><mo stretchy="false">&#x00028;</mo><mi>n</mi><mo stretchy="false">&#x00029;</mo><mo>&#x0003D;</mo><mi>&#x003A9;</mi><mo stretchy="false">&#x00028;</mo><msup><mi>n</mi><mrow><msub><mi>log</mi><mi>b</mi></msub><mi>a</mi><mo>&#x0002B;</mo><mi>&#x003B5;</mi></mrow></msup><mo stretchy="false">&#x00029;</mo><mo>&#x0002C;</mo><mtext>&#x000A0;</mtext><mi>a</mi><mo>&#x000B7;</mo><mi>f</mi><mo stretchy="false">&#x00028;</mo><mi>n</mi><mo>&#x0002F;</mo><mi>b</mi><mo stretchy="false">&#x00029;</mo><mo>&#x02264;</mo><mi>c</mi><mo>&#x000B7;</mo><mi>f</mi><mo stretchy="false">&#x00028;</mo><mi>n</mi><mo stretchy="false">&#x00029;</mo><mtext>&#x000A0;</mtext><mo stretchy="false">&#x00028;</mo><mi>c</mi><mo>&#x0003C;</mo><mn>1</mn><mo stretchy="false">&#x00029;</mo></mrow></math></td><td><math><mrow><mi>&#x00398;</mi><mo stretchy="false">&#x00028;</mo><mi>f</mi><mo stretchy="false">&#x00028;</mo><mi>n</mi><mo stretchy="false">&#x00029;</mo><mo stretchy="false">&#x00029;</mo></mrow></math></td></tr>
 </tbody>
 </table>
-<div class="formule vert"><math>Exemples : Fusion T(n)=2T(n/2)+O(n) → Θ(n log n) | Binaire T(n)=T(n/2)+O(1) → Θ(log n)</math></div>
+<div class="formule vert"><math><mtext>Exemples : Fusion T(n)=2T(n/2)+O(n) → Θ(n log n) | Binaire T(n)=T(n/2)+O(1) → Θ(log n)</mtext></math></div>
 <h3>5.5 Complexité Python — Pièges</h3>
 <table>
 <thead><tr><th>Opération</th><th>Complexité</th><th>Note</th></tr></thead>
 <tbody>
-<tr><td><math><code>L.append(x)</code></math></td><td class="centre">O(1) amorti</td><td></td></tr>
-<tr><td><math><code>L.insert(0,x)</code></math></td><td class="centre">O(n)</td><td>décalage</td></tr>
-<tr><td><math><code>L.pop()</code></math></td><td class="centre">O(1)</td><td></td></tr>
-<tr><td><math><code>L.pop(0)</code></math></td><td class="centre">O(n)</td><td>décalage</td></tr>
-<tr><td><math><code>x in L</code></math></td><td class="centre">O(n)</td><td><math>liste ; O(1) set/dict</math></td></tr>
-<tr><td><math><code>L.count(x)</code></math></td><td class="centre">O(n)</td><td></td></tr>
-<tr><td><math><code>L.sort()</code></math></td><td class="centre"> O(n log n) </td><td>Timsort (in-place)</td></tr>
-<tr><td><math><code>sorted(L)</code></math></td><td class="centre"> O(n log n) </td><td>nouvelle liste</td></tr>
-<tr><td><math><code>L1 + L2</code></math></td><td class="centre"><math>O(len(L1)+len(L2))</math></td><td>nouvelle liste</td></tr>
-<tr><td><math><code>L * k</code></math></td><td class="centre"><math>O(k·n)</math></td><td>nouvelle liste</td></tr>
+<tr><td><code>L.append(x)</code></td><td class="centre">O(1) amorti</td><td></td></tr>
+<tr><td><code>L.insert(0,x)</code></td><td class="centre">O(n)</td><td>décalage</td></tr>
+<tr><td><code>L.pop()</code></td><td class="centre">O(1)</td><td></td></tr>
+<tr><td><code>L.pop(0)</code></td><td class="centre">O(n)</td><td>décalage</td></tr>
+<tr><td><code>x in L</code></td><td class="centre">O(n)</td><td><math><mtext>liste ; O(1) set/dict</mtext></math></td></tr>
+<tr><td><code>L.count(x)</code></td><td class="centre">O(n)</td><td></td></tr>
+<tr><td><code>L.sort()</code></td><td class="centre"> O(n log n) </td><td>Timsort (in-place)</td></tr>
+<tr><td><code>sorted(L)</code></td><td class="centre"> O(n log n) </td><td>nouvelle liste</td></tr>
+<tr><td><code>L1 + L2</code></td><td class="centre"><math><mtext>O(len(L1)+len(L2))</mtext></math></td><td>nouvelle liste</td></tr>
+<tr><td><code>L * k</code></td><td class="centre"><math><mtext>O(k·n)</mtext></math></td><td>nouvelle liste</td></tr>
 </tbody>
 </table>
 <!-- 6. POO -->
@@ -264,16 +264,16 @@ class Voiture(Vehicule):
 <table>
 <thead><tr><th>Méthode</th><th>Usage</th></tr></thead>
 <tbody>
-<tr><td><math><code>__init__</code></math></td><td>Constructeur</td></tr>
-<tr><td><math><code>__str__</code></math></td><td><math><code>print(obj)</code> lisible</math></td></tr>
-<tr><td><math><code>__repr__</code></math></td><td><math><code>repr(obj)</code> non ambigu (dev)</math></td></tr>
-<tr><td><math><code>__eq__</code></math></td><td><math><code>obj1 == obj2</code></math></td></tr>
-<tr><td><math><code>__lt__</code></math></td><td><math><code>obj1 &lt; obj2</code> (tri)</math></td></tr>
-<tr><td><math><code>__len__</code></math></td><td><math><code>len(obj)</code></math></td></tr>
-<tr><td><math><code>__getitem__</code></math></td><td><math><code>obj[i]</code></math></td></tr>
-<tr><td><math><code>__iter__</code></math></td><td><math><code>for x in obj</code></math></td></tr>
-<tr><td><math><code>__add__</code></math></td><td><math><code>obj1 + obj2</code></math></td></tr>
-<tr><td><math><code>__call__</code></math></td><td><math><code>obj()</code></math></td></tr>
+<tr><td><code>__init__</code></td><td>Constructeur</td></tr>
+<tr><td><code>__str__</code></td><td><code>print(obj)</code> lisible</td></tr>
+<tr><td><code>__repr__</code></td><td><code>repr(obj)</code> non ambigu (dev)</td></tr>
+<tr><td><code>__eq__</code></td><td><code>obj1 == obj2</code></td></tr>
+<tr><td><code>__lt__</code></td><td><code>obj1 &lt; obj2</code> (tri)</td></tr>
+<tr><td><code>__len__</code></td><td><code>len(obj)</code></td></tr>
+<tr><td><code>__getitem__</code></td><td><code>obj[i]</code></td></tr>
+<tr><td><code>__iter__</code></td><td><code>for x in obj</code></td></tr>
+<tr><td><code>__add__</code></td><td><code>obj1 + obj2</code></td></tr>
+<tr><td><code>__call__</code></td><td><code>obj()</code></td></tr>
 </tbody>
 </table>
 <!-- 7. CRYPTO SYMÉTRIQUE -->
@@ -291,7 +291,7 @@ class Voiture(Vehicule):
 </ul>
 <h3>7.3 Arithmétique modulaire</h3>
 <ul class="propre">
-<li><math><strong>Congruence</strong> : a ≡ b [n] ⇔ n | (a-b)</math></li>
+<li><strong>Congruence</strong> : a ≡ b [n] ⇔ n | (a-b) </li>
 <li><strong>Inverse modulaire</strong> : a·x ≡ 1 [n] existe ⇔ pgcd(a,n)=1 </li>
 <li><strong>Algo étendu d'Euclide</strong> : trouve u,v tq au + bv = pgcd(a,b)</li>
 </ul>
@@ -319,10 +319,10 @@ class Vigenere(Chiffrement): ...
 <table>
 <thead><tr><th>Opération</th><th>Formule</th></tr></thead>
 <tbody>
-<tr><td>Chiffrement</td><td class="centre"><math>c = m^e mod n</math></td></tr>
-<tr><td>Déchiffrement</td><td class="centre"><math>m = c^d mod n</math></td></tr>
-<tr><td>Signature</td><td class="centre"><math>s = h(m)^d mod n (h = hash)</math></td></tr>
-<tr><td>Vérification</td><td class="centre"><math>h(m) ≟ s^e mod n</math></td></tr>
+<tr><td>Chiffrement</td><td class="centre"><math><mrow><mi>c</mi><mo>=</mo><msup><mi>m</mi><mi>e</mi></msup><mspace width="0.3em"/><mtext>mod</mtext><mspace width="0.3em"/><mi>n</mi></mrow></math></td></tr>
+<tr><td>Déchiffrement</td><td class="centre"><math><mrow><mi>m</mi><mo>=</mo><msup><mi>c</mi><mi>d</mi></msup><mspace width="0.3em"/><mtext>mod</mtext><mspace width="0.3em"/><mi>n</mi></mrow></math></td></tr>
+<tr><td>Signature</td><td class="centre"><math><mrow><mi>s</mi><mo>=</mo><msup><mrow><mi>h</mi><mo>(</mo><mi>m</mi><mo>)</mo></mrow><mi>d</mi></msup><mspace width="0.3em"/><mtext>mod</mtext><mspace width="0.3em"/><mi>n</mi><mspace width="0.4em"/><mtext>(h = hash)</mtext></mrow></math></td></tr>
+<tr><td>Vérification</td><td class="centre"><math><mrow><mi>h</mi><mo>(</mo><mi>m</mi><mo>)</mo><mo>≟</mo><msup><mi>s</mi><mi>e</mi></msup><mspace width="0.3em"/><mtext>mod</mtext><mspace width="0.3em"/><mi>n</mi></mrow></math></td></tr>
 </tbody>
 </table>
 <h3>8.3 Sécurité</h3>
@@ -378,16 +378,16 @@ def fib(n): ...
 <thead><tr><th>Piège</th><th>Réflexe</th></tr></thead>
 <tbody>
 <tr><td><code>L[1:]</code> en récursif</td><td><strong>O(n²)</strong> mémoire/temps → utiliser index ou accumulateur </td></tr>
-<tr><td><math><code>x in list</code></math></td><td><math><strong>O(n)</strong>→<code>set</code>ou<code>dict</code>pour O(1)</math></td></tr>
-<tr><td>Tri par défaut</td><td><math><strong>Timsort</strong> stable, O(n log n), in-place</math></td></tr>
-<tr><td><math><code>L1 + L2</code> vs <code>extend</code></math></td><td><code>+</code> crée nouvelle liste, <code>extend</code> in-place</td></tr>
+<tr><td><code>x in list</code></td><td><strong>O(n)</strong>→<code>set</code>ou<code>dict</code>pour O(1)</td></tr>
+<tr><td>Tri par défaut</td><td><strong>Timsort</strong> stable, O(n log n), in-place </td></tr>
+<tr><td><code>L1 + L2</code> vs <code>extend</code></td><td><code>+</code> crée nouvelle liste, <code>extend</code> in-place</td></tr>
 <tr><td>Récursion terminale Python</td><td><strong>Pas optimisée</strong> → boucle <code>while</code>pour profondeur &gt; 1000</td></tr>
-<tr><td><math><code>==</code> vs <code>is</code></math></td><td><code>==</code> valeur, <code>is</code> identité (même objet)</td></tr>
-<tr><td><math><code>__eq__</code> sans <code>__hash__</code></math></td><td>Objet<strong>non hashable</strong> → ne peut pas être clé dict / dans set </td></tr>
-<tr><td>Héritage : <code>super()</code></td><td><math><strong>Toujours</strong> appeler <code>super().__init__()</code> dans enfant</math></td></tr>
-<tr><td><math>RSA : e·d ≡ 1 [φ(n)]</math></td><td><math><strong>Pas [n] !</strong> φ(n) = (p-1)(q-1)</math></td></tr>
+<tr><td><code>==</code> vs <code>is</code></td><td><code>==</code> valeur, <code>is</code> identité (même objet)</td></tr>
+<tr><td><code>__eq__</code> sans <code>__hash__</code></td><td>Objet<strong>non hashable</strong> → ne peut pas être clé dict / dans set </td></tr>
+<tr><td>Héritage : <code>super()</code></td><td><strong>Toujours</strong> appeler <code>super().__init__()</code> dans enfant</td></tr>
+<tr><td><math><mtext>RSA : e·d ≡ 1 [φ(n)]</mtext></math></td><td><strong>Pas [n] !</strong> φ(n) = (p-1)(q-1) </td></tr>
 <tr><td>César/Vigenère sécurité</td><td><strong>Cassables</strong> → usage pédagogique seulement </td></tr>
-<tr><td>Force brute</td><td>Complexité = taille espace clés (26, 26^m, 2^bits)</td></tr>
+<tr><td>Force brute</td><td>Complexité = taille espace clés (26, 26<sup>m</sup>, 2<sup>bits</sup>)</td></tr>
 </tbody>
 </table>
 <footer>Généré depuis revisions_aa2_complet.html — Version compacte pour révision express</footer>
